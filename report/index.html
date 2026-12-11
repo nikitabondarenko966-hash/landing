@@ -26,7 +26,7 @@ td input{width:70px;background:var(--bg);border:1px solid var(--line);color:var(
 .empty{color:var(--mut);font:600 14px Manrope;margin-top:30px;text-align:center}.help{margin-top:26px;color:var(--mut);font:500 13px/1.6 Manrope}.help b{color:var(--ink)}
 @media(max-width:800px){.kpi{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.tw{overflow-x:auto}}
 </style></head><body><div class="w">
-<h1>Отчёт по рекламе</h1><div class="sub">Сергей Ротенберг · Блог аналитика. Траты и заявки по креативам. Обновляется автоматически каждые 3 часа.</div>
+<h1>Отчёт по рекламе</h1><div class="sub">Сергей Ротенберг · Блог аналитика. Траты и заявки по креативам. Обновляется автоматически каждые 5 минут.</div>
 <div class="row"><span class="sub" id="meta"></span></div>
 <div class="row" id="per" style="display:none"></div><div class="c ads" id="ads" style="display:none"><h3>Статус кампаний</h3><div id="adl"></div></div><div id="out"><div class="empty">Загрузка…</div></div>
 </div><div class="tip" id="tip"></div>
@@ -52,7 +52,7 @@ function bars(rows,key,fmt,best){const mx=Math.max(...rows.map(r=>r[key]||0),1e-
 function draw(D){const J=JSON.parse(localStorage.getItem('joins')||'{}');const rows=D.rows.map(r=>({...r,cpl:r.l?r.s/r.l:0,j:J[r.k]||0,cpj:J[r.k]?r.s/J[r.k]:0,ctr:r.i?r.c/r.i*100:0})).sort((a,b)=>b.s-a.s);
  const S=rows.reduce((a,r)=>a+r.s,0),L=rows.reduce((a,r)=>a+r.l,0),Jt=rows.reduce((a,r)=>a+r.j,0),c=D.cur,m=v=>f2(v)+' '+c;
  $('meta').textContent=`${D.name} · обновлено ${D.at}`;
- $('out').innerHTML=`<div class="kpi"><div><small>Потрачено</small><b>${m(S)}</b></div><div><small>Заявки</small><b>${f2(L,0)}</b></div><div><small>Цена заявки</small><b>${L?m(S/L):'—'}</b></div><div><small>Клики</small><b>${f2(rows.reduce((a,r)=>a+r.c,0),0)}</b></div></div>
+ $('out').innerHTML=`<div class="kpi"><div><small>Потрачено</small><b>${m(S)}</b></div><div><small>Заявки с сайта</small><b>${f2(L,0)}</b></div><div><small>Цена заявки</small><b>${L?m(S/L):'—'}</b></div><div><small>Клики</small><b>${f2(rows.reduce((a,r)=>a+r.c,0),0)}</b></div></div>
  <div class="grid"><div class="c"><h3>Потрачено</h3><p>по креативам, ${c}</p>${bars(rows,'s',m)}</div><div class="c"><h3>Заявки</h3><p>★ больше всех</p>${bars(rows,'l',v=>f2(v,0),'max')}</div><div class="c"><h3>Цена заявки</h3><p>меньше = лучше, ★ дешевле всех</p>${bars(rows,'cpl',m,'min')}</div></div>
  <div class="c" style="margin-top:12px"><h3>Таблица</h3><div class="tw"><table><tr><th>Креатив</th><th>Потрачено</th><th>Показы</th><th>Клики</th><th>CTR</th><th>Заявки</th><th>Цена заявки</th></tr>
  ${rows.map(r=>`<tr><td>${r.k}</td><td>${m(r.s)}</td><td>${f2(r.i,0)}</td><td>${f2(r.c,0)}</td><td>${r.i?f2(r.ctr)+'%':'—'}</td><td>${f2(r.l,0)}</td><td>${r.l?m(r.cpl):'—'}</td></tr>`).join('')}
@@ -67,9 +67,15 @@ function fromApi(J,key){const P=J.periods[key];const G={};let cur='USD';
  for(const r of P.rows){cur=r.cur||cur;const k=CN(r.campaign)||r.ad;const g=G[k]||(G[k]={k,s:0,l:0,i:0,c:0});g.s+=r.spend;g.l+=r.leads;g.i+=r.impressions;g.c+=r.clicks}
  const per=$('per');per.style.display='';per.className='row per';
  per.innerHTML=Object.entries(J.periods).map(([k,v])=>k==key?`<button><b style="padding:9px 14px;border-radius:10px;margin:-9px -14px;display:block">${v.label}</b></button>`:`<button data-p="${k}">${v.label}</button>`).join('');
- per.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>fromApi(J,b.dataset.p));
+ per.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{CUR=b.dataset.p;fromApi(J,CUR);ago()});
  draw({name:P.label,cur,rows:Object.values(G),at:new Date(J.updated).toLocaleString('ru')});
  if(!P.rows.length)$('out').innerHTML='<div class="empty">За этот период пока нет данных.</div>';}
-fetch('data.json?'+Date.now()).then(r=>r.ok?r.json():null).then(J=>{if(J&&J.error){$('meta').textContent='Ошибка автообновления: '+J.error;return}if(J&&J.periods){ads(J);fromApi(J,'last_7d')}}).catch(()=>{});
+let CUR='maximum',LAST=null;
+function getData(){const api='https://api.github.com/repos/nikitabondarenko966-hash/landing/contents/data.json?ref=report-data&t='+Date.now();
+ return fetch(api,{headers:{Accept:'application/vnd.github.raw+json'},cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).catch(()=>fetch('https://raw.githubusercontent.com/nikitabondarenko966-hash/landing/report-data/data.json?'+Date.now()).then(r=>r.ok?r.json():Promise.reject())).catch(()=>fetch('data.json?'+Date.now()).then(r=>r.ok?r.json():null));}
+function load(){getData().then(J=>{if(J&&J.periods){LAST=J;ads(J);fromApi(J,CUR in J.periods?CUR:'maximum');ago()}else if(J&&J.error){$('meta').textContent='Ошибка обновления: '+J.error}}).catch(()=>{})}
+function ago(){if(!LAST)return;const m=Math.max(0,Math.round((Date.now()-new Date(LAST.updated))/60000));$('meta').textContent=(LAST.periods[CUR]||{}).label+' · обновлено '+(m<1?'только что':m+' мин назад');}
+setInterval(load,5*60*1000);setInterval(ago,30000);load();
+if(0)fetch('').then(r=>null).then(J=>{if(J&&J.error){$('meta').textContent='Ошибка автообновления: '+J.error;return}if(J&&J.periods){ads(J);fromApi(J,'last_7d')}}).catch(()=>{});
 
 </script></body></html>

@@ -12,7 +12,7 @@ async function get(url) {
 async function insights(preset) {
   const p = new URLSearchParams({ level: 'ad', date_preset: preset, limit: '500', access_token: T,
     fields: 'campaign_name,adset_name,ad_name,ad_id,spend,impressions,inline_link_clicks,actions,account_currency' });
-  let url = `https://graph.facebook.com/act_${ACC}/insights?${p}`, out = [];
+  let url = `https://graph.facebook.com/v27.0/act_${ACC}/insights?${p}`, out = [];
   while (url) { const j = await get(url); out.push(...j.data); url = j.paging && j.paging.next; }
   return out.filter(r => !F || (r.campaign_name || '').toLowerCase().includes(F)).map(r => {
     const leads = (r.actions || []).filter(a => LEAD.includes(a.action_type)).reduce((m, a) => Math.max(m, +a.value), 0);

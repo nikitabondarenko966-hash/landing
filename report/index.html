@@ -28,9 +28,10 @@ td input{width:70px;background:var(--bg);border:1px solid var(--line);color:var(
 </style></head><body><div class="w">
 <h1>Отчёт по рекламе</h1><div class="sub">Сергей Ротенберг · Блог аналитика. Траты и заявки по креативам. Обновляется автоматически каждые 3 часа.</div>
 <div class="row"><span class="sub" id="meta"></span></div>
-<div class="row" id="per" style="display:none"></div><div class="c ads" id="ads" style="display:none"><h3>Статус объявлений</h3><div id="adl"></div></div><div id="out"><div class="empty">Загрузка…</div></div>
+<div class="row" id="per" style="display:none"></div><div class="c ads" id="ads" style="display:none"><h3>Статус кампаний</h3><div id="adl"></div></div><div id="out"><div class="empty">Загрузка…</div></div>
 </div><div class="tip" id="tip"></div>
 <script>
+const CN=n=>(n||'').replace(/\s*—\s*Копия/g,'').replace(/\s*"?Лиды"?/g,'').replace(/^./,c=>c.toUpperCase()).trim();
 const CR=[['видео','Видео с озвучкой'],['video','Видео с озвучкой'],['слил','Баннер «Слил банк»'],['разбира','Баннер «Разбираю матч»'],['экспресс','Баннер «Экспресс»']];
 const $=id=>document.getElementById(id);
 function csv(t){t=t.replace(/^﻿/,'');const d=(t.split('\n')[0].split(';').length>t.split('\n')[0].split(',').length)?';':',';const R=[];let r=[],c='',q=false;
@@ -61,9 +62,9 @@ function draw(D){const J=JSON.parse(localStorage.getItem('joins')||'{}');const r
 const STS={PENDING_REVIEW:['wait','На проверке'],IN_PROCESS:['wait','Обработка'],PREAPPROVED:['ok','Одобрено'],ACTIVE:['ok','Активно'],DISAPPROVED:['bad','Отклонено'],WITH_ISSUES:['bad','Есть ошибки'],PENDING_BILLING_INFO:['bad','Нужна оплата'],PAUSED:['off','Пауза'],CAMPAIGN_PAUSED:['off','Пауза'],ADSET_PAUSED:['off','Пауза'],ARCHIVED:['off','В архиве'],DELETED:['off','Удалено']};
 function ads(J){if(!J.ads||!J.ads.length)return;$('ads').style.display='';const now=Date.now();
  $('adl').innerHTML=J.ads.filter(a=>!['DELETED','ARCHIVED'].includes(a.status)).map(a=>{let [c,t]=STS[a.status]||['wait',a.status];if(a.status=='ACTIVE'&&a.start&&new Date(a.start)>now){c='wait';t='Запланировано на '+new Date(a.start).toLocaleString('ru',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}
- return `<div class="ad"><div>${a.ad}<small>${a.campaign||''}</small></div><span class="st ${c}"><i></i>${t}</span></div>`}).join('')}
+ return `<div class="ad"><div>${CN(a.campaign)}<small>${a.ad}</small></div><span class="st ${c}"><i></i>${t}</span></div>`}).join('')}
 function fromApi(J,key){const P=J.periods[key];const G={};let cur='USD';
- for(const r of P.rows){cur=r.cur||cur;const nm=r.ad||'';const k=(CR.find(([w])=>nm.toLowerCase().includes(w))||[,nm])[1];const g=G[k]||(G[k]={k,s:0,l:0,i:0,c:0});g.s+=r.spend;g.l+=r.leads;g.i+=r.impressions;g.c+=r.clicks}
+ for(const r of P.rows){cur=r.cur||cur;const k=CN(r.campaign)||r.ad;const g=G[k]||(G[k]={k,s:0,l:0,i:0,c:0});g.s+=r.spend;g.l+=r.leads;g.i+=r.impressions;g.c+=r.clicks}
  const per=$('per');per.style.display='';per.className='row per';
  per.innerHTML=Object.entries(J.periods).map(([k,v])=>k==key?`<button><b style="padding:9px 14px;border-radius:10px;margin:-9px -14px;display:block">${v.label}</b></button>`:`<button data-p="${k}">${v.label}</button>`).join('');
  per.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>fromApi(J,b.dataset.p));

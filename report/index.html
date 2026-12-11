@@ -20,12 +20,15 @@ button,.btn{background:var(--card);border:1px solid var(--line);color:var(--ink)
 table{width:100%;border-collapse:collapse;margin-top:12px;font:600 13px Manrope}th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}th{color:var(--mut);font-weight:700;font-size:12px}
 td input{width:70px;background:var(--bg);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:5px;font:700 13px Manrope;text-align:right}
 .tip{position:fixed;pointer-events:none;background:#0B1328;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:600 12px Manrope;display:none;z-index:9}
-.per b{background:var(--acc);border-color:var(--acc)}.empty{color:var(--mut);font:600 14px Manrope;margin-top:30px;text-align:center}.help{margin-top:26px;color:var(--mut);font:500 13px/1.6 Manrope}.help b{color:var(--ink)}
+.per b{background:var(--acc);border-color:var(--acc)}.ads{margin-top:12px}.ad{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font:600 14px Manrope}.ad small{display:block;color:var(--mut);font:600 12px Manrope;margin-top:2px}
+.st{flex:none;display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;font:700 12px Manrope;background:#1A2540}.st i{width:8px;height:8px;border-radius:50%;background:currentColor}
+.st.wait{color:#FFC857}.st.wait i{animation:pl 1.2s infinite}.st.ok{color:#3DDC84}.st.bad{color:#FF6B6B}.st.off{color:#8EA2C6}@keyframes pl{50%{opacity:.25}}
+.empty{color:var(--mut);font:600 14px Manrope;margin-top:30px;text-align:center}.help{margin-top:26px;color:var(--mut);font:500 13px/1.6 Manrope}.help b{color:var(--ink)}
 @media(max-width:800px){.kpi{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.tw{overflow-x:auto}}
 </style></head><body><div class="w">
 <h1>Отчёт по рекламе</h1><div class="sub">Сергей Ротенберг · Блог аналитика. Траты и заявки по креативам. Обновляется автоматически каждые 3 часа.</div>
 <div class="row"><span class="sub" id="meta"></span></div>
-<div class="row" id="per" style="display:none"></div><div id="out"><div class="empty">Загрузка…</div></div>
+<div class="row" id="per" style="display:none"></div><div class="c ads" id="ads" style="display:none"><h3>Статус объявлений</h3><div id="adl"></div></div><div id="out"><div class="empty">Загрузка…</div></div>
 </div><div class="tip" id="tip"></div>
 <script>
 const CR=[['видео','Видео с озвучкой'],['video','Видео с озвучкой'],['слил','Баннер «Слил банк»'],['разбира','Баннер «Разбираю матч»'],['экспресс','Баннер «Экспресс»']];
@@ -55,6 +58,10 @@ function draw(D){const J=JSON.parse(localStorage.getItem('joins')||'{}');const r
  <tr><td><b>Итого</b></td><td><b>${m(S)}</b></td><td>${f2(rows.reduce((a,r)=>a+r.i,0),0)}</td><td>${f2(rows.reduce((a,r)=>a+r.c,0),0)}</td><td></td><td><b>${f2(L,0)}</b></td><td><b>${L?m(S/L):'—'}</b></td></tr></table></div></div>`;
  document.querySelectorAll('td input').forEach(e=>e.onchange=()=>{const J=JSON.parse(localStorage.getItem('joins')||'{}');J[e.dataset.k]=+e.value||0;localStorage.setItem('joins',JSON.stringify(J));draw(D)});
  document.querySelectorAll('.br').forEach(e=>{e.onmousemove=ev=>{const t=$('tip');t.style.display='block';t.textContent=e.dataset.t;t.style.left=ev.clientX+12+'px';t.style.top=ev.clientY+12+'px'};e.onmouseleave=()=>$('tip').style.display='none'})}
+const STS={PENDING_REVIEW:['wait','На проверке'],IN_PROCESS:['wait','Обработка'],PREAPPROVED:['ok','Одобрено'],ACTIVE:['ok','Активно'],DISAPPROVED:['bad','Отклонено'],WITH_ISSUES:['bad','Есть ошибки'],PENDING_BILLING_INFO:['bad','Нужна оплата'],PAUSED:['off','Пауза'],CAMPAIGN_PAUSED:['off','Пауза'],ADSET_PAUSED:['off','Пауза'],ARCHIVED:['off','В архиве'],DELETED:['off','Удалено']};
+function ads(J){if(!J.ads||!J.ads.length)return;$('ads').style.display='';const now=Date.now();
+ $('adl').innerHTML=J.ads.filter(a=>!['DELETED','ARCHIVED'].includes(a.status)).map(a=>{let [c,t]=STS[a.status]||['wait',a.status];if(a.status=='ACTIVE'&&a.start&&new Date(a.start)>now){c='wait';t='Запланировано на '+new Date(a.start).toLocaleString('ru',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}
+ return `<div class="ad"><div>${a.ad}<small>${a.campaign||''}</small></div><span class="st ${c}"><i></i>${t}</span></div>`}).join('')}
 function fromApi(J,key){const P=J.periods[key];const G={};let cur='USD';
  for(const r of P.rows){cur=r.cur||cur;const nm=r.ad||'';const k=(CR.find(([w])=>nm.toLowerCase().includes(w))||[,nm])[1];const g=G[k]||(G[k]={k,s:0,l:0,i:0,c:0});g.s+=r.spend;g.l+=r.leads;g.i+=r.impressions;g.c+=r.clicks}
  const per=$('per');per.style.display='';per.className='row per';
@@ -62,6 +69,6 @@ function fromApi(J,key){const P=J.periods[key];const G={};let cur='USD';
  per.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>fromApi(J,b.dataset.p));
  draw({name:P.label,cur,rows:Object.values(G),at:new Date(J.updated).toLocaleString('ru')});
  if(!P.rows.length)$('out').innerHTML='<div class="empty">За этот период пока нет данных.</div>';}
-fetch('data.json?'+Date.now()).then(r=>r.ok?r.json():null).then(J=>{if(J&&J.error){$('meta').textContent='Ошибка автообновления: '+J.error;return}if(J&&J.periods){fromApi(J,'last_7d')}}).catch(()=>{});
+fetch('data.json?'+Date.now()).then(r=>r.ok?r.json():null).then(J=>{if(J&&J.error){$('meta').textContent='Ошибка автообновления: '+J.error;return}if(J&&J.periods){ads(J);fromApi(J,'last_7d')}}).catch(()=>{});
 
 </script></body></html>

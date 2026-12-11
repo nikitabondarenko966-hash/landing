@@ -19,6 +19,14 @@ async function insights(preset) {
     return { campaign: r.campaign_name, adset: r.adset_name, ad: r.ad_name, spend: +r.spend || 0, impressions: +r.impressions || 0, clicks: +r.inline_link_clicks || 0, leads, cur: r.account_currency };
   });
 }
+async function statuses() {
+  const p = new URLSearchParams({ limit: '500', access_token: T, fields: 'name,effective_status,campaign{name},adset{name,start_time}' });
+  let url = `https://graph.facebook.com/v27.0/act_${ACC}/ads?${p}`, out = [];
+  while (url) { const j = await get(url); out.push(...j.data); url = j.paging && j.paging.next; }
+  return out.filter(a => !F || ((a.campaign && a.campaign.name) || '').toLowerCase().includes(F)).map(a => ({
+    ad: a.name, campaign: a.campaign && a.campaign.name, status: a.effective_status,
+    start: a.adset && a.adset.start_time }));
+}
 const data = { updated: new Date().toISOString(), account: ACC, filter: F, periods: {} };
-try { for (const [k, label] of Object.entries(PRESETS)) { data.periods[k] = { label, rows: await insights(k) }; console.log(k, data.periods[k].rows.length, 'объявлений'); } } catch (e) { fail('Meta API: ' + e.message); }
+try { for (const [k, label] of Object.entries(PRESETS)) { data.periods[k] = { label, rows: await insights(k) }; console.log(k, data.periods[k].rows.length, 'объявлений'); } data.ads = await statuses(); console.log('ads', data.ads.length); } catch (e) { fail('Meta API: ' + e.message); }
 fs.writeFileSync(OUT, JSON.stringify(data, null, 1));

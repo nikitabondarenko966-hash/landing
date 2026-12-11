@@ -1,0 +1,22 @@
+import fs from 'fs';
+const T = process.env.META_TOKEN, ACC = process.env.AD_ACCOUNT, F = (process.env.CAMPAIGN_FILTER || '').toLowerCase();
+if (!T) { console.error('Нет META_TOKEN в секретах'); process.exit(1); }
+const LEAD = ['offsite_conversion.fb_pixel_lead', 'lead', 'onsite_web_lead', 'leadgen_grouped'];
+const PRESETS = { today: 'Сегодня', yesterday: 'Вчера', last_7d: '7 дней', last_30d: '30 дней', maximum: 'Всё время' };
+async function get(url) {
+  const r = await fetch(url); const j = await r.json();
+  if (j.error) throw new Error(j.error.message); return j;
+}
+async function insights(preset) {
+  const p = new URLSearchParams({ level: 'ad', date_preset: preset, limit: '500', access_token: T,
+    fields: 'campaign_name,adset_name,ad_name,ad_id,spend,impressions,inline_link_clicks,actions,account_currency' });
+  let url = `https://graph.facebook.com/act_${ACC}/insights?${p}`, out = [];
+  while (url) { const j = await get(url); out.push(...j.data); url = j.paging && j.paging.next; }
+  return out.filter(r => !F || (r.campaign_name || '').toLowerCase().includes(F)).map(r => {
+    const leads = (r.actions || []).filter(a => LEAD.includes(a.action_type)).reduce((m, a) => Math.max(m, +a.value), 0);
+    return { campaign: r.campaign_name, adset: r.adset_name, ad: r.ad_name, spend: +r.spend || 0, impressions: +r.impressions || 0, clicks: +r.inline_link_clicks || 0, leads, cur: r.account_currency };
+  });
+}
+const data = { updated: new Date().toISOString(), account: ACC, filter: F, periods: {} };
+for (const [k, label] of Object.entries(PRESETS)) { data.periods[k] = { label, rows: await insights(k) }; console.log(k, data.periods[k].rows.length, 'объявлений'); }
+fs.writeFileSync(new URL('./data.json', import.meta.url), JSON.stringify(data, null, 1));

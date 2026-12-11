@@ -71,6 +71,6 @@ function fromApi(J,key){const P=J.periods[key];const G={};let cur='USD';
  per.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>fromApi(J,b.dataset.p));
  draw({name:'Meta API · кампании «'+J.filter+'» · '+P.label,cur,rows:Object.values(G),at:new Date(J.updated).toLocaleString('ru')});
  if(!P.rows.length)$('out').innerHTML='<div class="empty">За этот период по кампаниям «'+J.filter+'» ещё нет данных.</div>';}
-fetch('data.json?'+Date.now()).then(r=>r.ok?r.json():null).then(J=>{if(J&&J.periods){$('drop').style.display='none';fromApi(J,'last_7d')}}).catch(()=>{});
+fetch('data.json?'+Date.now()).then(r=>r.ok?r.json():null).then(J=>{if(J&&J.error){$('meta').textContent='Ошибка автообновления: '+J.error;return}if(J&&J.periods){$('drop').style.display='none';fromApi(J,'last_7d')}}).catch(()=>{});
 const saved=localStorage.getItem('rep');if(saved)draw(JSON.parse(saved));else $('out').innerHTML='<div class="empty">Загрузи выгрузку, и тут появятся траты, заявки и цена заявки по каждому креативу.</div>';
 </script></body></html>

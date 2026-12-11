@@ -1,6 +1,8 @@
 import fs from 'fs';
 const T = process.env.META_TOKEN, ACC = process.env.AD_ACCOUNT, F = (process.env.CAMPAIGN_FILTER || '').toLowerCase();
-if (!T) { console.error('Нет META_TOKEN в секретах'); process.exit(1); }
+const OUT = new URL('./data.json', import.meta.url);
+function fail(m){ console.error(m); fs.writeFileSync(OUT, JSON.stringify({ updated: new Date().toISOString(), error: m })); process.exit(0); }
+if (!T) fail('Нет META_TOKEN в секретах GitHub');
 const LEAD = ['offsite_conversion.fb_pixel_lead', 'lead', 'onsite_web_lead', 'leadgen_grouped'];
 const PRESETS = { today: 'Сегодня', yesterday: 'Вчера', last_7d: '7 дней', last_30d: '30 дней', maximum: 'Всё время' };
 async function get(url) {
@@ -18,5 +20,5 @@ async function insights(preset) {
   });
 }
 const data = { updated: new Date().toISOString(), account: ACC, filter: F, periods: {} };
-for (const [k, label] of Object.entries(PRESETS)) { data.periods[k] = { label, rows: await insights(k) }; console.log(k, data.periods[k].rows.length, 'объявлений'); }
-fs.writeFileSync(new URL('./data.json', import.meta.url), JSON.stringify(data, null, 1));
+try { for (const [k, label] of Object.entries(PRESETS)) { data.periods[k] = { label, rows: await insights(k) }; console.log(k, data.periods[k].rows.length, 'объявлений'); } } catch (e) { fail('Meta API: ' + e.message); }
+fs.writeFileSync(OUT, JSON.stringify(data, null, 1));

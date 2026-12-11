@@ -1,0 +1,68 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Отчёт по креативам · Блог аналитика</title><meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070D1F;--card:#0E1830;--line:#1E2B4A;--ink:#EAF1FF;--mut:#8EA2C6;--acc:#4C9BFF}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--ink);font-family:Manrope,sans-serif}
+.w{max-width:1100px;margin:0 auto;padding:28px 20px 60px}h1{font:800 28px Manrope}.sub{color:var(--mut);font:600 14px Manrope;margin-top:6px}
+.drop{display:block;margin-top:22px;border:2px dashed var(--line);border-radius:18px;padding:26px;text-align:center;color:var(--mut);font:600 15px Manrope;cursor:pointer}
+.drop.on{border-color:var(--acc);color:var(--ink)}.drop b{color:var(--ink)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
+button,.btn{background:var(--card);border:1px solid var(--line);color:var(--ink);font:700 13px Manrope;padding:9px 14px;border-radius:10px;cursor:pointer}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}.kpi div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.kpi small{color:var(--mut);font:700 12px Manrope;text-transform:uppercase;letter-spacing:.04em}.kpi b{display:block;font:800 30px Manrope;margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}.c{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;position:relative}
+.c h3{font:800 14px Manrope}.c p{color:var(--mut);font:600 12px Manrope;margin-top:2px}
+.bars{margin-top:14px;display:flex;flex-direction:column;gap:12px}.br{display:grid;grid-template-columns:150px 1fr 96px;gap:10px;align-items:center;font:600 13px Manrope}
+.br .n{color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.br .v{text-align:right;font-weight:800}
+.tr{height:14px;background:transparent;position:relative}.tr i{position:absolute;left:0;top:0;bottom:0;background:var(--acc);border-radius:0 4px 4px 0;min-width:2px}
+.br:hover .tr i{filter:brightness(1.25)}.best .v::after{content:' ★';color:#FFD166}
+table{width:100%;border-collapse:collapse;margin-top:12px;font:600 13px Manrope}th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}th{color:var(--mut);font-weight:700;font-size:12px}
+td input{width:70px;background:var(--bg);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:5px;font:700 13px Manrope;text-align:right}
+.tip{position:fixed;pointer-events:none;background:#0B1328;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:600 12px Manrope;display:none;z-index:9}
+.empty{color:var(--mut);font:600 14px Manrope;margin-top:30px;text-align:center}.help{margin-top:26px;color:var(--mut);font:500 13px/1.6 Manrope}.help b{color:var(--ink)}
+@media(max-width:800px){.kpi{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.tw{overflow-x:auto}}
+</style></head><body><div class="w">
+<h1>Отчёт по креативам</h1><div class="sub">Сергей Ротенберг · Блог аналитика. Данные из выгрузки Ads Manager, никуда не отправляются, считаются прямо в браузере.</div>
+<label class="drop" id="drop"><input type="file" id="f" accept=".csv,text/csv" hidden><b>Перетащи сюда CSV из Ads Manager</b><br>или нажми, чтобы выбрать файл</label>
+<div class="row"><span class="sub" id="meta"></span><button id="clr" style="display:none">Очистить</button></div>
+<div id="out"></div>
+<div class="help"><b>Как выгрузить:</b> Ads Manager → вкладка «Объявления» → выбери период → «Экспорт» → «Экспорт данных таблицы» → CSV.<br>
+<b>Как называть объявления,</b> чтобы отчёт сам понял креатив: в названии должно быть слово <b>видео</b>, <b>слил</b>, <b>разбираю</b> или <b>экспресс</b>. Остальные пойдут под своим названием.<br>
+<b>Заявка</b> = нажатие «Подписаться» на лендинге (событие Lead). Реальных подписчиков смотри в Telegram: «Управление каналом» → «Пригласительные ссылки» → число вступивших, и впиши в колонку «Подписки».</div>
+</div><div class="tip" id="tip"></div>
+<script>
+const CR=[['видео','Видео с озвучкой'],['video','Видео с озвучкой'],['слил','Баннер «Слил банк»'],['разбира','Баннер «Разбираю матч»'],['экспресс','Баннер «Экспресс»']];
+const $=id=>document.getElementById(id);
+function csv(t){t=t.replace(/^﻿/,'');const d=(t.split('\n')[0].split(';').length>t.split('\n')[0].split(',').length)?';':',';const R=[];let r=[],c='',q=false;
+ for(let i=0;i<t.length;i++){const ch=t[i];if(q){if(ch=='"'){if(t[i+1]=='"'){c+='"';i++}else q=false}else c+=ch}else if(ch=='"')q=true;else if(ch==d){r.push(c);c=''}else if(ch=='\n'){r.push(c);R.push(r);r=[];c=''}else if(ch!='\r')c+=ch}
+ if(c||r.length){r.push(c);R.push(r)}return R.filter(x=>x.some(v=>v.trim()))}
+const num=v=>{if(v==null)return 0;v=String(v).replace(/[\s$₸₽€]/g,'').replace(/,(?=\d{1,2}$)/,'.').replace(/,/g,'');const n=parseFloat(v);return isNaN(n)?0:n};
+function col(h,res){return h.findIndex(x=>res.some(r=>r.test(x)))}
+function load(text,name){const R=csv(text);if(R.length<2)return alert('Пустой файл');const h=R[0].map(s=>s.trim().toLowerCase());
+ const iN=col(h,[/название объявления/,/^ad name/]),iS=col(h,[/потрачен|сумма затрат|amount spent/]),iL=col(h,[/^лиды|^leads$|лид/,/^результаты|^results/]),iI=col(h,[/^показы|^impressions/]),iC=col(h,[/клики по ссылке|link clicks/]);
+ if(iN<0||iS<0)return alert('Не нашёл колонки «Название объявления» и «Потраченная сумма». Выгрузи на уровне объявлений.');
+ const cur=(R[0][iS].match(/\((\w+)\)/)||[,'USD'])[1];const G={};
+ for(const r of R.slice(1)){const nm=(r[iN]||'').trim();if(!nm||/^(итого|total|всего)/i.test(nm))continue;const k=(CR.find(([w])=>nm.toLowerCase().includes(w))||[,nm])[1];
+  const g=G[k]||(G[k]={k,s:0,l:0,i:0,c:0});g.s+=num(r[iS]);g.l+=iL>=0?num(r[iL]):0;g.i+=iI>=0?num(r[iI]):0;g.c+=iC>=0?num(r[iC]):0}
+ const D={name,cur,rows:Object.values(G),at:new Date().toLocaleString('ru')};localStorage.setItem('rep',JSON.stringify(D));draw(D)}
+const f2=(n,d=2)=>n.toLocaleString('ru',{minimumFractionDigits:d,maximumFractionDigits:d});
+function bars(rows,key,fmt,best){const mx=Math.max(...rows.map(r=>r[key]||0),1e-9);const bi=best?rows.reduce((a,r,i)=>r[key]>0&&(a<0||(best=='min'?r[key]<rows[a][key]:r[key]>rows[a][key]))?i:a,-1):-1;
+ return '<div class="bars">'+rows.map((r,i)=>`<div class="br ${i==bi?'best':''}" data-t="${r.k}: ${fmt(r[key])}"><span class="n" title="${r.k}">${r.k}</span><span class="tr"><i style="width:${(r[key]||0)/mx*100}%"></i></span><span class="v">${r[key]?fmt(r[key]):'—'}</span></div>`).join('')+'</div>'}
+function draw(D){const J=JSON.parse(localStorage.getItem('joins')||'{}');const rows=D.rows.map(r=>({...r,cpl:r.l?r.s/r.l:0,j:J[r.k]||0,cpj:J[r.k]?r.s/J[r.k]:0,ctr:r.i?r.c/r.i*100:0})).sort((a,b)=>b.s-a.s);
+ const S=rows.reduce((a,r)=>a+r.s,0),L=rows.reduce((a,r)=>a+r.l,0),Jt=rows.reduce((a,r)=>a+r.j,0),c=D.cur,m=v=>f2(v)+' '+c;
+ $('meta').textContent=`Файл: ${D.name} · загружен ${D.at}`;$('clr').style.display='';
+ $('out').innerHTML=`<div class="kpi"><div><small>Потрачено</small><b>${m(S)}</b></div><div><small>Заявки (Lead)</small><b>${f2(L,0)}</b></div><div><small>Цена заявки</small><b>${L?m(S/L):'—'}</b></div><div><small>Подписки в ТГ</small><b>${Jt?f2(Jt,0)+' · '+m(S/Jt):'впиши ниже'}</b></div></div>
+ <div class="grid"><div class="c"><h3>Потрачено</h3><p>по креативам, ${c}</p>${bars(rows,'s',m)}</div><div class="c"><h3>Заявки</h3><p>нажатия «Подписаться», ★ больше всех</p>${bars(rows,'l',v=>f2(v,0),'max')}</div><div class="c"><h3>Цена заявки</h3><p>меньше = лучше, ★ дешевле всех</p>${bars(rows,'cpl',m,'min')}</div></div>
+ <div class="c" style="margin-top:12px"><h3>Таблица</h3><div class="tw"><table><tr><th>Креатив</th><th>Потрачено</th><th>Показы</th><th>Клики</th><th>CTR</th><th>Заявки</th><th>Цена заявки</th><th>Подписки</th><th>Цена подписки</th></tr>
+ ${rows.map(r=>`<tr><td>${r.k}</td><td>${m(r.s)}</td><td>${f2(r.i,0)}</td><td>${f2(r.c,0)}</td><td>${r.i?f2(r.ctr)+'%':'—'}</td><td>${f2(r.l,0)}</td><td>${r.l?m(r.cpl):'—'}</td><td><input type="number" min="0" data-k="${r.k}" value="${r.j||''}" placeholder="0"></td><td>${r.j?m(r.cpj):'—'}</td></tr>`).join('')}
+ <tr><td><b>Итого</b></td><td><b>${m(S)}</b></td><td>${f2(rows.reduce((a,r)=>a+r.i,0),0)}</td><td>${f2(rows.reduce((a,r)=>a+r.c,0),0)}</td><td></td><td><b>${f2(L,0)}</b></td><td><b>${L?m(S/L):'—'}</b></td><td><b>${Jt||''}</b></td><td><b>${Jt?m(S/Jt):'—'}</b></td></tr></table></div></div>`;
+ document.querySelectorAll('td input').forEach(e=>e.onchange=()=>{const J=JSON.parse(localStorage.getItem('joins')||'{}');J[e.dataset.k]=+e.value||0;localStorage.setItem('joins',JSON.stringify(J));draw(D)});
+ document.querySelectorAll('.br').forEach(e=>{e.onmousemove=ev=>{const t=$('tip');t.style.display='block';t.textContent=e.dataset.t;t.style.left=ev.clientX+12+'px';t.style.top=ev.clientY+12+'px'};e.onmouseleave=()=>$('tip').style.display='none'})}
+const rd=file=>{const r=new FileReader();r.onload=()=>load(r.result,file.name);r.readAsText(file)};
+$('f').onchange=e=>e.target.files[0]&&rd(e.target.files[0]);const dz=$('drop');
+['dragover','dragenter'].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.add('on')}));['dragleave','drop'].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.remove('on')}));
+dz.addEventListener('drop',e=>e.dataTransfer.files[0]&&rd(e.dataTransfer.files[0]));
+$('clr').onclick=()=>{localStorage.removeItem('rep');localStorage.removeItem('joins');$('out').innerHTML='';$('meta').textContent='';$('clr').style.display='none'};
+const saved=localStorage.getItem('rep');if(saved)draw(JSON.parse(saved));else $('out').innerHTML='<div class="empty">Загрузи выгрузку, и тут появятся траты, заявки и цена заявки по каждому креативу.</div>';
+</script></body></html>

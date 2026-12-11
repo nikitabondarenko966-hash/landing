@@ -5,13 +5,16 @@ function fail(m){ console.error(m); fs.writeFileSync(OUT, JSON.stringify({ updat
 if (!T) fail('Нет META_TOKEN в секретах GitHub');
 const LEAD = ['offsite_conversion.fb_pixel_lead', 'lead', 'onsite_web_lead', 'leadgen_grouped'];
 const PRESETS = { today: 'Сегодня', yesterday: 'Вчера', last_7d: '7 дней', last_30d: '30 дней', maximum: 'Всё время' };
+const DAYS = { last_7d: 6, last_30d: 29 };
+const ymd = d => d.toISOString().slice(0, 10);
 async function get(url) {
   const r = await fetch(url); const j = await r.json();
   if (j.error) throw new Error(j.error.message); return j;
 }
 async function insights(preset) {
-  const p = new URLSearchParams({ level: 'ad', date_preset: preset, limit: '500', access_token: T,
+  const p = new URLSearchParams({ level: 'ad', limit: '500', access_token: T,
     fields: 'campaign_name,adset_name,ad_name,ad_id,spend,impressions,inline_link_clicks,actions,account_currency' });
+  if (DAYS[preset]) { const u = new Date(Date.now() + 3 * 3600e3), f = new Date(u - DAYS[preset] * 864e5); p.set('time_range', JSON.stringify({ since: ymd(f), until: ymd(u) })); } else p.set('date_preset', preset);
   let url = `https://graph.facebook.com/v27.0/act_${ACC}/insights?${p}`, out = [];
   while (url) { const j = await get(url); out.push(...j.data); url = j.paging && j.paging.next; }
   return out.filter(r => !F || (r.campaign_name || '').toLowerCase().includes(F)).map(r => {

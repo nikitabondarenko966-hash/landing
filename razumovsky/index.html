@@ -74,7 +74,7 @@ function fromApi(J,key){const P=J.periods[key];const G={};let cur='USD';
 let CUR='maximum',LAST=null;
 function getData(){const api='https://api.github.com/repos/nikitabondarenko966-hash/landing/contents/data_raz.json?ref=report-data&t='+Date.now();
  return fetch(api,{headers:{Accept:'application/vnd.github.raw+json'},cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).catch(()=>fetch('https://raw.githubusercontent.com/nikitabondarenko966-hash/landing/report-data/data_raz.json?'+Date.now()).then(r=>r.ok?r.json():Promise.reject())).catch(()=>fetch('../report/data_raz.json?'+Date.now()).then(r=>r.ok?r.json():null));}
-function load(){getData().then(J=>{if(J&&J.periods){LAST=J;ads(J);fromApi(J,CUR in J.periods?CUR:'maximum');ago()}else if(J&&J.error){$('meta').textContent='Ошибка обновления: '+J.error}}).catch(()=>{})}
+function load(){getData().then(J=>{if(J&&J.periods){LAST=J;ads(J);fromApi(J,CUR in J.periods?CUR:'maximum');ago();if(J.error){$('meta').textContent+=' · данные не обновляются, нужен новый доступ к Meta'}}else if(J&&J.error){$('out').innerHTML='<div class="empty">Данные временно не обновляются: нужен новый доступ к Meta.</div>'}}).catch(()=>{})}
 function ago(){if(!LAST)return;const m=Math.max(0,Math.round((Date.now()-new Date(LAST.updated))/60000));$('meta').textContent=(LAST.periods[CUR]||{}).label+' · обновлено '+(m<1?'только что':m+' мин назад');}
 setInterval(load,5*60*1000);setInterval(ago,30000);load();
 if(0)fetch('').then(r=>null).then(J=>{if(J&&J.error){$('meta').textContent='Ошибка автообновления: '+J.error;return}if(J&&J.periods){ads(J);fromApi(J,'last_7d')}}).catch(()=>{});

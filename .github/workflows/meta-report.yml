@@ -31,6 +31,7 @@ jobs:
           git config --global user.name "report-bot"
           git config --global user.email "report-bot@users.noreply.github.com"
           mkdir -p /tmp/out
+          for f in data.json data_raz.json data_shishka.json; do curl -sf "https://raw.githubusercontent.com/${{ github.repository }}/report-data/$f" -o report/$f || true; done
           end=$(( $(date +%s) + 335*60 ))
           while [ $(date +%s) -lt $end ]; do
             node report/fetch.mjs || true

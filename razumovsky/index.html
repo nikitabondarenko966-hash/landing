@@ -26,7 +26,7 @@ td input{width:70px;background:var(--bg);border:1px solid var(--line);color:var(
 .empty{color:var(--mut);font:600 14px Manrope;margin-top:30px;text-align:center}.help{margin-top:26px;color:var(--mut);font:500 13px/1.6 Manrope}.help b{color:var(--ink)}
 @media(max-width:800px){.kpi{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.tw{overflow-x:auto}}
 </style></head><body><div class="w">
-<h1>Отчёт по рекламе</h1><div class="sub">Разумовский. Траты и заявки по кампаниям. Обновляется автоматически каждые 5 минут.</div>
+<h1>Отчёт по рекламе</h1><div class="sub">Сергей Ротенберг · Блог аналитика. Траты и заявки по кампаниям. Обновляется автоматически каждые 5 минут.</div>
 <div class="row"><span class="sub" id="meta"></span></div>
 <div class="row" id="per" style="display:none"></div><div class="c ads" id="ads" style="display:none"><h3>Статус кампаний</h3><div id="adl"></div></div><div id="out"><div class="empty">Загрузка…</div></div>
 </div><div class="tip" id="tip"></div>
@@ -64,12 +64,13 @@ function ads(J){if(!J.ads||!J.ads.length)return;$('ads').style.display='';const 
  $('adl').innerHTML=J.ads.filter(a=>!['DELETED','ARCHIVED'].includes(a.status)).map(a=>{let [c,t]=STS[a.status]||['wait',a.status];if(a.status=='ACTIVE'&&a.start&&new Date(a.start)>now){c='wait';t='Запланировано на '+new Date(a.start).toLocaleString('ru',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}
  return `<div class="ad"><div>${CN(a.campaign)}<small>${a.ad}</small></div><span class="st ${c}"><i></i>${t}</span></div>`}).join('')}
 function fromApi(J,key){const P=J.periods[key];const G={};let cur='USD';
+ (J.ads||[]).filter(a=>!['DELETED','ARCHIVED'].includes(a.status)).forEach(a=>{const k=CN(a.campaign);G[k]=G[k]||{k,s:0,l:0,i:0,c:0}});
  for(const r of P.rows){cur=r.cur||cur;const k=CN(r.campaign)||r.ad;const g=G[k]||(G[k]={k,s:0,l:0,i:0,c:0});g.s+=r.spend;g.l+=r.leads;g.i+=r.impressions;g.c+=r.clicks}
  const per=$('per');per.style.display='';per.className='row per';
  per.innerHTML=Object.entries(J.periods).map(([k,v])=>k==key?`<button><b style="padding:9px 14px;border-radius:10px;margin:-9px -14px;display:block">${v.label}</b></button>`:`<button data-p="${k}">${v.label}</button>`).join('');
  per.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{CUR=b.dataset.p;fromApi(J,CUR);ago()});
  draw({name:P.label,cur,rows:Object.values(G),at:new Date(J.updated).toLocaleString('ru')});
- if(!P.rows.length)$('out').innerHTML='<div class="empty">За этот период пока нет данных.</div>';}
+ if(!Object.keys(G).length)$('out').innerHTML='<div class="empty">За этот период пока нет данных.</div>';}
 let CUR='maximum',LAST=null;
 function getData(){const api='https://api.github.com/repos/nikitabondarenko966-hash/landing/contents/data_raz.json?ref=report-data&t='+Date.now();
  return fetch(api,{headers:{Accept:'application/vnd.github.raw+json'},cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).catch(()=>fetch('https://raw.githubusercontent.com/nikitabondarenko966-hash/landing/report-data/data_raz.json?'+Date.now()).then(r=>r.ok?r.json():Promise.reject())).catch(()=>fetch('../report/data_raz.json?'+Date.now()).then(r=>r.ok?r.json():null));}

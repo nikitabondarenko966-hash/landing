@@ -23,6 +23,7 @@ jobs:
       - name: Fetch every 5 minutes
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
+          META_TOKEN_RAZ: ${{ secrets.META_TOKEN_RAZ }}
           AD_ACCOUNT: '1042412950674807'
           CAMPAIGN_FILTER: 'ротенберг'
         run: |
@@ -32,8 +33,10 @@ jobs:
           end=$(( $(date +%s) + 335*60 ))
           while [ $(date +%s) -lt $end ]; do
             node report/fetch.mjs || true
+            META_TOKEN="$META_TOKEN_RAZ" AD_ACCOUNT=1841318830247691 CAMPAIGN_FILTER= OUT=report/data_raz.json node report/fetch.mjs || true
             cp report/data.json /tmp/out/data.json
-            ( cd /tmp/out && rm -rf .git && git init -q -b report-data && git add data.json \
+            cp report/data_raz.json /tmp/out/data_raz.json 2>/dev/null || true
+            ( cd /tmp/out && rm -rf .git && git init -q -b report-data && git add data.json data_raz.json \
               && git commit -qm "data $(date -u +%H:%M)" \
               && git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" report-data ) || echo "push failed"
             sleep 300

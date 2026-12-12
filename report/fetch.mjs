@@ -1,6 +1,7 @@
 import fs from 'fs';
 const T = process.env.META_TOKEN, ACC = process.env.AD_ACCOUNT, F = (process.env.CAMPAIGN_FILTER || '').toLowerCase();
-const OUT = new URL('./data.json', import.meta.url);
+const OUT = process.env.OUT ? new URL('file://' + require_path(process.env.OUT)) : new URL('./data.json', import.meta.url);
+function require_path(p){ return p.startsWith('/') ? p : process.cwd() + '/' + p; }
 function fail(m){ console.error(m); fs.writeFileSync(OUT, JSON.stringify({ updated: new Date().toISOString(), error: m })); process.exit(0); }
 if (!T) fail('Нет META_TOKEN в секретах GitHub');
 const LEAD = ['offsite_conversion.fb_pixel_lead', 'lead', 'onsite_web_lead', 'leadgen_grouped'];

@@ -1,0 +1,92 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Отчёт по креативам · Блог аналитика</title><meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070D1F;--card:#0E1830;--line:#1E2B4A;--ink:#EAF1FF;--mut:#8EA2C6;--acc:#4C9BFF}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--ink);font-family:Manrope,sans-serif}
+.w{max-width:1100px;margin:0 auto;padding:28px 20px 60px}h1{font:800 28px Manrope}.sub{color:var(--mut);font:600 14px Manrope;margin-top:6px}
+.drop{display:block;margin-top:22px;border:2px dashed var(--line);border-radius:18px;padding:26px;text-align:center;color:var(--mut);font:600 15px Manrope;cursor:pointer}
+.drop.on{border-color:var(--acc);color:var(--ink)}.drop b{color:var(--ink)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
+button,.btn{background:var(--card);border:1px solid var(--line);color:var(--ink);font:700 13px Manrope;padding:9px 14px;border-radius:10px;cursor:pointer}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}.kpi div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.kpi small{color:var(--mut);font:700 12px Manrope;text-transform:uppercase;letter-spacing:.04em}.kpi b{display:block;font:800 30px Manrope;margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}.c{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;position:relative}
+.c h3{font:800 14px Manrope}.c p{color:var(--mut);font:600 12px Manrope;margin-top:2px}
+.bars{margin-top:14px;display:flex;flex-direction:column;gap:12px}.br{display:grid;grid-template-columns:150px 1fr 96px;gap:10px;align-items:center;font:600 13px Manrope}
+.br .n{color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.br .v{text-align:right;font-weight:800}
+.tr{height:14px;background:transparent;position:relative}.tr i{position:absolute;left:0;top:0;bottom:0;background:var(--acc);border-radius:0 4px 4px 0;min-width:2px}
+.br:hover .tr i{filter:brightness(1.25)}.best .v::after{content:' ★';color:#FFD166}
+table{width:100%;border-collapse:collapse;margin-top:12px;font:600 13px Manrope}th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}th{color:var(--mut);font-weight:700;font-size:12px}
+td input{width:70px;background:var(--bg);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:5px;font:700 13px Manrope;text-align:right}
+.tip{position:fixed;pointer-events:none;background:#0B1328;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:600 12px Manrope;display:none;z-index:9}
+.per b{background:var(--acc);border-color:var(--acc)}.ads{margin-top:12px}.ad{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font:600 14px Manrope}.ad small{display:block;color:var(--mut);font:600 12px Manrope;margin-top:2px}
+.st{flex:none;display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;font:700 12px Manrope;background:#1A2540}.st i{width:8px;height:8px;border-radius:50%;background:currentColor}
+.st.wait{color:#FFC857}.st.wait i{animation:pl 1.2s infinite}.st.ok{color:#3DDC84}.st.bad{color:#FF6B6B}.st.off{color:#8EA2C6}@keyframes pl{50%{opacity:.25}}
+.empty{color:var(--mut);font:600 14px Manrope;margin-top:30px;text-align:center}.help{margin-top:26px;color:var(--mut);font:500 13px/1.6 Manrope}.help b{color:var(--ink)}
+@media(max-width:800px){.kpi{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.tw{overflow-x:auto}}
+
+:root{--bg:#0B0204;--card:rgba(255,255,255,.04);--line:rgba(233,200,138,.22);--ink:#F4E9DA;--mut:#a8968a;--acc:#E9C88A}
+body{background:#0B0204 radial-gradient(120% 700px at 50% 0%,#4A0F1E,#1A0509 60%,#0B0204) no-repeat}html{background:#0B0204}
+h1{font:700 52px/1 'Cormorant Garamond',serif!important;letter-spacing:-.01em}h1 i{color:#E9C88A}
+.brandrow{display:flex;align-items:center;gap:14px;margin-bottom:16px}.brandrow img{width:56px;height:56px;border-radius:50%;border:1px solid rgba(233,200,138,.5)}.brandrow b{font:700 26px 'Cormorant Garamond',serif;color:#E9C88A}.brandrow span{margin-left:auto;border:1px solid #E9C88A;color:#E9C88A;font:700 12px Manrope;padding:7px 12px;border-radius:999px;letter-spacing:.08em}
+.kpi div,.c{border-radius:18px!important;border:1px solid rgba(233,200,138,.25)!important;background:rgba(255,255,255,.035)!important}.kpi b{color:#E9C88A;font-family:'Cormorant Garamond',serif!important;font-size:36px!important}
+.kpi div:first-child{background:linear-gradient(135deg,#E9C88A,#C99A55)!important;border-color:#E9C88A!important}.kpi div:first-child small,.kpi div:first-child b{color:#1A0509!important}
+.tr i{background:linear-gradient(90deg,#C99A55,#E9C88A)!important}.per b{background:#E9C88A!important;color:#1A0509!important}button{border-radius:999px!important}
+.st{background:rgba(0,0,0,.35)!important}.st.ok{color:#9BE08A!important}.st.wait{color:#E9C88A!important}.st.bad{color:#FF6B6B!important}.c h3{font-family:'Cormorant Garamond',serif;font-size:22px}
+</style></head><body><div class="w">
+<div class="brandrow"><img src="logo.png" alt=""><b>Эльвира · Таро</b><span>LIVE · 5 мин</span></div><h1>Отчёт <i>по рекламе</i></h1><div class="sub">Траты в рублях, заявки и цена заявки по креативам. Обновляется автоматически каждые 5 минут.</div>
+<div class="row"><span class="sub" id="meta"></span></div>
+<div class="row" id="per" style="display:none"></div><div class="c ads" id="ads" style="display:none"><h3>Статус креативов</h3><div id="adl"></div></div><div id="out"><div class="empty">Загрузка…</div></div>
+</div><div class="tip" id="tip"></div>
+<script>
+const CN=n=>(n||'').replace(/\s*—\s*Копия/g,'').replace(/\s*"?Лиды"?/g,'').replace(/^./,c=>c.toUpperCase()).trim();
+const CR=[['видео','Видео с озвучкой'],['video','Видео с озвучкой'],['слил','Баннер «Слил банк»'],['разбира','Баннер «Разбираю матч»'],['экспресс','Баннер «Экспресс»']];
+const $=id=>document.getElementById(id);
+function csv(t){t=t.replace(/^﻿/,'');const d=(t.split('\n')[0].split(';').length>t.split('\n')[0].split(',').length)?';':',';const R=[];let r=[],c='',q=false;
+ for(let i=0;i<t.length;i++){const ch=t[i];if(q){if(ch=='"'){if(t[i+1]=='"'){c+='"';i++}else q=false}else c+=ch}else if(ch=='"')q=true;else if(ch==d){r.push(c);c=''}else if(ch=='\n'){r.push(c);R.push(r);r=[];c=''}else if(ch!='\r')c+=ch}
+ if(c||r.length){r.push(c);R.push(r)}return R.filter(x=>x.some(v=>v.trim()))}
+const num=v=>{if(v==null)return 0;v=String(v).replace(/[\s$₸₽€]/g,'').replace(/,(?=\d{1,2}$)/,'.').replace(/,/g,'');const n=parseFloat(v);return isNaN(n)?0:n};
+function col(h,res){return h.findIndex(x=>res.some(r=>r.test(x)))}
+function load(text,name){const R=csv(text);if(R.length<2)return alert('Пустой файл');const h=R[0].map(s=>s.trim().toLowerCase());
+ const iN=col(h,[/название объявления/,/^ad name/]),iS=col(h,[/потрачен|сумма затрат|amount spent/]),iL=col(h,[/^лиды|^leads$|лид/,/^результаты|^results/]),iI=col(h,[/^показы|^impressions/]),iC=col(h,[/клики по ссылке|link clicks/]);
+ if(iN<0||iS<0)return alert('Не нашёл колонки «Название объявления» и «Потраченная сумма». Выгрузи на уровне объявлений.');
+ const cur=(R[0][iS].match(/\((\w+)\)/)||[,'USD'])[1];const G={};
+ for(const r of R.slice(1)){const nm=(r[iN]||'').trim();if(!nm||/^(итого|total|всего)/i.test(nm))continue;const k=(CR.find(([w])=>nm.toLowerCase().includes(w))||[,nm])[1];
+  const g=G[k]||(G[k]={k,s:0,l:0,i:0,c:0});g.s+=num(r[iS]);g.l+=iL>=0?num(r[iL]):0;g.i+=iI>=0?num(r[iI]):0;g.c+=iC>=0?num(r[iC]):0}
+ const D={name,cur,rows:Object.values(G),at:new Date().toLocaleString('ru')};localStorage.setItem('rep',JSON.stringify(D));draw(D)}
+const f2=(n,d=2)=>n.toLocaleString('ru',{minimumFractionDigits:d,maximumFractionDigits:d});
+function bars(rows,key,fmt,best){const mx=Math.max(...rows.map(r=>r[key]||0),1e-9);const bi=best?rows.reduce((a,r,i)=>r[key]>0&&(a<0||(best=='min'?r[key]<rows[a][key]:r[key]>rows[a][key]))?i:a,-1):-1;
+ return '<div class="bars">'+rows.map((r,i)=>`<div class="br ${i==bi?'best':''}" data-t="${r.k}: ${fmt(r[key])}"><span class="n" title="${r.k}">${r.k}</span><span class="tr"><i style="width:${(r[key]||0)/mx*100}%"></i></span><span class="v">${r[key]?fmt(r[key]):'—'}</span></div>`).join('')+'</div>'}
+function draw(D){const J=JSON.parse(localStorage.getItem('joins')||'{}');const rows=D.rows.map(r=>({...r,cpl:r.l?r.s/r.l:0,j:J[r.k]||0,cpj:J[r.k]?r.s/J[r.k]:0,ctr:r.i?r.c/r.i*100:0})).sort((a,b)=>b.s-a.s);
+ const S=rows.reduce((a,r)=>a+r.s,0),L=rows.reduce((a,r)=>a+r.l,0),Jt=rows.reduce((a,r)=>a+r.j,0),c=D.cur,m=v=>f2(v)+' '+c;
+ $('meta').textContent=`${D.name} · обновлено ${D.at}`;
+ $('out').innerHTML=`<div class="kpi"><div><small>Потрачено</small><b>${m(S)}</b></div><div><small>Заявки с сайта</small><b>${f2(L,0)}</b></div><div><small>Цена заявки</small><b>${L?m(S/L):'—'}</b></div><div><small>Клики</small><b>${f2(rows.reduce((a,r)=>a+r.c,0),0)}</b></div></div>
+ <div class="grid"><div class="c"><h3>Потрачено</h3><p>по креативам, ${c}</p>${bars(rows,'s',m)}</div><div class="c"><h3>Заявки</h3><p>★ больше всех</p>${bars(rows,'l',v=>f2(v,0),'max')}</div><div class="c"><h3>Цена заявки</h3><p>меньше = лучше, ★ дешевле всех</p>${bars(rows,'cpl',m,'min')}</div></div>
+ <div class="c" style="margin-top:12px"><h3>Таблица</h3><div class="tw"><table><tr><th>Креатив</th><th>Потрачено</th><th>Показы</th><th>Клики</th><th>CTR</th><th>Заявки</th><th>Цена заявки</th></tr>
+ ${rows.map(r=>`<tr><td>${r.th?`<img src="${r.th}" style="width:44px;height:44px;object-fit:cover;border-radius:6px;vertical-align:middle;margin-right:10px">`:''}${r.k}</td><td>${m(r.s)}</td><td>${f2(r.i,0)}</td><td>${f2(r.c,0)}</td><td>${r.i?f2(r.ctr)+'%':'—'}</td><td>${f2(r.l,0)}</td><td>${r.l?m(r.cpl):'—'}</td></tr>`).join('')}
+ <tr><td><b>Итого</b></td><td><b>${m(S)}</b></td><td>${f2(rows.reduce((a,r)=>a+r.i,0),0)}</td><td>${f2(rows.reduce((a,r)=>a+r.c,0),0)}</td><td></td><td><b>${f2(L,0)}</b></td><td><b>${L?m(S/L):'—'}</b></td></tr></table></div></div>`;
+ document.querySelectorAll('td input').forEach(e=>e.onchange=()=>{const J=JSON.parse(localStorage.getItem('joins')||'{}');J[e.dataset.k]=+e.value||0;localStorage.setItem('joins',JSON.stringify(J));draw(D)});
+ document.querySelectorAll('.br').forEach(e=>{e.onmousemove=ev=>{const t=$('tip');t.style.display='block';t.textContent=e.dataset.t;t.style.left=ev.clientX+12+'px';t.style.top=ev.clientY+12+'px'};e.onmouseleave=()=>$('tip').style.display='none'})}
+const STS={PENDING_REVIEW:['wait','На проверке'],IN_PROCESS:['wait','Обработка'],PREAPPROVED:['ok','Одобрено'],ACTIVE:['ok','Активно'],DISAPPROVED:['bad','Отклонено'],WITH_ISSUES:['bad','Есть ошибки'],PENDING_BILLING_INFO:['bad','Нужна оплата'],PAUSED:['off','Пауза'],CAMPAIGN_PAUSED:['off','Пауза'],ADSET_PAUSED:['off','Пауза'],ARCHIVED:['off','В архиве'],DELETED:['off','Удалено']};
+function ads(J){window.ALBL={};let vn=0,pn=0;(J.ads||[]).filter(a=>!['DELETED','ARCHIVED'].includes(a.status)).forEach(a=>{const vid=/видео|video/i.test(a.ad);ALBL[a.ad_id]=(vid||/Новое объявление/i.test(a.ad))?(vid?'Видео '+(++vn):'Креатив '+(++pn)):a.ad});if(!J.ads||!J.ads.length)return;$('ads').style.display='';const now=Date.now();
+ $('adl').innerHTML=J.ads.filter(a=>!['DELETED','ARCHIVED'].includes(a.status)).map(a=>{let [c,t]=STS[a.status]||['wait',a.status];if(a.status=='ACTIVE'&&a.start&&new Date(a.start)>now){c='wait';t='Запланировано на '+new Date(a.start).toLocaleString('ru',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}
+ return `<div class="ad"><div style="display:flex;gap:12px;align-items:center">${a.thumb?`<img src="${a.thumb}" style="width:52px;height:52px;object-fit:cover;border-radius:8px">`:''}<div>${(window.ALBL&&ALBL[a.ad_id])||a.ad}<small>${CN(a.campaign)}</small></div></div><span class="st ${c}"><i></i>${t}</span></div>`}).join('')}
+function fromApi(J,key){const P=J.periods[key];const G={};let cur='USD';
+ const AL={};let vn=0,pn=0;(J.ads||[]).filter(a=>!['DELETED','ARCHIVED'].includes(a.status)).forEach(a=>{const vid=/видео|video/i.test(a.ad);const lbl=(vid||/Новое объявление/i.test(a.ad))?(vid?'Видео '+(++vn):'Креатив '+(++pn)):a.ad;AL[a.ad_id]={lbl,thumb:a.thumb};G[a.ad_id]=G[a.ad_id]||{k:lbl,th:a.thumb,s:0,l:0,i:0,c:0}});
+ const K=(c)=>c==='RUB'?1:(RATE&&RATE[c])||null;for(let r of P.rows){cur=r.cur||cur;const kk=K(cur);if(kk){r=Object.assign({},r,{spend:r.spend*kk})}const k=r.ad_id;if(!G[k])G[k]={k:(AL[k]||{}).lbl||r.ad,th:(AL[k]||{}).thumb,s:0,l:0,i:0,c:0};const g=G[k];g.s+=r.spend;g.l+=r.leads;g.i+=r.impressions;g.c+=r.clicks}
+ const per=$('per');per.style.display='';per.className='row per';
+ per.innerHTML=Object.entries(J.periods).map(([k,v])=>k==key?`<button><b style="padding:9px 14px;border-radius:10px;margin:-9px -14px;display:block">${v.label}</b></button>`:`<button data-p="${k}">${v.label}</button>`).join('');
+ per.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{CUR=b.dataset.p;fromApi(J,CUR);ago()});
+ draw({name:P.label+(cur!=='RUB'&&RATE&&RATE[cur]?' · по курсу ЦБ '+RATE[cur].toFixed(2)+' ₽/'+cur:''),cur:(cur==='RUB'||(RATE&&RATE[cur]))?'₽':cur,rows:Object.values(G),at:new Date(J.updated).toLocaleString('ru')});
+ if(!Object.keys(G).length)$('out').innerHTML='<div class="empty">За этот период пока нет данных.</div>';}
+let CUR='maximum',LAST=null;
+let RATE=null;fetch('https://www.cbr-xml-daily.ru/daily_json.js').then(r=>r.json()).then(d=>{RATE={USD:d.Valute.USD.Value,EUR:d.Valute.EUR.Value,KZT:d.Valute.KZT.Value/d.Valute.KZT.Nominal};if(LAST)fromApi(LAST,CUR in LAST.periods?CUR:'maximum')}).catch(()=>{});
+function getData(){const api='https://api.github.com/repos/nikitabondarenko966-hash/landing/contents/data_elvira.json?ref=report-data&t='+Date.now();
+ return fetch(api,{headers:{Accept:'application/vnd.github.raw+json'},cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).catch(()=>fetch('https://raw.githubusercontent.com/nikitabondarenko966-hash/landing/report-data/data_elvira.json?'+Date.now()).then(r=>r.ok?r.json():Promise.reject())).catch(()=>fetch('../report/data_elvira.json?'+Date.now()).then(r=>r.ok?r.json():null));}
+function load(){getData().then(J=>{if(J&&J.periods){LAST=J;ads(J);fromApi(J,CUR in J.periods?CUR:'maximum');ago();if(J.error){$('meta').textContent+=' · данные не обновляются, нужен новый доступ к Meta'}}else if(J&&J.error){$('out').innerHTML='<div class="empty">Данные временно не обновляются: нужен новый доступ к Meta.</div>'}}).catch(()=>{})}
+function ago(){if(!LAST)return;const m=Math.max(0,Math.round((Date.now()-new Date(LAST.updated))/60000));$('meta').textContent=(LAST.periods[CUR]||{}).label+' · обновлено '+(m<1?'только что':m+' мин назад');}
+setInterval(load,5*60*1000);setInterval(ago,30000);load();
+if(0)fetch('').then(r=>null).then(J=>{if(J&&J.error){$('meta').textContent='Ошибка автообновления: '+J.error;return}if(J&&J.periods){ads(J);fromApi(J,'last_7d')}}).catch(()=>{});
+
+</script></body></html>

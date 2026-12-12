@@ -38,7 +38,7 @@ button{border-radius:8px!important;font-family:Manrope!important}.st.ok{color:#C
 </style></head><body><div class="w">
 <div class="brandrow"><img src="logo.jpg" alt=""><b>Шишка VPN</b><span>LIVE · каждые 5 мин</span></div><h1>Отчёт<br>по рекламе</h1><div class="sub">Траты и заявки по кампаниям. Обновляется автоматически каждые 5 минут.</div>
 <div class="row"><span class="sub" id="meta"></span></div>
-<div class="row" id="per" style="display:none"></div><div class="c ads" id="ads" style="display:none"><h3>Статус кампаний</h3><div id="adl"></div></div><div id="out"><div class="empty">Загрузка…</div></div>
+<div class="row" id="per" style="display:none"></div><div class="c ads" id="ads" style="display:none"><h3>Статус креативов</h3><div id="adl"></div></div><div id="out"><div class="empty">Загрузка…</div></div>
 </div><div class="tip" id="tip"></div>
 <script>
 const CN=n=>(n||'').replace(/\s*—\s*Копия/g,'').replace(/\s*"?Лиды"?/g,'').replace(/^./,c=>c.toUpperCase()).trim();
@@ -65,17 +65,17 @@ function draw(D){const J=JSON.parse(localStorage.getItem('joins')||'{}');const r
  $('out').innerHTML=`<div class="kpi"><div><small>Потрачено</small><b>${m(S)}</b></div><div><small>Заявки с сайта</small><b>${f2(L,0)}</b></div><div><small>Цена заявки</small><b>${L?m(S/L):'—'}</b></div><div><small>Клики</small><b>${f2(rows.reduce((a,r)=>a+r.c,0),0)}</b></div></div>
  <div class="grid"><div class="c"><h3>Потрачено</h3><p>по креативам, ${c}</p>${bars(rows,'s',m)}</div><div class="c"><h3>Заявки</h3><p>★ больше всех</p>${bars(rows,'l',v=>f2(v,0),'max')}</div><div class="c"><h3>Цена заявки</h3><p>меньше = лучше, ★ дешевле всех</p>${bars(rows,'cpl',m,'min')}</div></div>
  <div class="c" style="margin-top:12px"><h3>Таблица</h3><div class="tw"><table><tr><th>Креатив</th><th>Потрачено</th><th>Показы</th><th>Клики</th><th>CTR</th><th>Заявки</th><th>Цена заявки</th></tr>
- ${rows.map(r=>`<tr><td>${r.k}</td><td>${m(r.s)}</td><td>${f2(r.i,0)}</td><td>${f2(r.c,0)}</td><td>${r.i?f2(r.ctr)+'%':'—'}</td><td>${f2(r.l,0)}</td><td>${r.l?m(r.cpl):'—'}</td></tr>`).join('')}
+ ${rows.map(r=>`<tr><td>${r.th?`<img src="${r.th}" style="width:44px;height:44px;object-fit:cover;border-radius:6px;vertical-align:middle;margin-right:10px">`:''}${r.k}</td><td>${m(r.s)}</td><td>${f2(r.i,0)}</td><td>${f2(r.c,0)}</td><td>${r.i?f2(r.ctr)+'%':'—'}</td><td>${f2(r.l,0)}</td><td>${r.l?m(r.cpl):'—'}</td></tr>`).join('')}
  <tr><td><b>Итого</b></td><td><b>${m(S)}</b></td><td>${f2(rows.reduce((a,r)=>a+r.i,0),0)}</td><td>${f2(rows.reduce((a,r)=>a+r.c,0),0)}</td><td></td><td><b>${f2(L,0)}</b></td><td><b>${L?m(S/L):'—'}</b></td></tr></table></div></div>`;
  document.querySelectorAll('td input').forEach(e=>e.onchange=()=>{const J=JSON.parse(localStorage.getItem('joins')||'{}');J[e.dataset.k]=+e.value||0;localStorage.setItem('joins',JSON.stringify(J));draw(D)});
  document.querySelectorAll('.br').forEach(e=>{e.onmousemove=ev=>{const t=$('tip');t.style.display='block';t.textContent=e.dataset.t;t.style.left=ev.clientX+12+'px';t.style.top=ev.clientY+12+'px'};e.onmouseleave=()=>$('tip').style.display='none'})}
 const STS={PENDING_REVIEW:['wait','На проверке'],IN_PROCESS:['wait','Обработка'],PREAPPROVED:['ok','Одобрено'],ACTIVE:['ok','Активно'],DISAPPROVED:['bad','Отклонено'],WITH_ISSUES:['bad','Есть ошибки'],PENDING_BILLING_INFO:['bad','Нужна оплата'],PAUSED:['off','Пауза'],CAMPAIGN_PAUSED:['off','Пауза'],ADSET_PAUSED:['off','Пауза'],ARCHIVED:['off','В архиве'],DELETED:['off','Удалено']};
-function ads(J){if(!J.ads||!J.ads.length)return;$('ads').style.display='';const now=Date.now();
+function ads(J){window.ALBL={};let vn=0,pn=0;(J.ads||[]).filter(a=>!['DELETED','ARCHIVED'].includes(a.status)).forEach(a=>{const vid=/видео|video/i.test(a.ad);ALBL[a.ad_id]=/Новое объявление/i.test(a.ad)?(vid?'Видео '+(++vn):'Креатив '+(++pn)):a.ad});if(!J.ads||!J.ads.length)return;$('ads').style.display='';const now=Date.now();
  $('adl').innerHTML=J.ads.filter(a=>!['DELETED','ARCHIVED'].includes(a.status)).map(a=>{let [c,t]=STS[a.status]||['wait',a.status];if(a.status=='ACTIVE'&&a.start&&new Date(a.start)>now){c='wait';t='Запланировано на '+new Date(a.start).toLocaleString('ru',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}
- return `<div class="ad"><div>${CN(a.campaign)}<small>${a.ad}</small></div><span class="st ${c}"><i></i>${t}</span></div>`}).join('')}
+ return `<div class="ad"><div style="display:flex;gap:12px;align-items:center">${a.thumb?`<img src="${a.thumb}" style="width:52px;height:52px;object-fit:cover;border-radius:8px">`:''}<div>${(window.ALBL&&ALBL[a.ad_id])||a.ad}<small>${CN(a.campaign)}</small></div></div><span class="st ${c}"><i></i>${t}</span></div>`}).join('')}
 function fromApi(J,key){const P=J.periods[key];const G={};let cur='USD';
- (J.ads||[]).filter(a=>!['DELETED','ARCHIVED'].includes(a.status)).forEach(a=>{const k=CN(a.campaign);G[k]=G[k]||{k,s:0,l:0,i:0,c:0}});
- for(const r of P.rows){cur=r.cur||cur;const k=CN(r.campaign)||r.ad;const g=G[k]||(G[k]={k,s:0,l:0,i:0,c:0});g.s+=r.spend;g.l+=r.leads;g.i+=r.impressions;g.c+=r.clicks}
+ const AL={};let vn=0,pn=0;(J.ads||[]).filter(a=>!['DELETED','ARCHIVED'].includes(a.status)).forEach(a=>{const vid=/видео|video/i.test(a.ad);const lbl=/Новое объявление/i.test(a.ad)?(vid?'Видео '+(++vn):'Креатив '+(++pn)):a.ad;AL[a.ad_id]={lbl,thumb:a.thumb};G[a.ad_id]=G[a.ad_id]||{k:lbl,th:a.thumb,s:0,l:0,i:0,c:0}});
+ for(const r of P.rows){cur=r.cur||cur;const k=r.ad_id;if(!G[k])G[k]={k:(AL[k]||{}).lbl||r.ad,th:(AL[k]||{}).thumb,s:0,l:0,i:0,c:0};const g=G[k];g.s+=r.spend;g.l+=r.leads;g.i+=r.impressions;g.c+=r.clicks}
  const per=$('per');per.style.display='';per.className='row per';
  per.innerHTML=Object.entries(J.periods).map(([k,v])=>k==key?`<button><b style="padding:9px 14px;border-radius:10px;margin:-9px -14px;display:block">${v.label}</b></button>`:`<button data-p="${k}">${v.label}</button>`).join('');
  per.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{CUR=b.dataset.p;fromApi(J,CUR);ago()});

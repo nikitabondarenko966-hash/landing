@@ -8,6 +8,7 @@ on:
     paths: ['report/fetch.mjs', '.github/workflows/meta-report.yml']
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: meta-report
   cancel-in-progress: true
@@ -48,3 +49,8 @@ jobs:
               && git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" report-data ) || echo "push failed"
             sleep 300
           done
+      - name: Start next round
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run meta-report.yml --ref main --repo ${{ github.repository }}

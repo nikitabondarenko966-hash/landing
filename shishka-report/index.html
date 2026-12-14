@@ -36,7 +36,7 @@ h1{font:800 44px/0.95 Unbounded,sans-serif!important;text-transform:uppercase;le
 button{border-radius:8px!important;font-family:Manrope!important}.st.ok{color:#C6FF00!important}.st.wait{color:#FFC857!important}.st.bad{color:#FF2D55!important}
 .c h3{text-transform:uppercase;letter-spacing:.06em}.st{background:#1c1c1c!important}
 </style></head><body><div class="w">
-<div class="brandrow"><img src="logo.jpg" alt=""><b>Шишка VPN</b><span>LIVE · каждые 5 мин</span></div><h1>Отчёт<br>по рекламе</h1><div class="sub">Траты и заявки по кампаниям. Обновляется автоматически каждые 5 минут.</div>
+<div class="brandrow"><img src="logo.jpg" alt=""><b>Шишка VPN</b><span>LIVE · каждые 5 мин</span></div><h1>Отчёт<br>по рекламе</h1><div class="sub">Траты и нажатия на кнопку бота. Обновляется автоматически каждые 5 минут. Запуски самого бота смотрите в админке: их всегда меньше, часть людей не доходит до «Старт».</div>
 <div class="row"><span class="sub" id="meta"></span></div>
 <div class="row" id="per" style="display:none"></div><div class="c ads" id="ads" style="display:none"><h3>Статус креативов</h3><div id="adl"></div></div><div id="out"><div class="empty">Загрузка…</div></div>
 </div><div class="tip" id="tip"></div>
@@ -62,9 +62,9 @@ function bars(rows,key,fmt,best){const mx=Math.max(...rows.map(r=>r[key]||0),1e-
 function draw(D){const J=JSON.parse(localStorage.getItem('joins')||'{}');const rows=D.rows.map(r=>({...r,cpl:r.l?r.s/r.l:0,j:J[r.k]||0,cpj:J[r.k]?r.s/J[r.k]:0,ctr:r.i?r.c/r.i*100:0})).sort((a,b)=>b.s-a.s);
  const S=rows.reduce((a,r)=>a+r.s,0),L=rows.reduce((a,r)=>a+r.l,0),Jt=rows.reduce((a,r)=>a+r.j,0),c=D.cur,m=v=>f2(v)+' '+c;
  $('meta').textContent=`${D.name} · обновлено ${D.at}`;
- $('out').innerHTML=`<div class="kpi"><div><small>Потрачено</small><b>${m(S)}</b></div><div><small>Заявки с сайта</small><b>${f2(L,0)}</b></div><div><small>Цена заявки</small><b>${L?m(S/L):'—'}</b></div><div><small>Клики</small><b>${f2(rows.reduce((a,r)=>a+r.c,0),0)}</b></div></div>
- <div class="grid"><div class="c"><h3>Потрачено</h3><p>по креативам, ${c}</p>${bars(rows,'s',m)}</div><div class="c"><h3>Заявки</h3><p>★ больше всех</p>${bars(rows,'l',v=>f2(v,0),'max')}</div><div class="c"><h3>Цена заявки</h3><p>меньше = лучше, ★ дешевле всех</p>${bars(rows,'cpl',m,'min')}</div></div>
- <div class="c" style="margin-top:12px"><h3>Таблица</h3><div class="tw"><table><tr><th>Креатив</th><th>Потрачено</th><th>Показы</th><th>Клики</th><th>CTR</th><th>Заявки</th><th>Цена заявки</th></tr>
+ $('out').innerHTML=`<div class="kpi"><div><small>Потрачено</small><b>${m(S)}</b></div><div><small>Нажали «Открыть бота»</small><b>${f2(L,0)}</b></div><div><small>Цена нажатия</small><b>${L?m(S/L):'—'}</b></div><div><small>Клики</small><b>${f2(rows.reduce((a,r)=>a+r.c,0),0)}</b></div></div>
+ <div class="grid"><div class="c"><h3>Потрачено</h3><p>по креативам, ${c}</p>${bars(rows,'s',m)}</div><div class="c"><h3>Нажали «Открыть бота»</h3><p>★ больше всех</p>${bars(rows,'l',v=>f2(v,0),'max')}</div><div class="c"><h3>Цена нажатия</h3><p>меньше = лучше, ★ дешевле всех</p>${bars(rows,'cpl',m,'min')}</div></div>
+ <div class="c" style="margin-top:12px"><h3>Таблица</h3><div class="tw"><table><tr><th>Креатив</th><th>Потрачено</th><th>Показы</th><th>Клики</th><th>CTR</th><th>Нажатия</th><th>Цена нажатия</th></tr>
  ${rows.map(r=>`<tr><td>${r.th?`<img src="${r.th}" style="width:44px;height:44px;object-fit:cover;border-radius:6px;vertical-align:middle;margin-right:10px">`:''}${r.k}</td><td>${m(r.s)}</td><td>${f2(r.i,0)}</td><td>${f2(r.c,0)}</td><td>${r.i?f2(r.ctr)+'%':'—'}</td><td>${f2(r.l,0)}</td><td>${r.l?m(r.cpl):'—'}</td></tr>`).join('')}
  <tr><td><b>Итого</b></td><td><b>${m(S)}</b></td><td>${f2(rows.reduce((a,r)=>a+r.i,0),0)}</td><td>${f2(rows.reduce((a,r)=>a+r.c,0),0)}</td><td></td><td><b>${f2(L,0)}</b></td><td><b>${L?m(S/L):'—'}</b></td></tr></table></div></div>`;
  document.querySelectorAll('td input').forEach(e=>e.onchange=()=>{const J=JSON.parse(localStorage.getItem('joins')||'{}');J[e.dataset.k]=+e.value||0;localStorage.setItem('joins',JSON.stringify(J));draw(D)});

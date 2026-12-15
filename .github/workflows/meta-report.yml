@@ -40,7 +40,7 @@ jobs:
             node report/fetch.mjs || true
             META_TOKEN="$META_TOKEN_RAZ" AD_ACCOUNT=1841318830247691 CAMPAIGN_FILTER= OUT=report/data_raz.json node report/fetch.mjs || true
             META_TOKEN="$META_TOKEN_SHISHKA" AD_ACCOUNT=4148886741910953 CAMPAIGN_FILTER= OUT=report/data_shishka.json node report/fetch.mjs || true
-            META_TOKEN="$META_TOKEN_OKBON" AD_ACCOUNT=4686832134861951 CAMPAIGN_FILTER=шишка OUT=report/data_shishka_ok.json node report/fetch.mjs || true
+            META_TOKEN="${META_TOKEN_OKBON:-$META_TOKEN}" AD_ACCOUNT=4686832134861951 CAMPAIGN_FILTER=шишка OUT=report/data_shishka_ok.json node report/fetch.mjs || true
             META_TOKEN="$META_TOKEN_ELVIRA" AD_ACCOUNT=40470163599298082 CAMPAIGN_FILTER= OUT=report/data_elvira.json node report/fetch.mjs || true
             cp report/data.json /tmp/out/data.json
             cp report/data_elvira.json /tmp/out/data_elvira.json 2>/dev/null || true

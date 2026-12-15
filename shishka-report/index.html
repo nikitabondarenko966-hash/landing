@@ -82,7 +82,7 @@ function fromApi(J,key){const P=J.periods[key];const G={};let cur='USD';
  draw({name:P.label,cur,rows:Object.values(G),at:new Date(J.updated).toLocaleString('ru')});
  if(!Object.keys(G).length)$('out').innerHTML='<div class="empty">За этот период пока нет данных.</div>';}
 let CUR='maximum',LAST=null;const SITE=c=>/сайт/i.test(c||'');
-function getData(){return fetch('data.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null)}
+function getData(){const loc=()=>fetch('data.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null);return fetch('https://raw.githubusercontent.com/nikitabondarenko966-hash/landing/report-data/data_shishka_ok.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(J=>J&&J.periods&&!J.error?J:loc()).catch(loc)}
 function load(){getData().then(J=>{if(J&&J.periods){LAST=J;ads(J);fromApi(J,CUR in J.periods?CUR:'maximum');ago();if(J.error){$('meta').textContent+=' · данные не обновляются, нужен новый доступ к Meta'}}else if(J&&J.error){$('out').innerHTML='<div class="empty">Данные временно не обновляются: нужен новый доступ к Meta.</div>'}}).catch(()=>{})}
 function ago(){if(!LAST)return;const m=Math.max(0,Math.round((Date.now()-new Date(LAST.updated))/60000));$('meta').textContent=(LAST.periods[CUR]||{}).label+' · обновлено '+(m<1?'только что':m+' мин назад');}
 $('out').after($('ads'));$('ads').style.marginTop='12px';setInterval(load,5*60*1000);setInterval(ago,30000);load();

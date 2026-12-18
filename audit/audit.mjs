@@ -15,7 +15,12 @@ const seen = new Set();
 for (const [name, t] of toks) {
   const T = { name, accounts: [] };
   try {
-    const accs = await all(`${V}/me/adaccounts?fields=account_id,name,account_status,disable_reason,currency,amount_spent,business{name}&limit=100&access_token=${t}`);
+    const accs = await all(`${V}/me/adaccounts?fields=account_id,name,account_status,disable_reason,currency,amount_spent&limit=100&access_token=${t}`);
+    const KNOWN = ['1042412950674807','1841318830247691','4148886741910953','4686832134861951','40470163599298082'];
+    for (const id of KNOWN) if (!accs.some(a => a.account_id === id)) {
+      const r = await (await fetch(`${V}/act_${id}?fields=account_id,name,account_status,disable_reason,currency,amount_spent&access_token=${t}`)).json();
+      if (!r.error) accs.push(r);
+    }
     for (const a of accs) {
       if (seen.has(a.account_id)) { T.accounts.push({ account_id: a.account_id, dup: true }); continue; }
       seen.add(a.account_id);

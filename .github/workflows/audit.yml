@@ -1,0 +1,23 @@
+name: Meta audit (read-only)
+on:
+  push:
+    branches: [claude/elegant-cori-hnbj8h]
+    paths: ['audit/audit.mjs', '.github/workflows/audit.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          META_TOKEN_RAZ: ${{ secrets.META_TOKEN_RAZ }}
+          META_TOKEN_SHISHKA: ${{ secrets.META_TOKEN_SHISHKA }}
+          META_TOKEN_ELVIRA: ${{ secrets.META_TOKEN_ELVIRA }}
+          META_TOKEN_OKBON: ${{ secrets.META_TOKEN_OKBON }}
+        run: node audit/audit.mjs
+      - uses: actions/upload-artifact@v4
+        with: { name: audit, path: audit/out.json }

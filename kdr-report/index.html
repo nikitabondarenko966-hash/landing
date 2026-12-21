@@ -47,9 +47,9 @@ function chart(d){const W=1000,H=200,ms=Math.max(1,...d.map(x=>x.spend)),ml=Math
  let s=d.map((x,i)=>`<rect x="${i*bw+bw*.18}" y="${H-x.spend/ms*H*.9}" width="${bw*.64}" height="${x.spend/ms*H*.9}" rx="3" fill="#3F3F46"><title>${x.d}: ${m(x.spend)}, заявок ${x.leads}</title></rect>`).join('');
  s+=`<polyline fill="none" stroke="#C8102E" stroke-width="3" points="${d.map((x,i)=>`${i*bw+bw/2},${H-x.leads/ml*H*.9}`).join(' ')}"/>`;
  s+=d.map((x,i)=>i%5==0?`<text x="${i*bw+bw/2}" y="218" fill="#8B8B94" font-size="12" text-anchor="middle">${x.d.slice(8)}.${x.d.slice(5,7)}</text>`:'').join('');$('ch').innerHTML=s}
-async function load(){try{const r=await fetch(SRC+'?t='+Date.now());const j=await r.json();if(j.periods)D=j;else if(!D)D=j;
+async function load(){try{let r=await fetch('https://api.github.com/repos/nikitabondarenko966-hash/landing/contents/data_kdr.json?ref=kdr-data',{headers:{Accept:'application/vnd.github.raw+json'},cache:'no-store'});if(!r.ok)r=await fetch(SRC+'?t='+Date.now());const j=await r.json();if(j.periods)D=j;else if(!D)D=j;
  const old=(Date.now()-new Date(D.updated))/36e5;$('upd').textContent='Обновлено '+ago(D.updated);
  const w=$('warn');if(j.error){w.style.display='block';w.textContent='Последнее обновление не удалось, показаны данные от '+new Date(D.updated).toLocaleString('ru-RU')+'.'}else if(old>2){w.style.display='block';w.textContent='Данные не обновлялись больше 2 часов.'}else w.style.display='none';
  $('dot').style.background=old>2||j.error?'#F59E0B':'#22C55E';render()}catch(e){if(!D){$('upd').textContent='Данные готовятся, обновите страницу через пару минут'}}}
-load();setInterval(load,60000);
+load();setInterval(load,120000);
 </script></body></html>

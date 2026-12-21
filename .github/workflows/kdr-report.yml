@@ -1,0 +1,47 @@
+name: KDR dashboard
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/kdr-report.yml']
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: kdr-report
+  cancel-in-progress: true
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch every 5 minutes
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN_KDR }}
+          AD_ACCOUNT: '509217575410729'
+          CAMPAIGN_FILTER: ''
+          DAILY: '1'
+          OUT: report/data_kdr.json
+        run: |
+          git config --global user.name "report-bot"
+          git config --global user.email "report-bot@users.noreply.github.com"
+          curl -sf "https://raw.githubusercontent.com/${{ github.repository }}/kdr-data/data_kdr.json" -o report/data_kdr.json || true
+          end=$(( $(date +%s) + 335*60 ))
+          while [ $(date +%s) -lt $end ]; do
+            node report/fetch.mjs || true
+            mkdir -p /tmp/k && cp report/data_kdr.json /tmp/k/
+            ( cd /tmp/k && rm -rf .git && git init -q -b kdr-data && git add data_kdr.json && git commit -qm "kdr $(date -u +%H:%M)" \
+              && git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" kdr-data ) || echo "push failed"
+            sleep 300
+          done
+      - name: Start next round
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run kdr-report.yml --ref main --repo ${{ github.repository }}

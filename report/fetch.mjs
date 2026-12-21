@@ -4,7 +4,7 @@ const OUT = process.env.OUT ? new URL('file://' + require_path(process.env.OUT))
 function require_path(p){ return p.startsWith('/') ? p : process.cwd() + '/' + p; }
 function fail(m){ console.error(m); let prev = {}; try { prev = JSON.parse(fs.readFileSync(OUT, 'utf8')); } catch (e) {} const out = prev.periods ? { ...prev, error: m, errorAt: new Date().toISOString() } : { updated: new Date().toISOString(), error: m }; fs.writeFileSync(OUT, JSON.stringify(out)); process.exit(0); }
 if (!T) fail('Нет META_TOKEN в секретах GitHub');
-const LEAD = ['offsite_conversion.fb_pixel_lead', 'lead', 'onsite_web_lead', 'leadgen_grouped'];
+const LEAD = ['offsite_conversion.fb_pixel_lead', 'lead', 'onsite_web_lead', 'leadgen_grouped', 'onsite_conversion.messaging_conversation_started_7d'];
 const PRESETS = { today: 'Сегодня', yesterday: 'Вчера', last_7d: '7 дней', last_30d: '30 дней', maximum: 'Всё время' };
 const DAYS = { last_7d: 6, last_30d: 29 };
 const ymd = d => d.toISOString().slice(0, 10);
@@ -32,5 +32,5 @@ async function statuses() {
     start: a.adset && a.adset.start_time }));
 }
 const data = { updated: new Date().toISOString(), account: ACC, filter: F, periods: {} };
-try { for (const [k, label] of Object.entries(PRESETS)) { data.periods[k] = { label, rows: await insights(k) }; console.log(k, data.periods[k].rows.length, 'объявлений'); } data.ads = await statuses(); console.log('ads', data.ads.length); } catch (e) { fail('Meta API: ' + e.message); }
+try { for (const [k, label] of Object.entries(PRESETS)) { data.periods[k] = { label, rows: await insights(k) }; console.log(k, data.periods[k].rows.length, 'объявлений'); } data.ads = await statuses(); if (process.env.DAILY) { const u = new Date(Date.now() + 5 * 3600e3), f = new Date(u - 29 * 864e5); const q = new URLSearchParams({ level: 'account', time_increment: '1', limit: '100', access_token: T, fields: 'spend,impressions,reach,inline_link_clicks,actions', time_range: JSON.stringify({ since: ymd(f), until: ymd(u) }) }); const j = await get(`https://graph.facebook.com/v27.0/act_${ACC}/insights?${q}`); data.daily = j.data.map(r => ({ d: r.date_start, spend: +r.spend || 0, impressions: +r.impressions || 0, reach: +r.reach || 0, clicks: +r.inline_link_clicks || 0, leads: (r.actions || []).filter(a => LEAD.includes(a.action_type) || a.action_type.startsWith('onsite_conversion.messaging_conversation_started')).reduce((m, a) => Math.max(m, +a.value), 0) })); } console.log('ads', data.ads.length); } catch (e) { fail('Meta API: ' + e.message); }
 fs.writeFileSync(OUT, JSON.stringify(data, null, 1));

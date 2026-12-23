@@ -11,8 +11,11 @@ header img{height:46px;filter:invert(1);mix-blend-mode:screen}
 .warn{display:none;margin-top:14px;padding:12px 14px;border-radius:12px;background:#2A1012;border:1px solid #5B1A20;color:#FCA5A5;font:600 13px Manrope}
 h1{font:800 28px Unbounded;letter-spacing:-.02em;margin:24px 0 4px}h1 b{color:var(--hi)}.sub{color:var(--mu);font-size:14px}
 .tabs{display:flex;gap:6px;margin:18px 0;flex-wrap:wrap}.tabs button{background:var(--card);border:1px solid var(--ln);color:var(--mu);font:700 13px Manrope;padding:9px 14px;border-radius:999px;cursor:pointer}.tabs button.on{background:var(--tx);color:#000;border-color:var(--tx)}
+.tabs{align-items:center}.rng{display:flex;align-items:center;gap:8px;margin-left:auto;color:var(--mu);font:600 13px Manrope}.rng input{color-scheme:dark;-webkit-appearance:none;appearance:none;min-width:0;background:var(--card);border:1px solid var(--ln);color:var(--tx);font:700 13px Manrope;padding:8px 12px;border-radius:999px;height:38px}.rng.on input{border-color:var(--tx)}
+@media(max-width:760px){.rng{margin-left:0;width:100%}.rng label{flex:1;display:flex;align-items:center;gap:8px;min-width:0}.rng input{flex:1;width:100%;font-size:16px;height:42px}}
 .kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}.kpi div{background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:16px}
 .kpi span{display:block;font:700 11px Manrope;letter-spacing:.12em;text-transform:uppercase;color:var(--mu)}.kpi b{display:block;font:800 26px Unbounded;margin-top:8px;letter-spacing:-.02em}.kpi div.hl{border-color:#5B1A20;background:linear-gradient(160deg,#1E0C0F,#141416)}.kpi div.hl b{color:#fff}
+@media(max-width:480px){.kpi b{font-size:21px}}
 .card{background:var(--card);border:1px solid var(--ln);border-radius:18px;padding:18px;margin-top:14px}.card h2{font:800 16px Unbounded;margin-bottom:12px}
 svg{width:100%;height:220px;display:block}.leg{display:flex;gap:16px;font:600 12px Manrope;color:var(--mu);margin-top:8px}.leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
 table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;font:700 10.5px Manrope;letter-spacing:.1em;text-transform:uppercase;color:var(--mu);padding:8px 8px;border-bottom:1px solid var(--ln)}td{padding:10px 8px;border-bottom:1px solid #1C1C20;vertical-align:middle}td.n,th.n{text-align:right;white-space:nowrap}
@@ -23,33 +26,46 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;font
 <header><img src=logo.jpg alt=KDR><div class=upd><span class=dot id=dot></span><span id=upd>загрузка…</span></div></header>
 <div class=warn id=warn></div>
 <h1>Отчёт по <b>рекламе</b></h1><p class=sub>Instagram и Facebook · данные из рекламного кабинета обновляются автоматически</p>
-<div class=tabs id=tabs></div>
+<div class=tabs><div id=tabs style="display:contents"></div><div class=rng id=rng><label>с <input type=date id=from aria-label="Начало периода"></label><label>по <input type=date id=to aria-label="Конец периода"></label></div></div>
 <div class=kpi id=kpi></div>
-<div class=card><h2>Динамика за 30 дней</h2><svg id=ch viewBox="0 0 1000 220" preserveAspectRatio=none></svg><div class=leg><span><i style="background:#3F3F46"></i>Расход, $</span><span><i style="background:#C8102E"></i>Заявки</span></div></div>
+<div class=card><h2 id=cht>Динамика</h2><svg id=ch></svg><div class=leg><span><i style="background:#3F3F46"></i>Расход, $</span><span><i style="background:#C8102E"></i>Заявки</span></div></div>
 <div class=card><h2>Объявления</h2><div class=wrap><table id=tb></table></div></div>
 <footer>KDR · студия оклейки кузова</footer></div>
 <script>
 const SRC='https://raw.githubusercontent.com/nikitabondarenko966-hash/landing/kdr-data/data_kdr.json';
-let D,cur='last_7d';const $=id=>document.getElementById(id);
+let D,cur='last_7d',F='',U='';const $=id=>document.getElementById(id);
 const m=v=>'$'+v.toLocaleString('ru-RU',{minimumFractionDigits:2,maximumFractionDigits:2}),n=v=>Math.round(v).toLocaleString('ru-RU');
 function ago(t){const s=(Date.now()-new Date(t))/1e3;return s<90?'только что':s<3600?Math.round(s/60)+' мин назад':s<86400?Math.round(s/3600)+' ч назад':Math.round(s/86400)+' дн назад'}
+const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const LB={today:'Сегодня',yesterday:'Вчера',last_7d:'7 дней',last_30d:'30 дней',month:'Этот месяц',maximum:'Всё время'};
+const today=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Almaty',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+const add=(d,k)=>new Date(Date.parse(d+'T00:00:00Z')+k*864e5).toISOString().slice(0,10),dm=d=>d.slice(8)+'.'+d.slice(5,7);
+function range(){const t=today(),first=D.days.length?D.days[0].d:t;
+ let [f,u]=cur=='custom'?[F,U]:cur=='today'?[t,t]:cur=='yesterday'?[add(t,-1),add(t,-1)]:cur=='last_7d'?[add(t,-6),t]:cur=='last_30d'?[add(t,-29),t]:cur=='month'?[t.slice(0,8)+'01',t]:[first,t];
+ if(f<first)f=first;if(u<f)u=f;return [f,u,first,t]}
+function pick(){const a=$('from'),b=$('to');if(!a.value||!b.value||!a.checkValidity()||!b.checkValidity())return;[F,U]=[a.value,b.value].sort();cur='custom';render()}
 function render(){
- const P=D.periods||{};$('tabs').innerHTML=Object.entries(P).map(([k,p])=>`<button class="${k==cur?'on':''}" onclick="cur='${k}';render()">${p.label}</button>`).join('');
- const rows=(P[cur]||{rows:[]}).rows,s=rows.reduce((a,r)=>(a.spend+=r.spend,a.imp+=r.impressions,a.cl+=r.clicks,a.ld+=r.leads,a),{spend:0,imp:0,cl:0,ld:0});
+ if(!D||!D.days)return;const [f,u,first,t]=range();
+ $('tabs').innerHTML=Object.entries(LB).map(([k,l])=>`<button class="${k==cur?'on':''}" onclick="cur='${k}';render()">${l}</button>`).join('');
+ $('rng').className='rng'+(cur=='custom'?' on':'');[['from',f],['to',u]].forEach(([i,v])=>{const e=$(i);e.min=first;e.max=t;if(e.value!=v&&document.activeElement!=e)e.value=v});
+ const rows=D.days.filter(r=>r.d>=f&&r.d<=u),s=rows.reduce((a,r)=>(a.spend+=r.spend,a.imp+=r.impressions,a.cl+=r.clicks,a.ld+=r.leads,a),{spend:0,imp:0,cl:0,ld:0});
  $('kpi').innerHTML=[['Расход',m(s.spend),1],['Заявки',n(s.ld),1],['Цена заявки',s.ld?m(s.spend/s.ld):'—',1],['Показы',n(s.imp)],['Клики',n(s.cl)],['CTR',s.imp?(s.cl/s.imp*100).toFixed(2)+'%':'—'],['Цена клика',s.cl?m(s.spend/s.cl):'—']].map(([a,b,h])=>`<div class="${h?'hl':''}"><span>${a}</span><b>${b}</b></div>`).join('');
  const st={};(D.ads||[]).forEach(a=>st[a.ad_id]=a);
  const ag={};rows.forEach(r=>{const k=r.ad_id;ag[k]=ag[k]||{...r,spend:0,impressions:0,clicks:0,leads:0};ag[k].spend+=r.spend;ag[k].impressions+=r.impressions;ag[k].clicks+=r.clicks;ag[k].leads+=r.leads});
  const L=Object.values(ag).sort((a,b)=>b.spend-a.spend);
- $('tb').innerHTML='<tr><th>Объявление</th><th class=n>Расход</th><th class=n>Показы</th><th class=n>Клики</th><th class=n>CTR</th><th class=n>Заявки</th><th class=n>Цена заявки</th></tr>'+(L.length?L.map(r=>{const a=st[r.ad_id]||{};return `<tr><td><div class=ad>${a.thumb?`<img src="${a.thumb}" loading=lazy>`:'<img>'}<div>${r.ad}<small>${r.campaign||''} · <span class="st ${a.status=='ACTIVE'?'a':''}">${a.status=='ACTIVE'?'активно':'выкл'}</span></small></div></div></td><td class=n>${m(r.spend)}</td><td class=n>${n(r.impressions)}</td><td class=n>${n(r.clicks)}</td><td class=n>${r.impressions?(r.clicks/r.impressions*100).toFixed(2)+'%':'—'}</td><td class=n>${n(r.leads)}</td><td class=n>${r.leads?m(r.spend/r.leads):'—'}</td></tr>`}).join(''):'<tr><td colspan=7 style="color:#8B8B94;padding:20px">За этот период показов не было</td></tr>');
- chart(D.daily||[]);
+ $('tb').innerHTML='<tr><th>Объявление</th><th class=n>Расход</th><th class=n>Показы</th><th class=n>Клики</th><th class=n>CTR</th><th class=n>Заявки</th><th class=n>Цена заявки</th></tr>'+(L.length?L.map(r=>{const a=st[r.ad_id]||{};return `<tr><td><div class=ad>${a.thumb?`<img src="${a.thumb}" loading=lazy>`:'<img>'}<div>${esc(r.ad)}<small>${esc(r.campaign)} · <span class="st ${a.status=='ACTIVE'?'a':''}">${a.status=='ACTIVE'?'активно':'выкл'}</span></small></div></div></td><td class=n>${m(r.spend)}</td><td class=n>${n(r.impressions)}</td><td class=n>${n(r.clicks)}</td><td class=n>${r.impressions?(r.clicks/r.impressions*100).toFixed(2)+'%':'—'}</td><td class=n>${n(r.leads)}</td><td class=n>${r.leads?m(r.spend/r.leads):'—'}</td></tr>`}).join(''):'<tr><td colspan=7 style="color:#8B8B94;padding:20px">За этот период показов не было</td></tr>');
+ const by={};for(let d=f;d<=u;d=add(d,1))by[d]={d,spend:0,leads:0};rows.forEach(r=>{by[r.d].spend+=r.spend;by[r.d].leads+=r.leads});
+ $('cht').textContent='Динамика · '+(f==u?dm(f):dm(f)+' – '+dm(u));chart(Object.values(by));
 }
-function chart(d){const W=1000,H=200,ms=Math.max(1,...d.map(x=>x.spend)),ml=Math.max(1,...d.map(x=>x.leads)),bw=W/Math.max(d.length,1);
- let s=d.map((x,i)=>`<rect x="${i*bw+bw*.18}" y="${H-x.spend/ms*H*.9}" width="${bw*.64}" height="${x.spend/ms*H*.9}" rx="3" fill="#3F3F46"><title>${x.d}: ${m(x.spend)}, заявок ${x.leads}</title></rect>`).join('');
- s+=`<polyline fill="none" stroke="#C8102E" stroke-width="3" points="${d.map((x,i)=>`${i*bw+bw/2},${H-x.leads/ml*H*.9}`).join(' ')}"/>`;
- s+=d.map((x,i)=>i%5==0?`<text x="${i*bw+bw/2}" y="218" fill="#8B8B94" font-size="12" text-anchor="middle">${x.d.slice(8)}.${x.d.slice(5,7)}</text>`:'').join('');$('ch').innerHTML=s}
-async function load(){try{let r=await fetch('https://api.github.com/repos/nikitabondarenko966-hash/landing/contents/data_kdr.json?ref=kdr-data',{headers:{Accept:'application/vnd.github.raw+json'},cache:'no-store'});if(!r.ok)r=await fetch(SRC+'?t='+Date.now());const j=await r.json();if(j.periods)D=j;else if(!D)D=j;
+function chart(d){const W=$('ch').clientWidth||1000,H=200,ms=Math.max(1,...d.map(x=>x.spend)),ml=Math.max(1,...d.map(x=>x.leads)),bw=W/Math.max(d.length,1),w=Math.min(bw*.64,64),k=Math.ceil(d.length/(W/52)),X=i=>i*bw+bw/2,Y=x=>H-x.leads/ml*H*.9;
+ $('ch').setAttribute('viewBox',`0 0 ${W} 220`);
+ let s=d.map((x,i)=>`<rect x="${X(i)-w/2}" y="${H-x.spend/ms*H*.9}" width="${w}" height="${x.spend/ms*H*.9}" rx="3" fill="#3F3F46"><title>${dm(x.d)}: ${m(x.spend)}, заявок ${x.leads}</title></rect>`).join('');
+ s+=d.length>1?`<polyline fill="none" stroke="#C8102E" stroke-width="3" points="${d.map((x,i)=>`${X(i)},${Y(x)}`).join(' ')}"/>`:d.map((x,i)=>`<circle cx="${X(i)}" cy="${Y(x)}" r="5" fill="#C8102E"/>`).join('');
+ s+=d.map((x,i)=>i%k==0?`<text x="${X(i)}" y="216" fill="#8B8B94" font-size="12" text-anchor="middle">${dm(x.d)}</text>`:'').join('');$('ch').innerHTML=s}
+async function load(){try{let r=await fetch('https://api.github.com/repos/nikitabondarenko966-hash/landing/contents/data_kdr.json?ref=kdr-data',{headers:{Accept:'application/vnd.github.raw+json'},cache:'no-store'});if(!r.ok)r=await fetch(SRC+'?t='+Date.now());const j=await r.json();if(j.days)D=j;else if(!D)throw 0;
  const old=(Date.now()-new Date(D.updated))/36e5;$('upd').textContent='Обновлено '+ago(D.updated);
  const w=$('warn');if(j.error){w.style.display='block';w.textContent='Последнее обновление не удалось, показаны данные от '+new Date(D.updated).toLocaleString('ru-RU')+'.'}else if(old>2){w.style.display='block';w.textContent='Данные не обновлялись больше 2 часов.'}else w.style.display='none';
  $('dot').style.background=old>2||j.error?'#F59E0B':'#22C55E';render()}catch(e){if(!D){$('upd').textContent='Данные готовятся, обновите страницу через пару минут'}}}
+$('from').onchange=$('to').onchange=pick;$('from').onblur=$('to').onblur=()=>render();addEventListener('resize',()=>render());
 load();setInterval(load,120000);
 </script></body></html>

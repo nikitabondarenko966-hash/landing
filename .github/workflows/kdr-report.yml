@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/kdr-report.yml']
+    paths: ['.github/workflows/kdr-report.yml', 'report/fetch-kdr.mjs']
 permissions:
   contents: write
   actions: write
@@ -25,8 +25,7 @@ jobs:
         env:
           META_TOKEN: ${{ secrets.META_TOKEN_KDR }}
           AD_ACCOUNT: '509217575410729'
-          CAMPAIGN_FILTER: ''
-          DAILY: '1'
+          SINCE: '2026-12-13'
           OUT: report/data_kdr.json
         run: |
           git config --global user.name "report-bot"
@@ -34,7 +33,7 @@ jobs:
           curl -sf "https://raw.githubusercontent.com/${{ github.repository }}/kdr-data/data_kdr.json" -o report/data_kdr.json || true
           end=$(( $(date +%s) + 335*60 ))
           while [ $(date +%s) -lt $end ]; do
-            node report/fetch.mjs || true
+            node report/fetch-kdr.mjs || true
             mkdir -p /tmp/k && cp report/data_kdr.json /tmp/k/
             ( cd /tmp/k && rm -rf .git && git init -q -b kdr-data && git add data_kdr.json && git commit -qm "kdr $(date -u +%H:%M)" \
               && git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" kdr-data ) || echo "push failed"

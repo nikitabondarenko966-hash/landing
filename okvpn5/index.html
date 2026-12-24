@@ -1,0 +1,35 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>OKVPN: VPN в одну кнопку</title><meta name="description" content="Instagram, YouTube, WhatsApp и ChatGPT открываются. Ключ выдаёт бот в Telegram."><meta name="theme-color" content="#26252B"><link rel="icon" href="logo.svg">
+<link rel="preload" href="cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2655676171597637');fbq('track','PageView');
+function go(a){try{fbq('track','Lead')}catch(e){}setTimeout(function(){location.href=a.href},150);return false}</script>
+<style>@font-face{font-family:F;src:url(cyrillic.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}@font-face{font-family:F;src:url(latin.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+*{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%}body{font-family:F,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}a{color:inherit}
+.w{max-width:480px;margin:0 auto;padding:0 20px}h1,h2{text-wrap:balance}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:10px 20px calc(12px + env(safe-area-inset-bottom));transform:translateY(110%);transition:transform .25s;z-index:5}.bar.on{transform:none}.bar .btn{max-width:440px;margin:0 auto}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:700;font-size:18px;line-height:1.2;padding:19px 16px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+
+body{--bg:#26252B;--ink:#FFF3E9;--mut:#ABA39F;--line:#45424A;--acc:#FFBC87;--on:#26252B;background:var(--bg);color:var(--ink);transition:background .5s,color .5s;padding-bottom:110px}
+body.v{--bg:#FFBC87;--ink:#26252B;--mut:#70442A;--line:#E59C64;--acc:#A33F10;--on:#fff}
+.top{display:flex;align-items:center;gap:10px;padding:18px 0;font-weight:700;font-size:17px}.top img{width:34px;height:34px;border-radius:9px;object-fit:contain;background:#fff;padding:4px}
+h1{font-size:clamp(42px,13vw,58px);line-height:.98;letter-spacing:-.045em;font-weight:800;margin-top:10px}
+.sw{display:block;width:100%;height:112px;border:0;border-radius:56px;background:var(--line);position:relative;margin:24px 0 10px;cursor:pointer;transition:background .4s;color:inherit;font:inherit}
+.v .sw{background:#A33F10}.sw i{position:absolute;left:10px;top:10px;width:92px;height:92px;border-radius:50%;background:#fff;transition:left .45s cubic-bezier(.3,1.3,.5,1)}.v .sw i{left:calc(100% - 102px)}
+.sw span{position:absolute;inset:0;display:grid;place-items:center;font-size:24px;font-weight:700;letter-spacing:-.02em;color:#fff}.sw .b{opacity:0}.v .sw .b{opacity:1}.v .sw .a{opacity:0}
+.sw .a{padding-left:70px}.sw .b{padding-right:70px}
+.apps{list-style:none;margin-top:8px}.apps li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:18px;font-weight:600}.apps em{font-style:normal;font-weight:500;color:var(--mut)}.apps em:after{content:"не открывается"}.v .apps em{color:var(--acc);font-weight:700}.v .apps em:after{content:"открыто"}
+.btn{background:var(--acc);color:var(--on);border-radius:20px;transition:background .5s,color .5s}#cta{margin-top:20px}.sub{font-size:14px;color:var(--mut);margin-top:10px;text-align:center}
+h2{font-size:32px;line-height:1.05;letter-spacing:-.035em;font-weight:800;margin:56px 0 16px}
+ol{list-style:none;counter-reset:n}ol li{counter-increment:n;display:grid;grid-template-columns:44px 1fr;padding:14px 0;font-size:17px;line-height:1.4}ol li:before{content:counter(n);font-size:30px;line-height:1;font-weight:800;color:var(--acc)}ol b{display:block;font-size:19px;line-height:1.25}
+.in p{font-size:17px;line-height:1.45;padding:14px 0;border-top:1px solid var(--line)}.in b{display:block;font-size:19px;margin-bottom:2px}
+.bar{background:var(--bg);transition:transform .25s,background .5s}.foot{margin-top:48px;font-size:14px;color:var(--mut)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><div class="w"><div class="top"><img src="logo.svg" alt="">OKVPN</div>
+<h1>VPN<br>в&nbsp;одну кнопку</h1>
+<button class="sw" id="sw" role="switch" aria-checked="false" aria-label="Включить VPN"><i></i><span class="a">Выключен</span><span class="b">Включён</span></button>
+<ul class="apps"><li>Instagram<em></em></li><li>YouTube<em></em></li><li>WhatsApp<em></em></li><li>ChatGPT<em></em></li></ul>
+<a class="btn" id="cta" href="https://t.me/okvpn_xbot?start=promo_December-2" onclick="return go(this)">Получить ключ в Telegram</a><p class="sub">Промокод уже внутри ссылки</p>
+<h2>Подключить за минуту</h2><ol><li><div><b>Откройте бота</b>Кнопка ведёт прямо в OKVPN в Telegram.</div></li><li><div><b>Возьмите ключ</b>Он один на все страны.</div></li><li><div><b>Вставьте в OK CONNECT</b>Приложение есть в App Store и Google Play.</div></li></ol>
+<h2>Что внутри</h2><div class="in"><p><b>Устройства без лимита</b>Телефон, ноутбук и вся семья на одной подписке.</p><p><b>Белые списки</b>Отдельная локация на случай, когда урезают мобильный интернет.</p><p><b>Локация «Россия»</b>Для банков и сервисов РФ, если вы за&nbsp;границей.</p></div>
+<p class="foot">OKVPN, VPN в Telegram</p></div><div class="bar" id="bar"><a class="btn"  href="https://t.me/okvpn_xbot?start=promo_December-2" onclick="return go(this)">Получить ключ</a></div>
+<script>(function(){var b=document.body,s=document.getElementById('sw'),t;function set(v){b.classList.toggle('v',v);s.setAttribute('aria-checked',v)}s.onclick=function(){clearTimeout(t);set(!b.classList.contains('v'))};if(matchMedia('(prefers-reduced-motion:reduce)').matches)set(true);else t=setTimeout(function(){set(true)},1600)})()</script><script>new IntersectionObserver(function(e){document.getElementById('bar').classList.toggle('on',!e[0].isIntersecting)}).observe(document.getElementById('cta'))</script></body></html>

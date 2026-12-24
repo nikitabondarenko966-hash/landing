@@ -14,9 +14,9 @@ body{background:#EDF0F5;color:#10131A;padding-bottom:110px}
 h1{font-size:clamp(38px,11.4vw,52px);line-height:1;letter-spacing:-.045em;font-weight:800;margin-top:6px}
 .lead{font-size:17px;line-height:1.45;color:#48505F;margin-top:12px}
 .chat{background:#CBD7EE;border-radius:26px;padding:14px;margin-top:20px;display:flex;flex-direction:column;gap:7px;min-height:0;justify-content:flex-end}
-.m{max-width:82%;background:#fff;border-radius:18px 18px 18px 6px;padding:8px 13px 9px;font-size:16px;line-height:1.35;align-self:flex-start;animation:in .35s both}.m b{display:block;font-size:13px;font-weight:600;color:#1F3DFF}.m.r b{color:#B1390E}.m.g b{color:#0B7A4B}
+.m{max-width:82%;background:#fff;border-radius:18px 18px 18px 6px;padding:8px 13px 9px;font-size:16px;line-height:1.35;align-self:flex-start}.m b{display:block;font-size:13px;font-weight:600;color:#1F3DFF}.m.r b{color:#B1390E}.m.g b{color:#0B7A4B}
 .me{align-self:flex-end;background:#1F3DFF;color:#fff;border-radius:18px 18px 6px 18px}
-.m:nth-child(1){animation-delay:.1s}.m:nth-child(2){animation-delay:.7s}.m:nth-child(3){animation-delay:1.3s}.m:nth-child(4){animation-delay:2.1s}.m:nth-child(5){animation-delay:2.9s}.m:nth-child(6){animation-delay:3.5s}
+.m:nth-child(n+4){animation:in .35s both}.m:nth-child(4){animation-delay:.7s}.m:nth-child(5){animation-delay:1.4s}.m:nth-child(6){animation-delay:2s}
 @keyframes in{from{opacity:0;transform:translateY(10px)}}
 .btn{background:#1F3DFF;color:#fff;border-radius:18px}#cta{margin-top:16px}.sub{font-size:14px;color:#5A6272;margin-top:10px;text-align:center}
 h2{font-size:31px;line-height:1.06;letter-spacing:-.035em;font-weight:800;margin:56px 0 14px}
@@ -24,7 +24,7 @@ h2{font-size:31px;line-height:1.06;letter-spacing:-.035em;font-weight:800;margin
 .card{background:#fff;border-radius:22px;padding:4px 18px}.card p{padding:16px 0;font-size:16px;line-height:1.45;color:#48505F}.card p+p{border-top:1px solid #E1E6EF}.card b{display:block;font-size:18px;color:#10131A;margin-bottom:2px}
 ol{padding-left:0;list-style:none;counter-reset:n}ol li{counter-increment:n;font-size:17px;line-height:1.45;padding:10px 0 10px 40px;position:relative;color:#48505F}ol li:before{content:counter(n);position:absolute;left:0;font-weight:800;font-size:24px;line-height:1.1;color:#1F3DFF}ol b{color:#10131A}
 .bar{background:#EDF0F5}.foot{margin-top:44px;font-size:14px;color:#5A6272}
-@media(prefers-reduced-motion:reduce){.m{animation:none}}
+@media(prefers-reduced-motion:reduce){.m:nth-child(n+4){animation:none}}
 </style></head><body><div class="w"><div class="top"><img src="logo.svg" alt="">OKVPN</div>
 <h1>Один VPN<br>на&nbsp;всю семью</h1><p class="lead">Берёте один ключ и раздаёте своим. Устройств сколько угодно.</p>
 <div class="chat"><div class="m"><b>Мама</b>Опять WhatsApp не звонит</div><div class="m r"><b>Брат</b>И ютуб крутит</div><div class="m g"><b>Бабушка</b>А у меня всё пропало</div><div class="m me">Вот ключ, подходит всем</div><div class="m"><b>Мама</b>Заработало! А на планшет?</div><div class="m me">Тот же</div></div>

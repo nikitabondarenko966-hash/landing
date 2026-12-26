@@ -1,0 +1,759 @@
+{
+ "updated": "2026-12-26T12:53:35.863Z",
+ "account": "4148886741910953",
+ "filter": "",
+ "periods": {
+  "today": {
+   "label": "Сегодня",
+   "rows": []
+  },
+  "yesterday": {
+   "label": "Вчера",
+   "rows": []
+  },
+  "last_7d": {
+   "label": "7 дней",
+   "rows": []
+  },
+  "last_30d": {
+   "label": "30 дней",
+   "rows": [
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\" — Копия — Копия",
+     "ad_id": "120248949799130284",
+     "spend": 0.03,
+     "impressions": 28,
+     "clicks": 0,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\" — Копия",
+     "ad_id": "120248949799140284",
+     "spend": 0.11,
+     "impressions": 124,
+     "clicks": 4,
+     "leads": 1,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\" — Копия — Копия",
+     "ad_id": "120248950204490284",
+     "spend": 0.04,
+     "impressions": 77,
+     "clicks": 0,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\" — Копия",
+     "ad_id": "120248950204500284",
+     "spend": 0,
+     "impressions": 1,
+     "clicks": 0,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "видео",
+     "ad_id": "120248950204510284",
+     "spend": 0,
+     "impressions": 20,
+     "clicks": 0,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\" — Копия — Копия",
+     "ad_id": "120248951057730284",
+     "spend": 0.04,
+     "impressions": 14,
+     "clicks": 1,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\" — Копия — Копия",
+     "ad_id": "120248951057750284",
+     "spend": 0.01,
+     "impressions": 7,
+     "clicks": 0,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+     "adset": "Новая группа объявлений с целью \"Лиды\" — перезапуск 13.12",
+     "ad": "фото 1 — 3 дня бесплатно",
+     "ad_id": "120248961660410284",
+     "spend": 2.28,
+     "impressions": 2270,
+     "clicks": 18,
+     "leads": 6,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+     "adset": "Новая группа объявлений с целью \"Лиды\" — перезапуск 13.12",
+     "ad": "фото 2 — 3 дня бесплатно",
+     "ad_id": "120248961661510284",
+     "spend": 0.31,
+     "impressions": 293,
+     "clicks": 2,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+     "adset": "Новая группа объявлений с целью \"Лиды\" — перезапуск 13.12",
+     "ad": "видео",
+     "ad_id": "120248961661680284",
+     "spend": 0.1,
+     "impressions": 83,
+     "clicks": 1,
+     "leads": 1,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+     "adset": "Новая группа объявлений с целью \"Лиды\" — перезапуск 13.12",
+     "ad": "VPN | кладём шишку",
+     "ad_id": "120248963674180284",
+     "spend": 3.47,
+     "impressions": 3485,
+     "clicks": 29,
+     "leads": 8,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+     "adset": "Новая группа объявлений с целью \"Лиды\" — перезапуск 13.12",
+     "ad": "VPN | всё работает как раньше",
+     "ad_id": "120248963674950284",
+     "spend": 0.33,
+     "impressions": 318,
+     "clicks": 2,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "VPN | чек",
+     "ad_id": "120248963675060284",
+     "spend": 0.66,
+     "impressions": 665,
+     "clicks": 9,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "VPN | окна с ошибками",
+     "ad_id": "120248963675160284",
+     "spend": 0.89,
+     "impressions": 884,
+     "clicks": 11,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "VPN | это не интернет тупит",
+     "ad_id": "120248963675670284",
+     "spend": 0.34,
+     "impressions": 326,
+     "clicks": 3,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "VPN | 99 и 100",
+     "ad_id": "120248963676260284",
+     "spend": 0.47,
+     "impressions": 183,
+     "clicks": 3,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+     "adset": "Новая группа объявлений с целью \"Лиды\" — перезапуск 13.12",
+     "ad": "VPN видео | кнопка",
+     "ad_id": "120248963852140284",
+     "spend": 3.64,
+     "impressions": 3555,
+     "clicks": 35,
+     "leads": 9,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+     "adset": "Новая группа объявлений с целью \"Лиды\" — перезапуск 13.12",
+     "ad": "VPN видео | переписка",
+     "ad_id": "120248963852870284",
+     "spend": 1.12,
+     "impressions": 1034,
+     "clicks": 4,
+     "leads": 2,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+     "adset": "Новая группа объявлений с целью \"Лиды\" — перезапуск 13.12",
+     "ad": "VPN видео | поиск",
+     "ad_id": "120248963853690284",
+     "spend": 0.12,
+     "impressions": 117,
+     "clicks": 0,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+     "adset": "Новая группа объявлений с целью \"Лиды\" — перезапуск 13.12",
+     "ad": "VPN | просто назвали Шишкой",
+     "ad_id": "120248963854900284",
+     "spend": 0.55,
+     "impressions": 480,
+     "clicks": 1,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "VPN | включён",
+     "ad_id": "120248963855310284",
+     "spend": 4.61,
+     "impressions": 3990,
+     "clicks": 44,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "VPN | переписка",
+     "ad_id": "120248963855600284",
+     "spend": 0.01,
+     "impressions": 37,
+     "clicks": 0,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "VPN | 5 рублей в день",
+     "ad_id": "120248963856220284",
+     "spend": 8.38,
+     "impressions": 9395,
+     "clicks": 134,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "VPN | поиск",
+     "ad_id": "120248963856950284",
+     "spend": 0.7,
+     "impressions": 400,
+     "clicks": 7,
+     "leads": 0,
+     "cur": "USD"
+    }
+   ]
+  },
+  "maximum": {
+   "label": "Всё время",
+   "rows": [
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\" — Копия — Копия",
+     "ad_id": "120248949799130284",
+     "spend": 0.03,
+     "impressions": 28,
+     "clicks": 0,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\" — Копия",
+     "ad_id": "120248949799140284",
+     "spend": 0.11,
+     "impressions": 124,
+     "clicks": 4,
+     "leads": 1,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\" — Копия — Копия",
+     "ad_id": "120248950204490284",
+     "spend": 0.04,
+     "impressions": 77,
+     "clicks": 0,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\" — Копия",
+     "ad_id": "120248950204500284",
+     "spend": 0,
+     "impressions": 1,
+     "clicks": 0,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "видео",
+     "ad_id": "120248950204510284",
+     "spend": 0,
+     "impressions": 20,
+     "clicks": 0,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\" — Копия — Копия",
+     "ad_id": "120248951057730284",
+     "spend": 0.04,
+     "impressions": 14,
+     "clicks": 1,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\" — Копия — Копия",
+     "ad_id": "120248951057750284",
+     "spend": 0.01,
+     "impressions": 7,
+     "clicks": 0,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+     "adset": "Новая группа объявлений с целью \"Лиды\" — перезапуск 13.12",
+     "ad": "фото 1 — 3 дня бесплатно",
+     "ad_id": "120248961660410284",
+     "spend": 2.28,
+     "impressions": 2270,
+     "clicks": 18,
+     "leads": 6,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+     "adset": "Новая группа объявлений с целью \"Лиды\" — перезапуск 13.12",
+     "ad": "фото 2 — 3 дня бесплатно",
+     "ad_id": "120248961661510284",
+     "spend": 0.31,
+     "impressions": 293,
+     "clicks": 2,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+     "adset": "Новая группа объявлений с целью \"Лиды\" — перезапуск 13.12",
+     "ad": "видео",
+     "ad_id": "120248961661680284",
+     "spend": 0.1,
+     "impressions": 83,
+     "clicks": 1,
+     "leads": 1,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+     "adset": "Новая группа объявлений с целью \"Лиды\" — перезапуск 13.12",
+     "ad": "VPN | кладём шишку",
+     "ad_id": "120248963674180284",
+     "spend": 3.47,
+     "impressions": 3485,
+     "clicks": 29,
+     "leads": 8,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+     "adset": "Новая группа объявлений с целью \"Лиды\" — перезапуск 13.12",
+     "ad": "VPN | всё работает как раньше",
+     "ad_id": "120248963674950284",
+     "spend": 0.33,
+     "impressions": 318,
+     "clicks": 2,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "VPN | чек",
+     "ad_id": "120248963675060284",
+     "spend": 0.66,
+     "impressions": 665,
+     "clicks": 9,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "VPN | окна с ошибками",
+     "ad_id": "120248963675160284",
+     "spend": 0.89,
+     "impressions": 884,
+     "clicks": 11,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "VPN | это не интернет тупит",
+     "ad_id": "120248963675670284",
+     "spend": 0.34,
+     "impressions": 326,
+     "clicks": 3,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "VPN | 99 и 100",
+     "ad_id": "120248963676260284",
+     "spend": 0.47,
+     "impressions": 183,
+     "clicks": 3,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+     "adset": "Новая группа объявлений с целью \"Лиды\" — перезапуск 13.12",
+     "ad": "VPN видео | кнопка",
+     "ad_id": "120248963852140284",
+     "spend": 3.64,
+     "impressions": 3555,
+     "clicks": 35,
+     "leads": 9,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+     "adset": "Новая группа объявлений с целью \"Лиды\" — перезапуск 13.12",
+     "ad": "VPN видео | переписка",
+     "ad_id": "120248963852870284",
+     "spend": 1.12,
+     "impressions": 1034,
+     "clicks": 4,
+     "leads": 2,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+     "adset": "Новая группа объявлений с целью \"Лиды\" — перезапуск 13.12",
+     "ad": "VPN видео | поиск",
+     "ad_id": "120248963853690284",
+     "spend": 0.12,
+     "impressions": 117,
+     "clicks": 0,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+     "adset": "Новая группа объявлений с целью \"Лиды\" — перезапуск 13.12",
+     "ad": "VPN | просто назвали Шишкой",
+     "ad_id": "120248963854900284",
+     "spend": 0.55,
+     "impressions": 480,
+     "clicks": 1,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "VPN | включён",
+     "ad_id": "120248963855310284",
+     "spend": 4.61,
+     "impressions": 3990,
+     "clicks": 44,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "VPN | переписка",
+     "ad_id": "120248963855600284",
+     "spend": 0.01,
+     "impressions": 37,
+     "clicks": 0,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "VPN | 5 рублей в день",
+     "ad_id": "120248963856220284",
+     "spend": 8.38,
+     "impressions": 9395,
+     "clicks": 134,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "VPN | поиск",
+     "ad_id": "120248963856950284",
+     "spend": 0.7,
+     "impressions": 400,
+     "clicks": 7,
+     "leads": 0,
+     "cur": "USD"
+    }
+   ]
+  }
+ },
+ "ads": [
+  {
+   "ad": "VPN | включён",
+   "ad_id": "120248963855310284",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/2580068391175887907?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIl9xXwVpaBMwfMxotzIupvyyzP8vKaVK59NhYV97cuRblVRerhTO8hagK1PaZ_ahzgz3PXloBe-o4QPckK_vYCcLzg0ZdJ8f22XzoA6Z5A_YAlKpi8dYLKMLouBLWexekk5e2ryTpP5CPCG89G2F8K&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=a16rDt_8SGNNjicjrFEyjA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIcZMSz4JlHflAoMhMPcz292CTRzoTtnLNkqVS41hTraF8tzbXjx-9JMMXPAYtezt3V1nVzaw4C&_nc_enc=U_hVfPcgajftxjTDpNaqsgA8r2d5g4tI-ifUiCYZgTzVHvm8NAKfqYCuXV6ua80B5q6qazHi9ZqEDzvn-ITLbzom-FAfBgrZThER7DM9p-Za3ro&oh=06_Q3_GAZfqUi8HFpkTN7-DQjCAvRT_kpPsWxeztJXJkiZVK4Tl&oe=6B317E79",
+   "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+   "status": "CAMPAIGN_PAUSED",
+   "start": "2026-12-12T12:00:00+0000"
+  },
+  {
+   "ad": "VPN | просто назвали Шишкой",
+   "ad_id": "120248963854900284",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/1918492202449408673?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQL1J0SvqC7_5VLhh9LtSMohgrfQWdFGxs69--77_H0payGXYdskM5jTzqeh6rOxwzycbyk_z6UR6m8beGVCtORqOM4h4zRkJUlbADUxVnALE5iYF-UWsOwbzPBhI24VFfHL2V-RPL8qxwIKYuVsLVop&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=a16rDt_8SGNNjicjrFEyjA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIP4Xhy0oe8aYpu9z-UCQgEkNnDZpLuLU_ze_XxYhwGE9OHPkyNEKvAjPGGIMZNd_awqfru30CH&_nc_enc=U_qZHiNM0gAJPXoTbgEWXsk7Q-N4kon8E6oLaG_VUyrpS43EtwD1i4oo2543YXlAJitKkcuKZOOw36Y_0FLlYxqjYv7SUI08IRtVvBAaXfCREfg&oh=06_Q3_GAXYpjBQ51KT0RDpkt11u8yUmEvESaL9vP7920gtKv_8J&oe=6B318BC5",
+   "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+   "status": "CAMPAIGN_PAUSED",
+   "start": "2026-12-13T08:35:36+0000"
+  },
+  {
+   "ad": "VPN | поиск",
+   "ad_id": "120248963856950284",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/12493708401015337355?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKLvOxN5StTdYMgTtHO-y9mTrgqC0m2sOV4Acx4MSYF-59mOuyXyb_Q9SdgaWclh5AwgTwi_WmhAfO_yxrcOVDWTqIXAdWESuk4ox969_4Aqd-3n7TooZTuD-U4jSdvJEW8aUD8ohvg8DCUhh3gtSY1&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=a16rDt_8SGNNjicjrFEyjA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQI4YYKLtYoFPvQ9xAAnu9CbRXuwTls70QViXyRUAZh08j6Iti6RELVmZpPx7hUR6yI05u-fHV3d&_nc_enc=U3rhCcMepS_RSIFF6yxEdKKt_wIbNp9KwM64ECaq7V58kOqcFXe-HECytEa-R2POxmiws5G01nhs3F_V8oX8n_xVTvQTOVuUpk3wLm1KtlEbDfI&oh=06_Q3_GAfLupqR8lyr8ZQ4rAeUymn0QTVV-1vGa95ldCkcb-WwX&oe=6B318F42",
+   "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+   "status": "CAMPAIGN_PAUSED",
+   "start": "2026-12-12T12:00:00+0000"
+  },
+  {
+   "ad": "VPN | переписка",
+   "ad_id": "120248963855600284",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/14873242341472170920?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIhlC7vIl1w7CVMG0rAaDUmVIkLPXKNWBjR5xVWIo1_u2feWo7Ta1ZSqV4f9vyhhCl_HF1p-TDTOsF6f637Q6iC28eSZTwd7ugJikQ3CAfb3Ejaht15E82KGjuQ0A1AwCgw7QRdGN2KDXzn6rD0NBPi&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=a16rDt_8SGNNjicjrFEyjA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIIYuU6Wsm3U7UfrZeeo8P0_ATc9OKEHelfYJNurQsJYSswnYP2G-h9jVWYpGW8w5jioc5XB0yP&_nc_enc=U9aNa3o2EC1GNkAnt95evB92Yhc3mLKKDEzUJ1Osde7PJrseQBVME6p56m4LrENoezE6jjMWax28H88K63WheqxAn_VRPrvYE4Qj2f9w0YimvGw&oh=06_Q3_GAWXnI9uKYfQB7Zzf18AcyQhZBfZgXiV4KHS_01fM_L6c&oe=6B319CDD",
+   "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+   "status": "CAMPAIGN_PAUSED",
+   "start": "2026-12-12T12:00:00+0000"
+  },
+  {
+   "ad": "VPN | 5 рублей в день",
+   "ad_id": "120248963856220284",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/15117093116266559875?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJ_jBBvTiqyGZKsa7JikH_haJR_OKvkDHreszI-sitXE7anJkENNyORUNYg6Y-dyvVpiAEMqFOuMOoMYMepbsKoO3nqzrOeHW18Tr-FYRbuLUgX0fuIJALllxCuH9-9B3CChqz8R1HNkuywddpfKsgj&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=a16rDt_8SGNNjicjrFEyjA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKEbVPFaYRmOuJWXzqid0sYEJFaeBIz-WuQXlVAzZgfnfgYHU8axtw5TdqTg9BHrEplxHgWK7L8&_nc_enc=UwjekXtYbhyKreR4SANPYNCc_Cp_KZ-d6AiYoeZeA5pWRxsjPXvMYvUcev6VF2tm0XYQ8PGC0fO2pXGUt5R27HzEdHQhTsGxX4dE3VsreluHUUw&oh=06_Q3_GAWTniyioyIr3Q8E0vbyET-PjrZCBHn77t6BrVwOlp-WG&oe=6B317CCC",
+   "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+   "status": "CAMPAIGN_PAUSED",
+   "start": "2026-12-12T12:00:00+0000"
+  },
+  {
+   "ad": "VPN видео | кнопка",
+   "ad_id": "120248963852140284",
+   "thumb": "https://scontent-sea5-2.xx.fbcdn.net/v/t15.5256-10/904422823_1432990011995460_2379851810520078268_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=NUdHbsms82IQ7kNvwE8ZBXp&_nc_oc=AdoDEuKQ-2ROzil3oFHE9l1KERNVgOW6fBKgSZuf53-63HmCMhhsIfgCloqeJbnDADA&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=a16rDt_8SGNNjicjrFEyjA&_nc_tpa=Q5bMBQLOn81uLEBPF5-VU5zqsmWlsikwQbtJmgm3EzZeDKlpiNEh21dJIcLScbkQ5x_0qSam1l3GCqKk&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQU2F71ijCknRRIj5c95nz4raDZhYxZR4QokFQevsm3kJg&oe=6B359095",
+   "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+   "status": "CAMPAIGN_PAUSED",
+   "start": "2026-12-13T08:35:36+0000"
+  },
+  {
+   "ad": "VPN видео | поиск",
+   "ad_id": "120248963853690284",
+   "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/899717504_1699517821706105_1429005294102773353_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=g9X1cT5C3FoQ7kNvwGjDJOR&_nc_oc=AdpsiFIpocHii2SULmPhMmP9itPeye-JSN1lLSUICvysBTgtHTn_ZQLL9BQjCCARc04&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=a16rDt_8SGNNjicjrFEyjA&_nc_tpa=Q5bMBQLCn8epF-IjppYNIRokoPJDoYR7uXNnRpX_DmkGf6VSfchqm1YMzdfCzy56xWZB7FqzlpYGUaSQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQU_jqJDY4XvFY6slBUK_wCHyX_3rtk0lZqED8cpoiKpnQ&oe=6B358167",
+   "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+   "status": "CAMPAIGN_PAUSED",
+   "start": "2026-12-13T08:35:36+0000"
+  },
+  {
+   "ad": "VPN видео | переписка",
+   "ad_id": "120248963852870284",
+   "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/901697951_1476921000589011_4924674601498142974_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=neA-ayn5E18Q7kNvwEfoRAN&_nc_oc=Ado4YvE_6pjLrkWC_XaGK1DH8YuPZLfvdM_VYyaoytNGaACWwIWOGyw4qDYGs6l9n-U&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=a16rDt_8SGNNjicjrFEyjA&_nc_tpa=Q5bMBQIMSffB4enEq_vZcu1nuPYoUyVQd2yMZ4QJav1rg-v7jD8TJxNd3suNpxXkn7Gb1Exgs5SxOtl9&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQXfnKYUZzJibCz6ifTEbtstC7oR9H-cydrl7UF5AWRBmw&oe=6B359E0E",
+   "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+   "status": "CAMPAIGN_PAUSED",
+   "start": "2026-12-13T08:35:36+0000"
+  },
+  {
+   "ad": "Новое объявление с целью \"Лиды\" — Копия",
+   "ad_id": "120248950204500284",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/2911017302540863890?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJE_pHxdXVXQwHfIAdRxt8ucbmJ-hNAZeBC22Z8j49-CHE9Iumg1DCPX8Fcqw5IdOKIpXI5YgTndXIVR4w4GBASAyhfzQ2-hFM9HT5pqF6qOYtNovF-gL_aHjAsWYiGbBcqtmyDSjtFfK7USYLYmsSO&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=a16rDt_8SGNNjicjrFEyjA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJfqAh3FIij-af8zmEMf7vt6p1dtf4qSpwrF49F6nbB-NZf8JLJyAzzBvhRSV3HnJRDJDN1PzIC&_nc_enc=U2KzzJMs2MgSFmXmCMW8UwrBpbuglj4gf1TxWv-Ove4sE3_wcKXYZO_WE9vXo5pBWrnoQL2G0XthHr7FCGA7SgZUC44HMWeIvs52jz_XihGXjLQ&oh=06_Q3_GAdG9aUgJU--D8r841Aw3A0CrGUuRG3wVxFi8q4o534-P&oe=6B31A9AF",
+   "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+   "status": "PAUSED",
+   "start": "2026-12-12T12:00:00+0000"
+  },
+  {
+   "ad": "Новое объявление с целью \"Лиды\" — Копия — Копия",
+   "ad_id": "120248951057730284",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/4364237977725172248?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJ0v82IZxobQqRgdKBSw3TtARgut_9cVTV1k8qXDvfuL5NYeOtqzfNkwryh2ozJrJqDV4YQ4117mIbY8BjlAE5DBs-rp1W5eda-OMLrVDuPUVA7An47LqwwHgbuutlh3wGo9RzYUQ2echTyQ4XVaZtc&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=a16rDt_8SGNNjicjrFEyjA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJH-TLMA-t1UEa9gbdWEVJa6MTUoqXjbOVJoC50qEZcRTgqYacyRt3DFkOuZJkngLP1Kpp17eTD&_nc_enc=U5NupVVpzMo87-8QmWskk-jAYifQqlSJLQ7WbupLnQMXHaKnB-WqxB4Kdd4FNFfYvsB6IbjjD_xnbKq7xjBLFDEWvCpTUX9saW9BBVFCK0-uZPU&oh=06_Q3_GAXGngH7BTgLFA4ZmGjz8LfaHOSadjutCaClllwTY1hxe&oe=6B319728",
+   "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+   "status": "PAUSED",
+   "start": "2026-12-12T12:00:00+0000"
+  },
+  {
+   "ad": "Новое объявление с целью \"Лиды\" — Копия — Копия",
+   "ad_id": "120248951057750284",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/7509944293476697562?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKhHc8XqTcnCzj5MkxNxGiOpUiYdqHN20Qj2jrRmuBGTgd7TwV0bqjnfycb8IAloAZEbLyanSBg4pz5PA8u8nPrK9ztcyc8G2xayi0cCSYUopkWTIwdPI0Vf2LZXMVs_MjpCIsuYyN7UmMMQUaCfoYJ&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=a16rDt_8SGNNjicjrFEyjA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJIFjTzXOl53muIDSUzX_Dby4X0R54gFu-Rea7df0w4-7u1e2U3br4CY6OTjRahJyfQ_lkQ-RS3&_nc_enc=UynZv9mzOJsWujkUfTl60vjEwKIfXIItEqSg-8o-R3Z8qabTZAtyIxuy3OhtPtPkK21PlAs1VRX6BA7u0lHnIB_dttqHj4vQDE_TrLYac1nKHKg&oh=06_Q3_GASPeKk5bcH1YQu2Vjq2jcon6iUrtk78shRmrlUHYlrwo&oe=6B319AD7",
+   "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+   "status": "PAUSED",
+   "start": "2026-12-12T12:00:00+0000"
+  },
+  {
+   "ad": "Новое объявление с целью \"Лиды\" — Копия — Копия",
+   "ad_id": "120248950204490284",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/5001399219500546817?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLRgjq6W_DwuqqDNLyBsHwriyHG264a1ltQPWZYrv5tmmdlYEdKtt-jM9yDhSZ_65hSqFo_Q5dXbS3T3hSvMA4ngL_ZeFAe0tg73mCCZfHkWcb0KtJUNXkoMx-E6wnxcSXT8gSk1ix6gwgWnvnp_hTI&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=a16rDt_8SGNNjicjrFEyjA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLoLykHYJcZVkJUf4jqUoTO2uNKQf04zpP3BuN-j7hEHdNu2Wex7YF7E4gd6Xhu00_x8tQVEIi1&_nc_enc=UzI_yg0WITMG9d8YdCgvGwDBXaAsdTWOGbcKFEaRIiPpQmP-ITnoL1w8ZZi0RdwpF6I0hehCrmJs5FW9cyCkIkNVhiNLwzjubMBG7n3JJWBP_lk&oh=06_Q3_GAUj1wn88h5TCNFHH-xd74dG7dRkDokuFIvSsuCwdW0wR&oe=6B317B32",
+   "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+   "status": "PAUSED",
+   "start": "2026-12-12T12:00:00+0000"
+  },
+  {
+   "ad": "фото 2 — 3 дня бесплатно",
+   "ad_id": "120248961661510284",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/12649318050036920975?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJl3xsUhY_jkxgfd0on7PwYKzDVZjUmF4KI4LPdhJoUoKGWOvetWe81eHQjeZem-Y6BUBbkzaP8c0iBCycu-nHdoAr09fX8fcC5fqXZSXLu493X4_mpmefXcPEEoxoC-a93B51q7WQ6vpJkbWHh_zVi&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=a16rDt_8SGNNjicjrFEyjA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIh0Ygsf70DH0C9Z4_8UH8ac5MKeako2ntER7Nb4ORfsTrp0dE5kN_-oTUTNJy5lCGMMzrP7asD&_nc_enc=U42S2FZnSkZ4JZwoEuMT6qEH_eIs8YNpREENewnWNQCzBGn-fgBD5NEQfoNNsY6lqh2FUFJgdR3UVwn2JAcWTi0SSdbsxe-J8U4nqWgS7FaroWM&oh=06_Q3_GAXEXKdBXu9c3iGKktU5YlI1v-zDvcVJy2Z4yW_g2QVF_&oe=6B31A0B2",
+   "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+   "status": "PAUSED",
+   "start": "2026-12-13T08:35:36+0000"
+  },
+  {
+   "ad": "фото 1 — 3 дня бесплатно",
+   "ad_id": "120248961660410284",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/5084199404074931780?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLgNRiV2ZpAd2bVcjpp6hIKf6B0V8wTt6pz6P9emLL40rFxXlUZ4lOGq-ycdeM1z9e-1qGoB-2WD411zNnYI3uTUgEQVxGV90b11KomYfeKupvOI0voZWkz3s4TrmUoQ-On3AcfwTduE_Ui9iOWHF6x&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=a16rDt_8SGNNjicjrFEyjA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJCG4gptJdICDiXf0imbNICyaZ-rVpTPfwerMUBB29ePn357eSccVF-a5-HL7zv0PVqtx1NUOIR&_nc_enc=UyCQ8OD8zRu6wXiSejbRuhSxNjd75iahvKsLVqAEJ1YpmK5IrQu4DAJ5RwzBIEJ42IR_SYzxOjMk1ehqCYl2fvobs0JrfXV7fm4MSL0VCuTeJu4&oh=06_Q3_GAcmdK6YhHoeWO1rj_QJFrKlo-Sb-WBNxJw8bovke23iw&oe=6B318279",
+   "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+   "status": "PAUSED",
+   "start": "2026-12-13T08:35:36+0000"
+  },
+  {
+   "ad": "VPN | всё работает как раньше",
+   "ad_id": "120248963674950284",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/17553024626816234705?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIdYhOsigTCYGz230G4vGRkvZHVVV764UpIeEfKp1FDYDnlwguUe6n3Bs93-BuC3kWFaA0_zyI6gVrfOJpXxIK7RFnt5UTAkiEhnRncM1FSMcxiELWaZD_6ljKGrKCBmovl_Iaakls-qWVaSlSCXq8D&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=a16rDt_8SGNNjicjrFEyjA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJ1VPXVRM0_KWtDodOSdG1TLMO1s07Sr_qcOJ8J49rjas3Okh8lhxbEPKOtx4WhMcUv0mOHy2ec&_nc_enc=U3ZZQVCSzbcV9-VJYas8EBy3GeUpl4ZiEei9mDAg7Xv_VBZv2xygAhidf3XdpFdvQqwtS_6irlX_6rqzZEa3FtwUR2gVZmjnYRdeh1B1OIO3SlI&oh=06_Q3_GAZhL7uhSuEZnQ3v4ljlSTMHyoa5FsW19VrwVcldrzeIG&oe=6B317EB8",
+   "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+   "status": "CAMPAIGN_PAUSED",
+   "start": "2026-12-13T08:35:36+0000"
+  },
+  {
+   "ad": "VPN | кладём шишку",
+   "ad_id": "120248963674180284",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/6244494359405242769?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJq8pwxg2WMDE9MPsxaAZszeCIVvzBvpXUh_fExQMzRlEB0lqjpHQ76dxUZc8jc71YKN_CMwYZIJwoCVS-gUyXVmE-kFiNTW9eJeItvYXZFlE-ZeogkRqfD8qI9ezqpa0sK6sQ0oc1oUo83I86jJkDk&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=a16rDt_8SGNNjicjrFEyjA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJX2MtqNE1WgZC1ZuYxICCpAqJ__Ov4aqKgc0pBPKyWvNEHajCVSxuH2pguUstSqx6sjMDgp5Su&_nc_enc=U2vTtogF2kWcfJKipCYnElLZGCvq-WLgUTKXMN6bqSmf585xOOLL3RofA6krU7UqwTKSCnPJOaxQ6zvMvvkicIacNry406X7l8hfEXW2jjuS4DI&oh=06_Q3_GAX-bbkrrF51Z0Nre2ZcJ_M7VEDS2MWxSGbhbZ8pbGYTv&oe=6B31807E",
+   "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+   "status": "CAMPAIGN_PAUSED",
+   "start": "2026-12-13T08:35:36+0000"
+  },
+  {
+   "ad": "VPN | окна с ошибками",
+   "ad_id": "120248963675160284",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/8343483715192527703?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJCM6PnMKkaqWS1h1rEj8BsMaSekA-xqrVQzRikYBcuaM5j_tPnG-s0TxEenSr1bb3xzv2vCw9T527zoL3FYqcLWFUKT54ibzP-mtzic6tu45t11SEBTAnJuhfFUnirEHtaq66Qq702bcIwRYxbiN-3&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=a16rDt_8SGNNjicjrFEyjA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIXtmFt_Dv14hQcHyMl8r3zM2FuZAek86CGJtWBAyytAIQ5dUmBRN00Sxow_fL9VrkFAXgnI_on&_nc_enc=Uwnj1fb3JqbvAJW8_UbW6FVbdj_8_YLsWMbsnDgWno0aDbeRtimsNjDJK_e6cOOFIE7m1IbDhsP1J94ck3WVifPb70e9eJZvlGwQ2SXgFdTbQHs&oh=06_Q3_GASxsQGqp0Z-X-i-vYMv0eR_gKi-AmhxCRyG2_djxjIJq&oe=6B31803B",
+   "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+   "status": "CAMPAIGN_PAUSED",
+   "start": "2026-12-12T12:00:00+0000"
+  },
+  {
+   "ad": "VPN | 99 и 100",
+   "ad_id": "120248963676260284",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/10033413996926701826?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJiWoUKilpKIjAjfgcS5k53qyEaW1Hs7EO6BMS-TO7kt0p__9bjJlwk3bazkmXVp1LXv4B9HcAFXSHrhHmlzffKv-SjiwS9QCaYtkUIlgDbIk-_4-yHlFK57wchdlLTtSH_N9xVgwcKA8Mh00VIUHIG&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=a16rDt_8SGNNjicjrFEyjA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJLd0ynwW1VJ5UEBEOWCB7srXPqrGYL4QPRFGKMw3dGR0QRfTGseG7oYmhNZwov-D1A1rI9dCcL&_nc_enc=U09Cjh36YrrwJ1g0SO8x4J0bxCaox__z5fRVbx_aweEM9F23r-B3Y0HjD3vAiPiwJZ2lpCEKry4FDW3xfMKymJCnYuCWsMao9xQ7tYi0s0tGEZU&oh=06_Q3_GAfOUMCUXGwSJX1gmw3n0JghS3tEr4mG3nIUEAveElrD9&oe=6B3186F3",
+   "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+   "status": "CAMPAIGN_PAUSED",
+   "start": "2026-12-12T12:00:00+0000"
+  },
+  {
+   "ad": "VPN | чек",
+   "ad_id": "120248963675060284",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/8852674468812570742?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKJi0cWuqcOdbatNE4Oz_uKrMNrAZUU11h_ZrI-9FIyXuPYMBPwuM3FFMUq8q_-oy3IFairFrkMmeT5KvMib_wIVEpPFx5I3Di-ljcLuWfm7QzGUzWnwwlXwxtMPgRPbYfewc_WyGxDY1_z64LkA67f&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=a16rDt_8SGNNjicjrFEyjA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQK4BhSh1KRO3Bt7m1awjNx1bq991KyGazxLA7i904XH_fZ9vuT3o4QEbePJSfxz6-iHyxY5Xszw&_nc_enc=U0N1hEjmhbGPihUuO_uxmk7ykBz6piPbqs9RkgAZzhzvBUGUywwZbxTYVCLQk8aB8g0k4BQfIlVInvhNZxZQbCU-6jWAfqJ8BTAVAsWhWCwe5hE&oh=06_Q3_GAaZ-QR-4NyJExuaNbXgUGNBUATP4w-ThHZYkIPK_puno&oe=6B318B90",
+   "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+   "status": "CAMPAIGN_PAUSED",
+   "start": "2026-12-12T12:00:00+0000"
+  },
+  {
+   "ad": "VPN | это не интернет тупит",
+   "ad_id": "120248963675670284",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/3103342538307280542?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIPewfA3jJQ2CB1GCW-Gvq0QYGIkTYS8DuXKXmKEFkH7xwSBjQ7bi1bsQ_QZmhhc4KZaO-qXN41nfyRzql6-2fBzoUobjZ1S8qtV2f9vx55JkgnG675ks3fBcpQybCvkCkUDWZujx2gB3-sD_-Dsdyl&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=a16rDt_8SGNNjicjrFEyjA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKlcNcd3NFZuFhwRDhVEDy-WdcWsyvfMC8utSF26683Zsn24tHnV0RLFBMq7yA3S5rfU8SbI2j1&_nc_enc=U24as57Rl9wiPznz1ALLygGlthwlwLKb-gByhJk4JOn2ISw6vYoFFYL9vUJMF8QBSf-XU53xT8WZxjR6kUlScOuH3wGHXO2xeQt9wjGKlfEolo4&oh=06_Q3_GARhrs8--fBA9eUJgamhF2_df5ZpjyfykSMGEPCxi_d0x&oe=6B31AA51",
+   "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+   "status": "CAMPAIGN_PAUSED",
+   "start": "2026-12-12T12:00:00+0000"
+  },
+  {
+   "ad": "видео",
+   "ad_id": "120248961661680284",
+   "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/957462641_1791107111989799_4615544873022429462_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=72jAlC9BwsEQ7kNvwFon165&_nc_oc=AdrfhIma4dseoUl7tmx8WaJrJbDmbKDoU2v77YAJpI8SOXkbGz5dg9_HNatlRpToYVk&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=a16rDt_8SGNNjicjrFEyjA&_nc_tpa=Q5bMBQKhHgSxluhXaQDyn2_PLoDW0fYQQfNgzr4OWuZMQKMfIFf4PZaVx7YzinbN5t2NWLrFwY5xK-O4&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXNNY9g8XF-9U5nmvZtNtvhMg8H6rJuKHUd7jnWrfy5AQ&oe=6B359892",
+   "campaign": "шишка vpn \"Лиды\" — перезапуск 13.12",
+   "status": "CAMPAIGN_PAUSED",
+   "start": "2026-12-13T08:35:36+0000"
+  },
+  {
+   "ad": "видео",
+   "ad_id": "120248950204510284",
+   "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/957935319_1525218499513202_1207037157728379032_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=0qPm1ma7YacQ7kNvwGG_e38&_nc_oc=Adr4VX_hA3v0MKKRzM2NiRD9NQkPXo6YXGTmFUMrW9HT97zJvspal1QdlpIoV0GRVdA&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=a16rDt_8SGNNjicjrFEyjA&_nc_tpa=Q5bMBQImmPzl8jdN8C8R-saPaSLP7eCJ5M7mwCYhhsyBIxJhiJOGeOWkNbZfQSSN7PXy6o-IC16vmtMB&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQU10VwSfl6LpIa4OGXviFtoFGb8E5zGhiwWW0uXpgCMbA&oe=6B357B74",
+   "campaign": "шишка vpn \"Лиды\" — Копия — Копия",
+   "status": "CAMPAIGN_PAUSED",
+   "start": "2026-12-12T12:00:00+0000"
+  },
+  {
+   "ad": "Новое объявление с целью \"Лиды\" — Копия",
+   "ad_id": "120248949799140284",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/5084199404074931780?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLgNRiV2ZpAd2bVcjpp6hIKf6B0V8wTt6pz6P9emLL40rFxXlUZ4lOGq-ycdeM1z9e-1qGoB-2WD411zNnYI3uTUgEQVxGV90b11KomYfeKupvOI0voZWkz3s4TrmUoQ-On3AcfwTduE_Ui9iOWHF6x&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=a16rDt_8SGNNjicjrFEyjA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJCG4gptJdICDiXf0imbNICyaZ-rVpTPfwerMUBB29ePn357eSccVF-a5-HL7zv0PVqtx1NUOIR&_nc_enc=UyCQ8OD8zRu6wXiSejbRuhSxNjd75iahvKsLVqAEJ1YpmK5IrQu4DAJ5RwzBIEJ42IR_SYzxOjMk1ehqCYl2fvobs0JrfXV7fm4MSL0VCuTeJu4&oh=06_Q3_GAcmdK6YhHoeWO1rj_QJFrKlo-Sb-WBNxJw8bovke23iw&oe=6B318279",
+   "campaign": "шишка vpn \"Лиды\" — Копия",
+   "status": "CAMPAIGN_PAUSED",
+   "start": "2026-12-12T09:00:00+0000"
+  },
+  {
+   "ad": "видео",
+   "ad_id": "120248949799150284",
+   "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/957462641_1791107111989799_4615544873022429462_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=72jAlC9BwsEQ7kNvwFon165&_nc_oc=AdrfhIma4dseoUl7tmx8WaJrJbDmbKDoU2v77YAJpI8SOXkbGz5dg9_HNatlRpToYVk&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=a16rDt_8SGNNjicjrFEyjA&_nc_tpa=Q5bMBQKhHgSxluhXaQDyn2_PLoDW0fYQQfNgzr4OWuZMQKMfIFf4PZaVx7YzinbN5t2NWLrFwY5xK-O4&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXNNY9g8XF-9U5nmvZtNtvhMg8H6rJuKHUd7jnWrfy5AQ&oe=6B359892",
+   "campaign": "шишка vpn \"Лиды\" — Копия",
+   "status": "CAMPAIGN_PAUSED",
+   "start": "2026-12-12T09:00:00+0000"
+  },
+  {
+   "ad": "Новое объявление с целью \"Лиды\" — Копия — Копия",
+   "ad_id": "120248949799130284",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/12649318050036920975?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJl3xsUhY_jkxgfd0on7PwYKzDVZjUmF4KI4LPdhJoUoKGWOvetWe81eHQjeZem-Y6BUBbkzaP8c0iBCycu-nHdoAr09fX8fcC5fqXZSXLu493X4_mpmefXcPEEoxoC-a93B51q7WQ6vpJkbWHh_zVi&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=a16rDt_8SGNNjicjrFEyjA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIh0Ygsf70DH0C9Z4_8UH8ac5MKeako2ntER7Nb4ORfsTrp0dE5kN_-oTUTNJy5lCGMMzrP7asD&_nc_enc=U42S2FZnSkZ4JZwoEuMT6qEH_eIs8YNpREENewnWNQCzBGn-fgBD5NEQfoNNsY6lqh2FUFJgdR3UVwn2JAcWTi0SSdbsxe-J8U4nqWgS7FaroWM&oh=06_Q3_GAXEXKdBXu9c3iGKktU5YlI1v-zDvcVJy2Z4yW_g2QVF_&oe=6B31A0B2",
+   "campaign": "шишка vpn \"Лиды\" — Копия",
+   "status": "CAMPAIGN_PAUSED",
+   "start": "2026-12-12T09:00:00+0000"
+  }
+ ]
+}

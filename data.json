@@ -1,0 +1,151 @@
+{
+ "updated": "2026-12-26T12:53:32.111Z",
+ "account": "1042412950674807",
+ "filter": "ротенберг",
+ "periods": {
+  "today": {
+   "label": "Сегодня",
+   "rows": []
+  },
+  "yesterday": {
+   "label": "Вчера",
+   "rows": []
+  },
+  "last_7d": {
+   "label": "7 дней",
+   "rows": []
+  },
+  "last_30d": {
+   "label": "30 дней",
+   "rows": [
+    {
+     "campaign": "ротенберг 1 видео \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\"",
+     "ad_id": "120253288898050374",
+     "spend": 2.07,
+     "impressions": 1625,
+     "clicks": 20,
+     "leads": 12,
+     "cur": "USD"
+    },
+    {
+     "campaign": "ротенберг 1 \"Лиды\" — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\"",
+     "ad_id": "120253289008240374",
+     "spend": 2.05,
+     "impressions": 1348,
+     "clicks": 18,
+     "leads": 11,
+     "cur": "USD"
+    },
+    {
+     "campaign": "ротенберг 2 \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\"",
+     "ad_id": "120253289059330374",
+     "spend": 1.95,
+     "impressions": 1625,
+     "clicks": 18,
+     "leads": 5,
+     "cur": "USD"
+    },
+    {
+     "campaign": "ротенберг 3 \"Лиды\" — Копия — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\"",
+     "ad_id": "120253289333400374",
+     "spend": 2.27,
+     "impressions": 1394,
+     "clicks": 21,
+     "leads": 8,
+     "cur": "USD"
+    }
+   ]
+  },
+  "maximum": {
+   "label": "Всё время",
+   "rows": [
+    {
+     "campaign": "ротенберг 1 видео \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\"",
+     "ad_id": "120253288898050374",
+     "spend": 2.07,
+     "impressions": 1625,
+     "clicks": 20,
+     "leads": 12,
+     "cur": "USD"
+    },
+    {
+     "campaign": "ротенберг 1 \"Лиды\" — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\"",
+     "ad_id": "120253289008240374",
+     "spend": 2.05,
+     "impressions": 1348,
+     "clicks": 18,
+     "leads": 11,
+     "cur": "USD"
+    },
+    {
+     "campaign": "ротенберг 2 \"Лиды\" — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\"",
+     "ad_id": "120253289059330374",
+     "spend": 1.95,
+     "impressions": 1625,
+     "clicks": 18,
+     "leads": 5,
+     "cur": "USD"
+    },
+    {
+     "campaign": "ротенберг 3 \"Лиды\" — Копия — Копия — Копия",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\"",
+     "ad_id": "120253289333400374",
+     "spend": 2.27,
+     "impressions": 1394,
+     "clicks": 21,
+     "leads": 8,
+     "cur": "USD"
+    }
+   ]
+  }
+ },
+ "ads": [
+  {
+   "ad": "Новое объявление с целью \"Лиды\"",
+   "ad_id": "120253289333400374",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/11613552109574083747?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQK_8xbFUIR68nvubnW3YnnpI2LzVy1Nz1Y1uzy_ai-3tSLnevAeazUvyC_m7fsH4wKN27gjoDnQpOv84nsbwsJE1Uw7GrRF1TO619liEck1t3NDomSKWXIpomapyw0F2PcMmGXz-_suGe38K16XuxhU&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=tZhKkk5R0tKGzH4wVaqu6g&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJYEV3xs2WFTzJ21eymuvTfiXS4E9Y2_KbBJplmVWUye4po1wwEtOBjA88cN6_ViUfHJOmEsEMQ3zg&_nc_enc=UzprQn6l8ac7G0XURXkOQ9eW-MEjgRnRDcAMelFARLgk3Y_4uT7l1fPOE1Frj5_ck_k0YVRkU5-pvvaqf-rHveexCp0g7pX8AEJyzzTukmvH6zAA&oh=06_Q3_GAeI-VVunq5659rV-VOGfZry_vcmCivyPPvMrMhvd7rhv&oe=6B318AAF",
+   "campaign": "ротенберг 3 \"Лиды\" — Копия — Копия — Копия",
+   "status": "ACTIVE",
+   "start": "2026-12-11T18:10:00+0000"
+  },
+  {
+   "ad": "Новое объявление с целью \"Лиды\"",
+   "ad_id": "120253289059330374",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/3437493093934865787?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLV_Y4m86l2fUweQIEqh0ntk2WhZmLqg4zNTBod3vo0RbVZ4tVFmI73WSpXMHAArHLjq4MEhNyN2VjkDq2Ckwq5sLoPA1L24VviicbacqptNkD2nI66VmDJUQNRsnrBJBNm58Q9S3DJPi25iDNLeaL4&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=tZhKkk5R0tKGzH4wVaqu6g&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQK26zcX3NdG_D-5WU4vP8Fj2jD-o2NXyMZKPnkcwJsDmWz-3-G0wj7pO457mm3XgTuqbsnbTfLQrL8&_nc_enc=U9EJSm2By-pTchpME4feMAV6F-GFX0erTwgK-N4TeKNgBGq1XVNbe1sD--10yQ6RLkFXje875z0DuH1zmhJ5MOd_kgixRxWVnax7ziANyHh1SdQD&oh=06_Q3_GAQX-Oj_d4lG0ZElUN6HaCeLGBsnHWPdAOvfWkXHHc_d-&oe=6B3185AC",
+   "campaign": "ротенберг 2 \"Лиды\" — Копия — Копия",
+   "status": "ACTIVE",
+   "start": "2026-12-11T18:10:00+0000"
+  },
+  {
+   "ad": "Новое объявление с целью \"Лиды\"",
+   "ad_id": "120253288898050374",
+   "thumb": "https://scontent-sea5-2.xx.fbcdn.net/v/t15.5256-10/894151194_1018843204626518_3424544818664632489_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=di-rsnwSqw8Q7kNvwF1v5jr&_nc_oc=Ado-43bGv8L1m46wyfc8TE7UaxzTzcsb_TYOQKmXzeBiIJkOhqCVgaCR7gZJ9z2V1yY&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=tZhKkk5R0tKGzH4wVaqu6g&_nc_tpa=Q5bMBQLqkMq0p_UdLmJXAK_-GbgU9fiC_uWgaHQGhPcklbQ5McdXGAUI6j3EOLHFlnfuoTDt13bweezyDk0&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWNFbORLXGo-QO_BMX9HT9PkuXRA3Onz8cM8tM1DsiEsQ&oe=6B3576BE",
+   "campaign": "ротенберг 1 видео \"Лиды\"",
+   "status": "ACTIVE",
+   "start": "2026-12-11T18:10:00+0000"
+  },
+  {
+   "ad": "Новое объявление с целью \"Лиды\"",
+   "ad_id": "120253289008240374",
+   "thumb": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/9557491484187965087?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJvIUUD3Nxb6rISt399K2JkcdWnDwcZOeaKJSq3LZp-iShIT6mrbLib2nlitgaJsBjJaTUkgFC59hj_xLwkBDCSwFNOUrAj3SlzjeGYAufR8m7jvtqCKFV3TcarLJhahJSBPU-ojG04aWFu44ksJnAF&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=tZhKkk5R0tKGzH4wVaqu6g&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKhz_zbD9irgZeNgIhq5e8-3iOYmw8hMIUErUgMWS5x6nCibTftA-PFM8wOrjf-TmcP5pLCFQcqEjk&_nc_enc=U8mSCy2SuOYgNwvWdPp3kizR2BLDkmHeWFmN__0Q27U6v8j98hPPa65HyKEApg88VZV8Xlpr4ppb3AKNVPdwddDtTwxkCExzpgYilZJANq4yZQhw&oh=06_Q3_GAUOoDuO3Jco8igdL-EnrAeW7ycod25yykXRTT6dLzznA&oe=6B318049",
+   "campaign": "ротенберг 1 \"Лиды\" — Копия",
+   "status": "ACTIVE",
+   "start": "2026-12-11T18:10:00+0000"
+  }
+ ]
+}

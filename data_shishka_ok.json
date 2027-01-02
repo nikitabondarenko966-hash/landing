@@ -1,0 +1,631 @@
+{
+ "updated": "2027-01-02T15:38:01.059Z",
+ "account": "4686832134861951",
+ "filter": "шишка",
+ "periods": {
+  "today": {
+   "label": "Сегодня",
+   "rows": []
+  },
+  "yesterday": {
+   "label": "Вчера",
+   "rows": []
+  },
+  "last_7d": {
+   "label": "7 дней",
+   "rows": []
+  },
+  "last_30d": {
+   "label": "30 дней",
+   "rows": [
+    {
+     "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+     "adset": "Шишка | Европа без UA и BY | Lead",
+     "ad": "Шишка | в одну кнопку",
+     "ad_id": "120257132340330226",
+     "spend": 2.66,
+     "impressions": 2042,
+     "clicks": 22,
+     "leads": 5,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+     "adset": "Шишка | Европа без UA и BY | Lead",
+     "ad": "Шишка | белые списки",
+     "ad_id": "120257132340340226",
+     "spend": 0.37,
+     "impressions": 297,
+     "clicks": 4,
+     "leads": 1,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+     "adset": "Шишка | Европа без UA и BY | Lead",
+     "ad": "Шишка | 5 рублей",
+     "ad_id": "120257132340430226",
+     "spend": 6.35,
+     "impressions": 4808,
+     "clicks": 45,
+     "leads": 11,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+     "adset": "Шишка сайт | Европа без UA и BY | клики",
+     "ad": "Шишка сайт | в одну кнопку",
+     "ad_id": "120257132542340226",
+     "spend": 0.85,
+     "impressions": 3192,
+     "clicks": 30,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+     "adset": "Шишка сайт | Европа без UA и BY | клики",
+     "ad": "Шишка сайт | белые списки",
+     "ad_id": "120257132542630226",
+     "spend": 1.38,
+     "impressions": 4220,
+     "clicks": 53,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+     "adset": "Шишка сайт | Европа без UA и BY | клики",
+     "ad": "Шишка сайт | 5 рублей",
+     "ad_id": "120257132542730226",
+     "spend": 3.69,
+     "impressions": 10828,
+     "clicks": 90,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+     "adset": "Шишка | Европа без UA и BY | Lead",
+     "ad": "Шишка видео | в одну кнопку",
+     "ad_id": "120257132563500226",
+     "spend": 0.2,
+     "impressions": 64,
+     "clicks": 1,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+     "adset": "Шишка сайт | Европа без UA и BY | клики",
+     "ad": "Шишка сайт видео | в одну кнопку",
+     "ad_id": "120257132564190226",
+     "spend": 0.08,
+     "impressions": 277,
+     "clicks": 0,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+     "adset": "Шишка | Европа без UA и BY | Lead",
+     "ad": "Шишка видео | белые списки",
+     "ad_id": "120257132565160226",
+     "spend": 0.07,
+     "impressions": 33,
+     "clicks": 1,
+     "leads": 1,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+     "adset": "Шишка | Европа без UA и BY | Lead",
+     "ad": "Шишка видео | 5 рублей",
+     "ad_id": "120257132565470226",
+     "spend": 1.54,
+     "impressions": 1068,
+     "clicks": 17,
+     "leads": 3,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+     "adset": "Шишка сайт | Европа без UA и BY | клики",
+     "ad": "Шишка сайт видео | белые списки",
+     "ad_id": "120257132566410226",
+     "spend": 0.06,
+     "impressions": 158,
+     "clicks": 1,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+     "adset": "Шишка сайт | Европа без UA и BY | клики",
+     "ad": "Шишка сайт видео | 5 рублей",
+     "ad_id": "120257132566870226",
+     "spend": 0.09,
+     "impressions": 270,
+     "clicks": 2,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+     "adset": "Шишка | Европа без UA и BY | Lead",
+     "ad": "Шишка OK | в одну кнопку",
+     "ad_id": "120257132672520226",
+     "spend": 0.04,
+     "impressions": 11,
+     "clicks": 1,
+     "leads": 1,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+     "adset": "Шишка | Европа без UA и BY | Lead",
+     "ad": "Шишка OK | отвалился",
+     "ad_id": "120257132672890226",
+     "spend": 0.16,
+     "impressions": 81,
+     "clicks": 0,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+     "adset": "Шишка сайт | Европа без UA и BY | клики",
+     "ad": "Шишка сайт OK | в одну кнопку",
+     "ad_id": "120257132673120226",
+     "spend": 0.09,
+     "impressions": 541,
+     "clicks": 11,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+     "adset": "Шишка сайт | Европа без UA и BY | клики",
+     "ad": "Шишка сайт OK | отвалился",
+     "ad_id": "120257132673370226",
+     "spend": 2.65,
+     "impressions": 10028,
+     "clicks": 84,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+     "adset": "Шишка | Европа без UA и BY | Lead",
+     "ad": "Шишка OK видео | в одну кнопку",
+     "ad_id": "120257132674640226",
+     "spend": 0.14,
+     "impressions": 22,
+     "clicks": 1,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+     "adset": "Шишка | Европа без UA и BY | Lead",
+     "ad": "Шишка OK видео | отвалился",
+     "ad_id": "120257132676320226",
+     "spend": 0,
+     "impressions": 10,
+     "clicks": 0,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+     "adset": "Шишка сайт | Европа без UA и BY | клики",
+     "ad": "Шишка сайт OK видео | в одну кнопку",
+     "ad_id": "120257132677060226",
+     "spend": 0.01,
+     "impressions": 79,
+     "clicks": 3,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+     "adset": "Шишка сайт | Европа без UA и BY | клики",
+     "ad": "Шишка сайт OK видео | отвалился",
+     "ad_id": "120257132677510226",
+     "spend": 0.15,
+     "impressions": 266,
+     "clicks": 3,
+     "leads": 0,
+     "cur": "USD"
+    }
+   ]
+  },
+  "maximum": {
+   "label": "Всё время",
+   "rows": [
+    {
+     "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+     "adset": "Шишка | Европа без UA и BY | Lead",
+     "ad": "Шишка | в одну кнопку",
+     "ad_id": "120257132340330226",
+     "spend": 2.66,
+     "impressions": 2042,
+     "clicks": 22,
+     "leads": 5,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+     "adset": "Шишка | Европа без UA и BY | Lead",
+     "ad": "Шишка | белые списки",
+     "ad_id": "120257132340340226",
+     "spend": 0.37,
+     "impressions": 297,
+     "clicks": 4,
+     "leads": 1,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+     "adset": "Шишка | Европа без UA и BY | Lead",
+     "ad": "Шишка | 5 рублей",
+     "ad_id": "120257132340430226",
+     "spend": 6.35,
+     "impressions": 4808,
+     "clicks": 45,
+     "leads": 11,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+     "adset": "Шишка сайт | Европа без UA и BY | клики",
+     "ad": "Шишка сайт | в одну кнопку",
+     "ad_id": "120257132542340226",
+     "spend": 0.85,
+     "impressions": 3192,
+     "clicks": 30,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+     "adset": "Шишка сайт | Европа без UA и BY | клики",
+     "ad": "Шишка сайт | белые списки",
+     "ad_id": "120257132542630226",
+     "spend": 1.38,
+     "impressions": 4220,
+     "clicks": 53,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+     "adset": "Шишка сайт | Европа без UA и BY | клики",
+     "ad": "Шишка сайт | 5 рублей",
+     "ad_id": "120257132542730226",
+     "spend": 3.69,
+     "impressions": 10828,
+     "clicks": 90,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+     "adset": "Шишка | Европа без UA и BY | Lead",
+     "ad": "Шишка видео | в одну кнопку",
+     "ad_id": "120257132563500226",
+     "spend": 0.2,
+     "impressions": 64,
+     "clicks": 1,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+     "adset": "Шишка сайт | Европа без UA и BY | клики",
+     "ad": "Шишка сайт видео | в одну кнопку",
+     "ad_id": "120257132564190226",
+     "spend": 0.08,
+     "impressions": 277,
+     "clicks": 0,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+     "adset": "Шишка | Европа без UA и BY | Lead",
+     "ad": "Шишка видео | белые списки",
+     "ad_id": "120257132565160226",
+     "spend": 0.07,
+     "impressions": 33,
+     "clicks": 1,
+     "leads": 1,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+     "adset": "Шишка | Европа без UA и BY | Lead",
+     "ad": "Шишка видео | 5 рублей",
+     "ad_id": "120257132565470226",
+     "spend": 1.54,
+     "impressions": 1068,
+     "clicks": 17,
+     "leads": 3,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+     "adset": "Шишка сайт | Европа без UA и BY | клики",
+     "ad": "Шишка сайт видео | белые списки",
+     "ad_id": "120257132566410226",
+     "spend": 0.06,
+     "impressions": 158,
+     "clicks": 1,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+     "adset": "Шишка сайт | Европа без UA и BY | клики",
+     "ad": "Шишка сайт видео | 5 рублей",
+     "ad_id": "120257132566870226",
+     "spend": 0.09,
+     "impressions": 270,
+     "clicks": 2,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+     "adset": "Шишка | Европа без UA и BY | Lead",
+     "ad": "Шишка OK | в одну кнопку",
+     "ad_id": "120257132672520226",
+     "spend": 0.04,
+     "impressions": 11,
+     "clicks": 1,
+     "leads": 1,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+     "adset": "Шишка | Европа без UA и BY | Lead",
+     "ad": "Шишка OK | отвалился",
+     "ad_id": "120257132672890226",
+     "spend": 0.16,
+     "impressions": 81,
+     "clicks": 0,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+     "adset": "Шишка сайт | Европа без UA и BY | клики",
+     "ad": "Шишка сайт OK | в одну кнопку",
+     "ad_id": "120257132673120226",
+     "spend": 0.09,
+     "impressions": 541,
+     "clicks": 11,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+     "adset": "Шишка сайт | Европа без UA и BY | клики",
+     "ad": "Шишка сайт OK | отвалился",
+     "ad_id": "120257132673370226",
+     "spend": 2.65,
+     "impressions": 10028,
+     "clicks": 84,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+     "adset": "Шишка | Европа без UA и BY | Lead",
+     "ad": "Шишка OK видео | в одну кнопку",
+     "ad_id": "120257132674640226",
+     "spend": 0.14,
+     "impressions": 22,
+     "clicks": 1,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+     "adset": "Шишка | Европа без UA и BY | Lead",
+     "ad": "Шишка OK видео | отвалился",
+     "ad_id": "120257132676320226",
+     "spend": 0,
+     "impressions": 10,
+     "clicks": 0,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+     "adset": "Шишка сайт | Европа без UA и BY | клики",
+     "ad": "Шишка сайт OK видео | в одну кнопку",
+     "ad_id": "120257132677060226",
+     "spend": 0.01,
+     "impressions": 79,
+     "clicks": 3,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+     "adset": "Шишка сайт | Европа без UA и BY | клики",
+     "ad": "Шишка сайт OK видео | отвалился",
+     "ad_id": "120257132677510226",
+     "spend": 0.15,
+     "impressions": 266,
+     "clicks": 3,
+     "leads": 0,
+     "cur": "USD"
+    }
+   ]
+  }
+ },
+ "ads": [
+  {
+   "ad": "Шишка OK видео | в одну кнопку",
+   "ad_id": "120257132674640226",
+   "thumb": "https://scontent-atl3-2.xx.fbcdn.net/v/t15.5256-10/959731511_1139073025613930_3606953524817001444_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=lo9Jz1rPodUQ7kNvwFtf-wW&_nc_oc=Adoi6k3oO8GdWXMxeqgNR1E0bJbOENF-UtNtzLSWLfHBlTwyK39MEyg5bfuvqo71MD0&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=3SrX3OW1OTd3bzfxaJAuWA&_nc_tpa=Q5bMBQJYQKviTHP8B2lKPWAOpc43CgKpQhrp85uNgv0xG4LCVFwtSeAELUaWtwP0A4ACrB5eMp4zGMXxFw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQaQnnTFv_UH-VDdYo0GbrBYVWxW67LaOtBlPWNy_9xrvQ&oe=6B3F00CC",
+   "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+   "status": "ACTIVE",
+   "start": "2026-12-15T05:35:25+0000"
+  },
+  {
+   "ad": "Шишка сайт OK видео | отвалился",
+   "ad_id": "120257132677510226",
+   "thumb": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/958802680_1694874375417389_6728274174481621354_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=sM9L70rC0P8Q7kNvwHUpLoN&_nc_oc=AdpaBfhz7fCdC-F4sTqDL3YeUtmvbCIiJxJe4rngCwBdvU1qBx6WOOh7v4LWGdiluhk&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=3SrX3OW1OTd3bzfxaJAuWA&_nc_tpa=Q5bMBQLU3KA1r9GzHpDdKpfEF44Fzpjq5N6twIHLS9FCaQBSZDP4plZCC_ylvkRPNjOgy88g75-7aicnqg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQaL8VCG5xDEbFuZVemRsbo_W9NGcF3g0zJyjJ_e4F90tQ&oe=6B3ED385",
+   "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+   "status": "ACTIVE",
+   "start": "2026-12-15T06:11:18+0000"
+  },
+  {
+   "ad": "Шишка OK видео | отвалился",
+   "ad_id": "120257132676320226",
+   "thumb": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/955007388_1503334305097819_5027633683848454350_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=gNtGgKKsT1sQ7kNvwH8n9aM&_nc_oc=AdpNO0NVu1l8Gh6RyK4BM6lZjSav-jhGiBPek5P1r8FeioqB4wZsTwtbrCGWh4N3utM&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=3SrX3OW1OTd3bzfxaJAuWA&_nc_tpa=Q5bMBQKqCbd8NXu22dwoqdqh-_G0q3vBfJbozoq4L0mNdE5gEWXSa1vt1C-erqHrLnZVy77YkWXVhAL5Wg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQbdrZBNeaddSERvpjxGfZ1JpIG0CWV_OpiqqbI8qs2gSg&oe=6B3EEAF0",
+   "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+   "status": "ACTIVE",
+   "start": "2026-12-15T05:35:25+0000"
+  },
+  {
+   "ad": "Шишка сайт OK видео | в одну кнопку",
+   "ad_id": "120257132677060226",
+   "thumb": "https://scontent-atl3-2.xx.fbcdn.net/v/t15.5256-10/958370082_30835067756080158_3657954595858163439_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=VmjXxCyrRTQQ7kNvwHseLlh&_nc_oc=Adq8uAPeTpqMckYN_qNSjIcCSZug2ARHZjGDZoh2J2_ytRMv_lJWBr3b0JJISoE3YNM&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=3SrX3OW1OTd3bzfxaJAuWA&_nc_tpa=Q5bMBQKfv0sYmYWiDoq5VYDxK2AElWofKtqhVwUdiIT3POYXz5G03KXbew805V7I2qoMHWuJOTaW7CHyAA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQbMbaaBSP9d52waEyH06QtOB-oVQNyrbo4eyL_uFkg3Fg&oe=6B3EF288",
+   "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+   "status": "ACTIVE",
+   "start": "2026-12-15T06:11:18+0000"
+  },
+  {
+   "ad": "Шишка сайт OK | отвалился",
+   "ad_id": "120257132673370226",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/2666655725676704354?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKgw64bt-JfAR7aXVTlZ-nFOWSndV4U-tIQ43ZtYslce2mSC__Ki8SB91TOJ1QYwlDiYigVs2uRdIUdkAs7wp1KJ3WeDmEO2_Dfz6dyIfCqMcrTvZJ5xBv7obD_GefnpmVyiDlb7VAs9g_1Bk7BFK4D&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=3SrX3OW1OTd3bzfxaJAuWA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJrEikI-gf5KWqpJloekGyuFRJTJXlgvt1kdEOOIOrk6rT6MGJgfso56jy3oOsCpoUcGkHIK_KQRQ&_nc_enc=VJF6manZzbeHcNMl1y9LOD1rUrbCq1Eo1mSM6-VNaI1s9oHxOPR-iCxvJm36EPg_OKWgIsyvbsod4LeDubNSks6_W9mBBEvR4fSUHsPyHub9lvk&oh=06_Q3_GAZyaMj1K3VnYgNLgCKkYMIX-C4LvGnkwa4Z9zdKmSVkJ&oe=6B3B03FA",
+   "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+   "status": "ACTIVE",
+   "start": "2026-12-15T06:11:18+0000"
+  },
+  {
+   "ad": "Шишка OK | в одну кнопку",
+   "ad_id": "120257132672520226",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/15876845224150377776?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIe0QnfKIxUg7MQXYkWqwHyyMBZYZ-5FANd4GrhiRQSoWyPsWtDVR4n1FbeZA3gl43LE6DkfimqZquouUjtPXroyMtpshVTIFnt_Ej2Cu4KZZmOVhQXVddDhJKQblOsEBArBLJkYatVguoFrgiofdM6&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=3SrX3OW1OTd3bzfxaJAuWA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIYH1I1aK2yhmu_gXq4NYiHQPfkE3NRFFsMdgzvNG7ljUIRjC1cv4K0AV0MU8cjSCJA9rJDKc66lw&_nc_enc=VKXdaszhGuUFh8-gyU8mHx61B5icEOichRDeF769BK8YntyRwqUxYzain8rFZPWz8FDrirAxrvnX_w5bSqxefQ9NZ8kE2LOP7dWnAF5hx105m2A&oh=06_Q3_GAb1BCmaI9MnLhF2qNQ0PI3cYd7on4ievDJ1yMvWvwSpU&oe=6B3B1028",
+   "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+   "status": "ACTIVE",
+   "start": "2026-12-15T05:35:25+0000"
+  },
+  {
+   "ad": "Шишка сайт OK | в одну кнопку",
+   "ad_id": "120257132673120226",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/5258206113202501217?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQILIUZcADP0ZiOXOzdUw2oeh4PmEdioErNvOpBWdNI6z_lPyF6htkrUPtYtpcIfkDsZxELeJUVQ5PWc0fo6oY35__hbDPqEuW_WP9-TwGT2ATen2yaITc-AF0SL9gf8IPkH3lXse0jqlbgPD3Vezjso&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=3SrX3OW1OTd3bzfxaJAuWA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJxlHNOlrvemtugJg6n1qZg2Tz-Ucbt7JOOnw9o9UGE4EskmM3b5yWFvxDDInRiBHEDsM2KCFiRrw&_nc_enc=VFmbMF6zzOwztrp9EpuMHpFFuNrzbdaDfvmMzFK2y2meJkXhheR5_wNP_bPv-cuBewdPdDxG1VuWy9tq3xSp5q0gnTiZH9eYdi0JxkAdMp0tJa8&oh=06_Q3_GAf0qBWfumOj6D_Wyb1c4gv9g3OTrBfoA85QeRt6TfNNK&oe=6B3B008C",
+   "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+   "status": "ACTIVE",
+   "start": "2026-12-15T06:11:18+0000"
+  },
+  {
+   "ad": "Шишка OK | отвалился",
+   "ad_id": "120257132672890226",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/16511334813497032790?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQI2TWleZUTaIvvtr4lyDQUf9rTA0Y3BIOeeleto9iGGlDGDb6K0cE6z6GlfuwP_eadsdVHncifRepKeCzuf7PopWRfLcW5PwLb8XuUs3GNsB70j3_fqQKeonvpoArJMNuafKPKnms8T--n39ETQQI1V&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=3SrX3OW1OTd3bzfxaJAuWA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJ9Hbnvmp4cf5oS4LsiEWUFGh9ESs_dNnsIkqJ6rTFf9pcweLadroLqZMM97tT1EFteCbUf_qd3Rw&_nc_enc=VD2U2J3ToW7b9FxiZpPvoOP6CgQ_5lQ-heFLflGTdh56KKcgFIxBsb_3oVr_V05nDv1D6OcDmxqwiT2_8GRyUPxcHb9aJ3RXRAXdIAzf8s-tXb0&oh=06_Q3_GAc6AKlaWju1bPs3j0CvdLCHICcNu0K7ec_LzyskzWsYe&oe=6B3AFB94",
+   "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+   "status": "ACTIVE",
+   "start": "2026-12-15T05:35:25+0000"
+  },
+  {
+   "ad": "Шишка сайт видео | в одну кнопку",
+   "ad_id": "120257132564190226",
+   "thumb": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/963110468_1678169727275339_9048937073152598503_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=bYR3QpSeJ9QQ7kNvwGQq02V&_nc_oc=AdoIwEl8DA4rioCUsvWpCKo0pn6_nTVv9SXDW4YixE9DvJJM2rUWRcZ6bW5-BHM_XBI&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=3SrX3OW1OTd3bzfxaJAuWA&_nc_tpa=Q5bMBQKXPCJLRy5sr56EqkigJrxH6s0U_h7gMlR1Dsb9o8VByE55oIRKN8OJgBdbxerySjgL4q9FESuhLg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQZWoL0KHeZc5aW6ydrhQZI0gKLyZlACZvon07CAycp9jA&oe=6B3EF905",
+   "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+   "status": "ACTIVE",
+   "start": "2026-12-15T06:11:18+0000"
+  },
+  {
+   "ad": "Шишка видео | в одну кнопку",
+   "ad_id": "120257132563500226",
+   "thumb": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/957858231_1228565156406752_9076727223351158794_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=sDO2vw8hkmAQ7kNvwGm-0w4&_nc_oc=Adrw8KMwb2ajthO84IPgHTxSP6DEu9Jxg_KJhwVW5BX33KS2hOiy55VuJnod35hQe3k&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=3SrX3OW1OTd3bzfxaJAuWA&_nc_tpa=Q5bMBQJh8WR_lFdIhjnEb9X77HjeYEhmxeBn4jEa_Vt7y-GTa2vxMbs8aqlMjOXbHK8TQBZNDnSzRfLyQQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQZ_k5sa4qklyxWsCQ7cfYQrQ1nbInITwdf9oBB5Z3BWEg&oe=6B3EEC30",
+   "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+   "status": "ACTIVE",
+   "start": "2026-12-15T05:35:25+0000"
+  },
+  {
+   "ad": "Шишка видео | 5 рублей",
+   "ad_id": "120257132565470226",
+   "thumb": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/958842440_2273596656556758_8779617022904981297_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=jL0CAUd0nKkQ7kNvwF3tvJz&_nc_oc=AdoQtieHzI2HTPhcCn2a9pYKklJVDqRSNptebDdqP3zh6oqfvR9_v0eJpleXtOFS1Dk&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=3SrX3OW1OTd3bzfxaJAuWA&_nc_tpa=Q5bMBQK3M7nt3PsWmNaFHqyDEkobX0rCtN_os0eAmzcMDHJNi_hYuXS-yaTBLvgNcgGb23ihJ5O4XZ7CZg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQZhUrLCUZVRvr47qDjl6FRhqKa_b3m6yzElXyU53yo7yA&oe=6B3EE29A",
+   "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+   "status": "ACTIVE",
+   "start": "2026-12-15T05:35:25+0000"
+  },
+  {
+   "ad": "Шишка сайт видео | 5 рублей",
+   "ad_id": "120257132566870226",
+   "thumb": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/958156165_4736397649980698_1100074894656048156_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=1N-3RkEVInIQ7kNvwHaXQDV&_nc_oc=AdqydsRdw-2enPXLxOL1mpGyq3xi5jq7LPXtDY3tBqsksqFnabPwhP-OX87BX_GDGvw&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=3SrX3OW1OTd3bzfxaJAuWA&_nc_tpa=Q5bMBQJSTJIE7RftzNXIuEJuM6hi4EOsJRShbXVlR3f3SoJoUkUP97gPXeria8PdsnxSL_CwuSJEzVTdtQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQbd2khHgszhbBJGhwI7vX5l8eb7OnerTzuU7ZXQpmKO1g&oe=6B3F0473",
+   "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+   "status": "ACTIVE",
+   "start": "2026-12-15T06:11:18+0000"
+  },
+  {
+   "ad": "Шишка видео | белые списки",
+   "ad_id": "120257132565160226",
+   "thumb": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/959278786_2210635626477305_7910609417366114443_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=RafdnQ-axp8Q7kNvwEJGK9G&_nc_oc=Adox3HuiVXpTRXbuTzGzFkJhmhsVKrADCZRa9CfjvDoS--3ej5cJQF20irCDJQdGzWE&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=AOgd6ZUEAAAA&_nc_gid=3SrX3OW1OTd3bzfxaJAuWA&_nc_tpa=Q5bMBQKvZ2J2Y3RYB63R9-n07VV5tM53kY_0v1GAOygvdE8PDwRplGUor4UBsGSw4xrODnS7BdkTJPSliA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQYoV_ab8dV7Aijta7PvG1BEyUVlVdBByIE5EjRpSO-8cw&oe=6B3EE96D",
+   "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+   "status": "ACTIVE",
+   "start": "2026-12-15T05:35:25+0000"
+  },
+  {
+   "ad": "Шишка сайт видео | белые списки",
+   "ad_id": "120257132566410226",
+   "thumb": "https://scontent-atl3-2.xx.fbcdn.net/v/t15.5256-10/957935258_4197701283695939_5650042345687171669_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=d34aT93t0oUQ7kNvwE4vo-l&_nc_oc=AdoGuW053JajGI7SwtynQbCVGQsUfUq97qolVKJiXqboZ0Rc87P6M3FVDElVgM5rFAI&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=AOgd6ZUEAAAA&_nc_gid=3SrX3OW1OTd3bzfxaJAuWA&_nc_tpa=Q5bMBQLJvYELp7rHxjU53sjpQWnETgKpHcRBEmSxICs8B7sk66Dqixvh6Jp0WYAw2mll070LhM0d5x_Gsw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQZAiet__h8JTc-xVB23b_W8iPJCyuB7XDpyT0jKQcPATg&oe=6B3EEF08",
+   "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+   "status": "ACTIVE",
+   "start": "2026-12-15T06:11:18+0000"
+  },
+  {
+   "ad": "Шишка сайт | в одну кнопку",
+   "ad_id": "120257132542340226",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/16846630460961864710?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQI7VF5niOjpNfel-9XGqmG7hbMS70mX_8QQ9p4wUob7w2_P6O-ilXYmFmGQwEc6g0_Afrq7C5aJpsRg9Oy_X_NU2udsq6J3HPMrDf-l3P17ogiuGbaXykH66fdvEk1wCNTVqu3xMYRJpBIDploL5pqY&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=3SrX3OW1OTd3bzfxaJAuWA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKBQtvpTytEhORA_T0M17BNC6Uy8daaIm_0-1005xjhW9Zun7kcenXnVQGen9MsNx083sT-f5xT9w&_nc_enc=VKT_fShmr0zCWUzqpg2iDYsfRGCtZy8YUA4k_HlSVwJXD0Mt4Qw_vebLUr3eeSZt6EHzLgLKhPJKK6AXW0jY2fPspDVamYt-ETpyYswYq4ppnUY&oh=06_Q3_GAZWxTNXZH7UhzTqcnW_4nIA5COsMh9CpeaeZRrFT5udW&oe=6B3AFD96",
+   "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+   "status": "ACTIVE",
+   "start": "2026-12-15T06:11:18+0000"
+  },
+  {
+   "ad": "Шишка сайт | белые списки",
+   "ad_id": "120257132542630226",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/9981930840830414414?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQL9D7Ze1WSJwvCpkNLtL8eJ46jJR_sWwe2AHyg_16CU82FO5WqMBhWZtqDdX7EiyV6zIBD7GRweXgRrO7NkMkhUm4tyOc61KyxuNB4yoHoHrcU2Wpuddfvd8ZVNcvwnehWT-HfR3konTfcUyXXcxo29&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=3SrX3OW1OTd3bzfxaJAuWA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJpSB6ggFrYjVQyaiOI2mVHkATLylLY_F9pcrsb5LiHQ0UBkVk4XnTXJFjC6Id5K9nbp9lxKbEokg&_nc_enc=VI8pQfOwXI2tTOM0cvxkxehrFC1Z-VgNRONSsuOR3WNiJG3ApuV_9POhxfqtqRbhCyHdrMo7yP6h512pl1ayEaSxxwDjoof9LZf0Zj71URGTVCU&oh=06_Q3_GARQbfNmA2dssZQ_Pg6zTIG_BL2TfPDN2VkcdwnoNXjaT&oe=6B3AE91E",
+   "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+   "status": "ACTIVE",
+   "start": "2026-12-15T06:11:18+0000"
+  },
+  {
+   "ad": "Шишка сайт | 5 рублей",
+   "ad_id": "120257132542730226",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/1811824913295180965?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJuF89kosSCiUtgZuE7tX0J67O-BVGV36q0fWd0RfqrkF40KhqC7RuKS7FUgi5sxrFQPbN2-2i7YdMkhwcNic-ocG917K9W3bTok6qJWIZsK3mITPA7Nc6CiAKoEprs_ne9OJrnKCOJ2uh9oOvF15KL&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=3SrX3OW1OTd3bzfxaJAuWA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIr6ztsgTHarXm3HlcHQZktLZ5lGUJKYSyKIC5ZCeGVzi_dZrCAsBDozd5BI7tzaQxIfpntvBmYBg&_nc_enc=VHpgM3Zr-8qD-RJSz-xoT_Sy2H__jJwhNd2MM0nWA0rA53L4g3muLHMdrWhuEyIri1eBbHJG924ztvpFweld5s1GthugXrBEpcCs_bnrvDCNjFk&oh=06_Q3_GAczYouhzHmnc_ACDoEOpf540fwGQ0zWM8-ljCQecHxpp&oe=6B3AFEE5",
+   "campaign": "шишка vpn | Ok'bon | сайт sishka.network | 15.12",
+   "status": "ACTIVE",
+   "start": "2026-12-15T06:11:18+0000"
+  },
+  {
+   "ad": "Шишка | в одну кнопку",
+   "ad_id": "120257132340330226",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/12019039112122860775?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIdTeFJhe79aubWpIcsCdjvN430LwB_KLc4LteQIr0Qz3obPTdmZEbE4QXsBNyC82NL83vrsPbvY52OLHRUkz3lGEfUZ4qjY37iRepeL2dBt8LPs844j5LcOmksgK_9ThPparu4EU1EjawrWIywioim&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=3SrX3OW1OTd3bzfxaJAuWA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJljteS4Yw8Tau0UCU4wSCbxn-1x3spHpAPFZG74rAMh8ZqRgcLJI9mxCOhnvW9IIvMSB7yu7VhWQ&_nc_enc=VEdGYB67HgIDwzXFqmZiT7zNC2Usd_XUKkgsDI-POo6Kawy2rL3fDQzuuwrXT2sUGkfcCst7osqDjEHCLruCQgs0MraJn3XvnL-Z0Ixe2TTliFM&oh=06_Q3_GAWYXhdN2p3PW14pshPhVKVZs-secFPgL30F_LCqpTF1n&oe=6B3AE3D9",
+   "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+   "status": "ACTIVE",
+   "start": "2026-12-15T05:35:25+0000"
+  },
+  {
+   "ad": "Шишка | белые списки",
+   "ad_id": "120257132340340226",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/14787854762686831359?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJHDOEODL9M52lljABt2Edm3OJkldQboCGlbxfNonIMgzoVFHdbU5vLBpo1hW19IpcUIKgco49JC-xhw41O65n-dwF_cWN2r7aea_RHVaLp6Pzt6HnH5POHViSSMFohwKX6zVRx2vCdTTw96MrQt1Xp&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=3SrX3OW1OTd3bzfxaJAuWA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIqrCGs55mRq57FGpsXZxXbhaQw_glBrgjUg1-ZeSH4fJ1yueXse_CsAUVMGEiuNWrT1V95CGw_pA&_nc_enc=VDHKUTyDXFyq1WBqIxuWKiMJkog8ZQlKCAUXqQR5MJ1DcFvLsH2L9l9GlODWt3et98RWTwIOOE5sPtev-soTgUTy5toKPG904iUdSEZZ3n6CWKE&oh=06_Q3_GAUjIY9TexnPHS7ZCeXwiFkdPP8CWSJM8mjPs5zy5mwH4&oe=6B3AF548",
+   "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+   "status": "ACTIVE",
+   "start": "2026-12-15T05:35:25+0000"
+  },
+  {
+   "ad": "Шишка | 5 рублей",
+   "ad_id": "120257132340430226",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/2554783429319137702?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJEAlf1ejiPznoZmTo369Sas8BK9eUSNC_TCds6gmoKSgkiVZ7SEtzrRFLFsKUULzFFZwZeUvFlIem0QZ2lYW1RkhgOhA28Z0Udubtx7NeVl7QXu4ebEHAWpZtPnA4RZAdDtJCxrOxTncwPCloBa0HE&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=3SrX3OW1OTd3bzfxaJAuWA&edm=AOgd6ZUEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQICAyHrX9lf8ikS79_UnlVZRYav2grwCC0SPVKuc4JM6SWZOAAaLATkfawob74M1AteAkCIrhWp4A&_nc_enc=VPCxl1u_ACfdOoBKpx7v6fu72R7SBotToDri8DY89LlWRzU0iiMK4dioLF8XCSgc_cIH2YEKSbaZoCEAQ9k6xjiiiRoPYL-U2T1KA0KnGvFMDMI&oh=06_Q3_GAcs9XUAinjvxggQlUfwAPAXrSnOthFmF4R8yyapx15-7&oe=6B3AEC43",
+   "campaign": "шишка vpn | Ok'bon | лиды | 15.12",
+   "status": "ACTIVE",
+   "start": "2026-12-15T05:35:25+0000"
+  }
+ ]
+}

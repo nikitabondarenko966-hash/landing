@@ -1,0 +1,407 @@
+{
+ "updated": "2027-01-02T15:38:04.738Z",
+ "account": "40470163599298082",
+ "filter": "",
+ "periods": {
+  "today": {
+   "label": "Сегодня",
+   "rows": []
+  },
+  "yesterday": {
+   "label": "Вчера",
+   "rows": []
+  },
+  "last_7d": {
+   "label": "7 дней",
+   "rows": []
+  },
+  "last_30d": {
+   "label": "30 дней",
+   "rows": [
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\"",
+     "ad_id": "120250594601060314",
+     "spend": 2.21,
+     "impressions": 1161,
+     "clicks": 33,
+     "leads": 3,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\" — Копия",
+     "ad_id": "120250594631400314",
+     "spend": 14.48,
+     "impressions": 4767,
+     "clicks": 102,
+     "leads": 34,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\" — Копия",
+     "ad_id": "120250594631410314",
+     "spend": 3.13,
+     "impressions": 755,
+     "clicks": 17,
+     "leads": 6,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Эльвира 1 | разберём ситуацию | платно",
+     "ad_id": "120250603795260314",
+     "spend": 4.17,
+     "impressions": 1342,
+     "clicks": 13,
+     "leads": 2,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Эльвира 2 | о любви | платно",
+     "ad_id": "120250603796500314",
+     "spend": 12.03,
+     "impressions": 3687,
+     "clicks": 62,
+     "leads": 7,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Эльвира 3 | остаться или уходить | платно",
+     "ad_id": "120250603796810314",
+     "spend": 2.25,
+     "impressions": 493,
+     "clicks": 4,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Эльвира 7 | свечи, сливовый | от 1500",
+     "ad_id": "120250616430900314",
+     "spend": 2.26,
+     "impressions": 709,
+     "clicks": 12,
+     "leads": 1,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Эльвира 8 | свечи, красный | от 1500",
+     "ad_id": "120250616431700314",
+     "spend": 1.24,
+     "impressions": 298,
+     "clicks": 6,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Эльвира 9 | Новый год 2027 | от 1500",
+     "ad_id": "120250616432680314",
+     "spend": 1.39,
+     "impressions": 536,
+     "clicks": 6,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Эльвира 10 | от 1000 + 4-й в подарок",
+     "ad_id": "120250632850700314",
+     "spend": 0.54,
+     "impressions": 157,
+     "clicks": 1,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Эльвира 11 | от 1000 + 4-й в подарок",
+     "ad_id": "120250632851560314",
+     "spend": 0.99,
+     "impressions": 332,
+     "clicks": 5,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Эльвира 12 | 2027 | от 1000 + 4-й в подарок",
+     "ad_id": "120250632851640314",
+     "spend": 0.22,
+     "impressions": 117,
+     "clicks": 2,
+     "leads": 0,
+     "cur": "USD"
+    }
+   ]
+  },
+  "maximum": {
+   "label": "Всё время",
+   "rows": [
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\"",
+     "ad_id": "120250594601060314",
+     "spend": 2.21,
+     "impressions": 1161,
+     "clicks": 33,
+     "leads": 3,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\" — Копия",
+     "ad_id": "120250594631400314",
+     "spend": 14.48,
+     "impressions": 4767,
+     "clicks": 102,
+     "leads": 34,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Новое объявление с целью \"Лиды\" — Копия",
+     "ad_id": "120250594631410314",
+     "spend": 3.13,
+     "impressions": 755,
+     "clicks": 17,
+     "leads": 6,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Эльвира 1 | разберём ситуацию | платно",
+     "ad_id": "120250603795260314",
+     "spend": 4.17,
+     "impressions": 1342,
+     "clicks": 13,
+     "leads": 2,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Эльвира 2 | о любви | платно",
+     "ad_id": "120250603796500314",
+     "spend": 12.03,
+     "impressions": 3687,
+     "clicks": 62,
+     "leads": 7,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Эльвира 3 | остаться или уходить | платно",
+     "ad_id": "120250603796810314",
+     "spend": 2.25,
+     "impressions": 493,
+     "clicks": 4,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Эльвира 7 | свечи, сливовый | от 1500",
+     "ad_id": "120250616430900314",
+     "spend": 2.26,
+     "impressions": 709,
+     "clicks": 12,
+     "leads": 1,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Эльвира 8 | свечи, красный | от 1500",
+     "ad_id": "120250616431700314",
+     "spend": 1.24,
+     "impressions": 298,
+     "clicks": 6,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Эльвира 9 | Новый год 2027 | от 1500",
+     "ad_id": "120250616432680314",
+     "spend": 1.39,
+     "impressions": 536,
+     "clicks": 6,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Эльвира 10 | от 1000 + 4-й в подарок",
+     "ad_id": "120250632850700314",
+     "spend": 0.54,
+     "impressions": 157,
+     "clicks": 1,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Эльвира 11 | от 1000 + 4-й в подарок",
+     "ad_id": "120250632851560314",
+     "spend": 0.99,
+     "impressions": 332,
+     "clicks": 5,
+     "leads": 0,
+     "cur": "USD"
+    },
+    {
+     "campaign": "Тарошка 10$ \"Лиды\"",
+     "adset": "Новая группа объявлений с целью \"Лиды\"",
+     "ad": "Эльвира 12 | 2027 | от 1000 + 4-й в подарок",
+     "ad_id": "120250632851640314",
+     "spend": 0.22,
+     "impressions": 117,
+     "clicks": 2,
+     "leads": 0,
+     "cur": "USD"
+    }
+   ]
+  }
+ },
+ "ads": [
+  {
+   "ad": "Эльвира 10 | от 1000 + 4-й в подарок",
+   "ad_id": "120250632850700314",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/14978693317764769142?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLAaJ9RDz4hz8tamiLz6W0Btl8lSQe82teCqv2VBWJwcUY1gfX4oeKUesu381YOR9Fk8AVi6iG3dtQ79o9muwcgDUeONstbfDPK2-l-Jq3i9l66FoCthYBMeqk5iHDPVprJ_32YxPonY1yBHLrXrAxP&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=RVGYtq82Yi13jyMF3KJA8w&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJoRS9TJeGWu78L6m0-PC9BDMmRBxZnuG8sbRhfSzRgVusIFjeFCS-dN4va2pJBZdjY27c9Z892kw&_nc_enc=VBpeSkTrVCWnp7brNMNb1eobG7hSQ9NzvSaf3l2Z3n2St3GtB-6ID2EDUuZBeFCm1atpl83ZeXjSuGEpqROEjR03h8KdMkq5qYNvKkQl9HHwaJg&oh=06_Q3_GAWdUeUwqH7_M3me19opi7t8E3gbbXSmCsUaISgloPxiy&oe=6B3B016D",
+   "campaign": "Тарошка 10$ \"Лиды\"",
+   "status": "ACTIVE",
+   "start": "2026-12-12T15:36:00+0000"
+  },
+  {
+   "ad": "Эльвира 11 | от 1000 + 4-й в подарок",
+   "ad_id": "120250632851560314",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/15976101916312066874?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKrRJG8-mM1Gd7GDRmVhdAVJPnU2MxsEBv2oZSdAVXGhWc5-R1zIOdrrPYIofRcQyRuo3BAn7OKIzuhg8sM8gKOrCpb1PFSF6LhFGROMb6-ZuqdiVXDZrxvIVt0KCkJkKW-lHApSitTS-wXJjillMmz&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=RVGYtq82Yi13jyMF3KJA8w&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIpw0zDVfeJaE4zO6QNvmpTb9C6DbbKph4r07OpjdrGhJOYVLxWJK8BbbB-ATCLPlxj3Ngdn_jv7w&_nc_enc=VJGSpKSsdDpt0XK8-MIdzz8RX7K2bCK_lgPEfp16M4hLp5j87w71L9ExQBD5pV2WP-PJpwxsp2WEvxCwBJOw_Om4KVqoShNsamVDDwuXM-fVswE&oh=06_Q3_GAboeoMYWYTzuVXxr64NMWux-i5Pb4PUkp5WpXrPSu9Ks&oe=6B3AF62A",
+   "campaign": "Тарошка 10$ \"Лиды\"",
+   "status": "ACTIVE",
+   "start": "2026-12-12T15:36:00+0000"
+  },
+  {
+   "ad": "Эльвира 12 | 2027 | от 1000 + 4-й в подарок",
+   "ad_id": "120250632851640314",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/12904140417486208256?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIeV7yz02aBsP6_B_EMaQ87qxfrrWGIukEYILJIdoG4uDppiJjfQihR_BdMaRwRdUtte_uRbB1FD6LgCFNFSyLDJKNgCWblIv5grmx08YIZXFN238XCFcXQgD3NhfFGO7p12cBGXFGCnuguo6fUz5X8&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=RVGYtq82Yi13jyMF3KJA8w&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQL412ljj0XoUW5RP_-SdiUx1611KYegZoFt4kwZMs8Be9VLE78D-kluqVsCglKA1MEJc2RzEE-qQA&_nc_enc=VJZniBPMgZTsnAVnVf2-2MxyxYBQm9qSLDZroc1eI8MTxyvjCp4rRQz6jt0YW-WG6-f2nOvDzjrwXBJ-7inelwvimjZDbalcq_DhLCfxl39hFBk&oh=06_Q3_GAaGnwsaOKxkA-qOXWCT7AXokq7f2yLTJpgEvgVH3Jaoj&oe=6B3B0A56",
+   "campaign": "Тарошка 10$ \"Лиды\"",
+   "status": "ACTIVE",
+   "start": "2026-12-12T15:36:00+0000"
+  },
+  {
+   "ad": "Эльвира 9 | Новый год 2027 | от 1500",
+   "ad_id": "120250616432680314",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/1549637185520769277?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJ3ofDhMMlcpu_yfCh3UHgc7Lj91e5fLRH3InNA6TppdxdxrHAuyM-NNi5ihYIrpCz648iO05PLt0-ADHYBHDi3gRMFLpLvwKSJeMuaEGySj6LfGnUvo4MKmrL2KkSi2Svde7vsQmbKG6KxIruTubhj&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=RVGYtq82Yi13jyMF3KJA8w&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLgTcudFF7puNbCEUIk6iJm5SThhnkxsfG4U2Nh_K2c6I-wUWnwMYbVFo2REIz7893qxmXNIqoHfA&_nc_enc=VASd9ZBVk4nSeJTt1HMu0Ju5XQ9k_B3Kf_ABY3MPtmR7-Eio4_hDg7u8z7e5M8j9iq821JOnvpMpj9xdCaosWzR73zSXLeE3RzuhDRGUI-OZaAY&oh=06_Q3_GASXflcgYENAKMFj-owtSIXevTN8dYIxCPjCIZ6bzL2xe&oe=6B3B0680",
+   "campaign": "Тарошка 10$ \"Лиды\"",
+   "status": "PAUSED",
+   "start": "2026-12-12T15:36:00+0000"
+  },
+  {
+   "ad": "Эльвира 8 | свечи, красный | от 1500",
+   "ad_id": "120250616431700314",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/7145132518496347769?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJdp4mVNy818IM6FOrYh9SC5YXVi2o6KoIJKiggpQrwPs4ulOuTl5y5eE6FDXyWlPYEaFIpVpPuOv8mkguuAkFcV512ziL78QroccDcEWD43frbKZ9JiztZT2nyCkdXPy5JPxzjN9OAVCMkO8WdYpM1&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=RVGYtq82Yi13jyMF3KJA8w&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQL05sox85LdDfcxdTZArv0eOXFw1Ng4_PkABwlz85ptmgvYp2vSlrvJIRg_q-3j_HtZufKt3_iVxA&_nc_enc=VDzyTftbYqpWy7bED1Igommepy0-pqRl6sm5R0sgdJMxRpm2vZFLmeS_2fXW8WVmV7dAG0QpRX_eC01Y5Q0Ar94MgTVFGNSXk7JGCanBbFRi6nA&oh=06_Q3_GAV__q3cY_qibts4UKGukOCNWsKe5S46UA2y59MPt92iZ&oe=6B3AF427",
+   "campaign": "Тарошка 10$ \"Лиды\"",
+   "status": "PAUSED",
+   "start": "2026-12-12T15:36:00+0000"
+  },
+  {
+   "ad": "Эльвира 7 | свечи, сливовый | от 1500",
+   "ad_id": "120250616430900314",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/552562888715707427?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIdsUU5pLe3MDLQYMs2FLSBYMsdBJWlsahy5Wja-mHzgRFfVaTPJ5v9lHADTYgihv0ee-h_yX7F8H7TjStyC3a5qBbKF-BcYxvtb8toyj8iEnW0IUbfEG7EAZzb52a_cCurUMfWuuePN9tr7gmGkhDr&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=RVGYtq82Yi13jyMF3KJA8w&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLDBOAvOJn-lRxJ3JZsA6yITQdaD0Y8x138mVDVyO1oqhFpjBDMsqus8xFjAfP1J62ZPktlq517_g&_nc_enc=VBo6npyIyOxenM1BsMt3lbcmraO0qYdgvXO290o6HfvL4_hUReCB_atQ86d2M8zTVF7uQopElYXgj_ydWU3N3Uxbc8Xss7y2wp4cjYFlhP95wVw&oh=06_Q3_GAeQrzb5Eub5LzyIPtuaLVs33IR_W-l5sZCeglMIjryNV&oe=6B3AE9DA",
+   "campaign": "Тарошка 10$ \"Лиды\"",
+   "status": "PAUSED",
+   "start": "2026-12-12T15:36:00+0000"
+  },
+  {
+   "ad": "Эльвира 6 | Новый год 2027",
+   "ad_id": "120250616388700314",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/5956149453499915166?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLyLmORCH4TMpATN2gybyGR-gtLtquyZ5ljqQG2dBTIoTPF4nbQ7zYHTPFbswQKS5139kaMfR5pd9NTtSGZ8e3klt4oMRaLtpCB7TFln3Uazb_d98YTULm0bDeidVgoxmnFtyC_0NCi4O5BSMK8Wjk_&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=RVGYtq82Yi13jyMF3KJA8w&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKh8EhcuTmn1TZdZxfx_i8GPjly796K905zRGPnfMxJ3t3ly6kk_EvNTzJUKbi_ZMlr-44GTYLjsw&_nc_enc=VJO2K2SLaLW-xrqPcSEFiv3-zN3mvo7DoSCux2kt08mHP44i2hma3_OLhvfQa-78CEt5jladKuePp8wA9Ugr27gZAaKGrz0UN4w19oBUdkP3mAA&oh=06_Q3_GAZXfS1bQiUu1wwZ2qPX7U8obUFxht7psK-LeC160lBjM&oe=6B3AF185",
+   "campaign": "Тарошка 10$ \"Лиды\"",
+   "status": "PAUSED",
+   "start": "2026-12-12T15:36:00+0000"
+  },
+  {
+   "ad": "Эльвира 5 | услуги и цена | красный",
+   "ad_id": "120250616388370314",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/16948368609157937962?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJuGLJ7_CqNwxJuNEW-8G670a5rBjLv8hc52wqXb0iTEnLYbpM40FZAPuAqzAn2yCbdroDzlg1L9mGffJ6bOzsQxX9QEV1bmre9OhtQGBIRuSwi2GOyJ8LPygztNU_OLcfP7lvVRVFaKdktY25i2P3O&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=RVGYtq82Yi13jyMF3KJA8w&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLLTW8gSgPJkSe1eriim9tfbDCnXymuybgz1Yli1JvAzvtFoAKwaPl-x4FoZ3aArOrqM-TPQyeVbQ&_nc_enc=VCPGCPNTNliczNZGWcVoNDJRHTKFdtc06QkKJEScRFTAFNEmn6YkedsMki7WFgAh-MC1vEVyrORKkNqRQanmyDb2Y8Y-oWZZPBEonum_TPBW9fo&oh=06_Q3_GAczPOL3ireJYkHILExxT3U_Di5n00ME2Vg9z0QJz6BNn&oe=6B3B0B9A",
+   "campaign": "Тарошка 10$ \"Лиды\"",
+   "status": "PAUSED",
+   "start": "2026-12-12T15:36:00+0000"
+  },
+  {
+   "ad": "Эльвира 4 | услуги и цена | сливовый",
+   "ad_id": "120250616387990314",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/6334130979030813533?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQILd9UWDbgoyOlIjgIAO2XKBfu2KRsoZEZTrtJ55ACHwjl5Lt_urlFaqPlm_jnb-UQEO6GRzOophU9KMl-0shyw_2sRwbPUq5cpoefZucYYHmqHSGPEeOAEsf-AwYIYNSJBrMl84vzpfKgG6kxqnzKo&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=RVGYtq82Yi13jyMF3KJA8w&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKkkYgCEjq4CRTY15ArTm_rnQ3Km8adKC6nYT532IxvfCK_hBk64UAJJE2Kxo8Ep6gssFGoK-8swg&_nc_enc=VFHFe8RBfY8RZGAlPVKtw10pNX-n2BW2GvYUzUhkSvcyERztm3HXVey2smCWmfb5tC4-IJuxsIliDOeEcGu0aXi-2u-j6v_FCBlYx8QXwzwHE-Y&oh=06_Q3_GAb107pUuV0Lo-KYmEZz6bpfT4ripkiRtuAWoWN6LuvlA&oe=6B3AFFC0",
+   "campaign": "Тарошка 10$ \"Лиды\"",
+   "status": "PAUSED",
+   "start": "2026-12-12T15:36:00+0000"
+  },
+  {
+   "ad": "Эльвира 3 | остаться или уходить | платно",
+   "ad_id": "120250603796810314",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/17897818091198505124?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKKbGpDR4HU6jzZyL3RDoWILXcTSLQpbWJSXHWREJAmM0om__3KaQw9FkiL-XXQ3lX7oAK6SS9qFULHF2yX4ZZjM8LFQKJAtFzF9CL7HDhtW-8OYQ1gs7S1_TmTgjj0qiryEq8KiynIJr05p72Ak3gb&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=RVGYtq82Yi13jyMF3KJA8w&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJ7gAa7T2O6jPtqHQDxneBJynJz8HoBYN65W2LXKJ5mClXBopDaMNClVo-ukjh1ODtbKg5AlbMtjA&_nc_enc=VCe57kSU1hod_DZvcpFRIezBrxvCQRlmsIOI4gQ00aIacOtGbBQj4CgAKlsb61NvkLF1MqRBIecfq8Tjon2ood88tHLsv22S4KvIYkxP4hIcD7E&oh=06_Q3_GAQNW1yIDLW3sz_Fnbhb8PU_qFk6RwqU8vus7Uk13mWDE&oe=6B3B1169",
+   "campaign": "Тарошка 10$ \"Лиды\"",
+   "status": "PAUSED",
+   "start": "2026-12-12T15:36:00+0000"
+  },
+  {
+   "ad": "Эльвира 1 | разберём ситуацию | платно",
+   "ad_id": "120250603795260314",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/1129516505154693464?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJlGpvHITyxfAQnIHYmrefDuyPqQf86U4gMBbBbZ9R8dlu8sTE5JLuQxsNmyHY1ZMlJOCqo1HQPMjfcvVXfEyktcQx5YL1B4wmACcjgSKcOPu2IVT7P1MQlvkEdXEUUf8aGyYEnilYL4SeomuIFh-GK&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=RVGYtq82Yi13jyMF3KJA8w&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIiqijPOXwJOXS2BpGqqLqrFMhIvE-3NdwHbmWpSTNLklqv_bI7h4ixfVsoO7fWfyUIl6sYOzTt5w&_nc_enc=VJwFJHY56pC3kyyBsrbJyHmbw7yJPDbx3RN0xyKBPUjyBE3p5uhVrV93fJU_joKekocKHF8SvmK23y7RvQ2ELYQu7j6PAQ8oKQPgEqrQVpyRTLU&oh=06_Q3_GAULc9DpkWa03bP_AHpVRQgmvB4l4sDyE2SbMqdjGcM9a&oe=6B3AF2C6",
+   "campaign": "Тарошка 10$ \"Лиды\"",
+   "status": "PAUSED",
+   "start": "2026-12-12T15:36:00+0000"
+  },
+  {
+   "ad": "Новое объявление с целью \"Лиды\" — Копия",
+   "ad_id": "120250594631410314",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/12699818013994390129?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJCKrmo087e4bfuR5-pAGXOx53IqumbQGcSSBa0moGz3d5PO9ZqAzZ0yHJFf6I06dxH6hHllB4JJCFexhWzSTNz6g9O0KY9bzLe2ATkjA6ZVU8oGyeilSrLtcZo0uylJEPCONQ5bhJnYLjtfErJJOpm&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=RVGYtq82Yi13jyMF3KJA8w&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKXTtY8J6M9LmrcxBYQ5dnrGBMQdegOdUiTcHMLrL41sKjtpfYibUQz_u3X8YGTPeEWim8Cqjjaew&_nc_enc=VCsKfOVZEuD5Gx4Mswq597qVMS3Pw3XCVAuOaC46yPg0WqpZAk-8wSA4BEpDi4e0_efn-_NjA1v80Uphb4yL8KLzEf2TJ7kRtdhSHCvlq572N8E&oh=06_Q3_GAWd97h1hUdVJhrLD1A9yh-naiwVlT1URLSF_pasROsvW&oe=6B3AFE88",
+   "campaign": "Тарошка 10$ \"Лиды\"",
+   "status": "PAUSED",
+   "start": "2026-12-12T15:36:00+0000"
+  },
+  {
+   "ad": "Новое объявление с целью \"Лиды\" — Копия",
+   "ad_id": "120250594631400314",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/11792553941305334838?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKmT0aDqQS5nYv_mXCdI5kZ-qGF38SV-NSwXzunkVsebm1vXrWvx8e0lbn5YyJqlFpKsQQZJyCcMFYs0xh_Z3enh1EUXTuNc0uS-KbB46Tosdlb2Z99tBxt_d2Pyf7mvfZiihWqVrNj9BoBpk8pTn7T&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=RVGYtq82Yi13jyMF3KJA8w&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKYpZOAsxGGpBmI48yKzZDSaCTqpCpeuT4rp7qqVJuobRAfU8QzkV8LJrPsaM6XerClA7XaV-GdsA&_nc_enc=VK4JHsVZbCOnkDzpi0X8jG4cXo1UdY0WZ2RRmt1FKoRS5wdqEHY0FLylsEhjetli_IjWtg0V62zKgP1X0D_F_yb7lZSuXXpWsSTDQzjQ4DjQG7Y&oh=06_Q3_GAUkcX69bnyrZSrKz5U7SrEt1vGrX17W2j_vSpNZCYW5n&oe=6B3B0B88",
+   "campaign": "Тарошка 10$ \"Лиды\"",
+   "status": "PAUSED",
+   "start": "2026-12-12T15:36:00+0000"
+  },
+  {
+   "ad": "Эльвира 2 | о любви | платно",
+   "ad_id": "120250603796500314",
+   "thumb": "https://external-atl3-2.xx.fbcdn.net/emg1/v/t13/9997056018255463301?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKJ_-IjsTqWoZsNd5-X3qHppX_LgNWM7ll80azy-101kSaZ2_Hnjpu2VrVI0v7QQtJlqAbqGgNATONjOh_hQjUM9m6jvnkz4sIrCi_ELwLBCdeYwWzBBnKMdUjxLxWi-PVliZfI8K8w8lWiDtohqp_M&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-atl3-2.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=RVGYtq82Yi13jyMF3KJA8w&edm=ACTJxZ4EAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLID97dzRpOTc26s5cPCxsilMqn-0hmJeLeMaZNpZI7glvLWUwddIMkid4zhmW2iF0280v7IJT95w&_nc_enc=VInHgpDyRSWszjevDxU9TcUyIljOyw2joYsuHKQ15dcjsHFg5W8Sfo2Fqozh4k10JuHOmsMpRRVG8h639lSqowHpj9MS4H5lDV26n479iwe1x70&oh=06_Q3_GAUyddvEXbKKAFaQtidwAhv45R45OPDSYcs0aws6kJ6qr&oe=6B3AEAAB",
+   "campaign": "Тарошка 10$ \"Лиды\"",
+   "status": "ACTIVE",
+   "start": "2026-12-12T15:36:00+0000"
+  }
+ ]
+}
